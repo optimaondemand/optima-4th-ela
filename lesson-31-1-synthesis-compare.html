@@ -3596,7 +3596,7 @@ function spotterClick(word,sentenceId){
   var result=document.getElementById(sentenceId+'-result');
   if(word.getAttribute('data-correct')==='true'){
     word.classList.add('correct-reveal');
-    if(result){result.textContent='✅ That\'s it! "'+word.textContent.replace(/[,!.]/g,'').trim()+'" is correct.';result.className='spotter-result show win';}
+    if(result){result.textContent='✅ That\'s it! "'+(/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim())+'" is correct.';result.className='spotter-result show win';}
     sentence.setAttribute('data-done','true');
     _spotterCount++; if(_spotterCount>=5) window._spotterDone=true;
   } else {

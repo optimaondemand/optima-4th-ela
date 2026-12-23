@@ -1514,7 +1514,7 @@ function spotterPick(word,sentenceId){
   var words=sentence.querySelectorAll('.spotter-word');words.forEach(function(w){w.classList.remove('selected');});
   var result=document.getElementById(sentenceId+'-result');
   var isCorrect=word.getAttribute('data-correct')==='true';
-  if(isCorrect){word.classList.add('correct-reveal');result.textContent='✅ Correct! "'+word.textContent.replace(/[,!.]/g,'').trim()+'" starts the prepositional phrase.';result.className='spotter-result show win';}
+  if(isCorrect){word.classList.add('correct-reveal');result.textContent='✅ Correct! "'+(/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim())+'" starts the prepositional phrase.';result.className='spotter-result show win';}
   else{word.classList.add('wrong-reveal');result.textContent='🤔 Not quite — try again!';result.className='spotter-result show miss';setTimeout(function(){word.classList.remove('wrong-reveal');result.classList.remove('show');},1500);return;}
   sentence.setAttribute('data-done','true');
 }
