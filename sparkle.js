@@ -5265,6 +5265,496 @@ function buildVirtue4() {
   };
 }
 
+/* ══════════════════════════════════════════════════════════════
+   WRITER'S WORKSHOP ROUTINE (Dec 23 2026), ported from 3rd grade's approved version (g4w-sparkle.js, weeks 18-32).
+   On ONLY when a lesson's DATA has a "ww" block, so every other week is untouched. Built by tools/ww_g4/ww.py.
+     DATA.ww = { who: { guide: {name, pitch, rate}, writer: {...} },   the book's guide and the page's example writer
+                 demo: { title, doc, moves: [{who, act, say, find, text}], end, ask },
+                 guess: [{ id, q, opts: [{t, ok, why}] }],
+                 studio: { boxes, label, glasses, mic }, check: { box, title, items, next, min },
+                 carry: [{ lid, title }], carryTitle }
+   Demo lines use the browser's voice until clips exist (demo.clips, demo.endClip, ask.clip, ask.clips).
+   Everything saved stays on this computer (keys oao.g4ela.ww.*).
+   ══════════════════════════════════════════════════════════════ */
+var G4W_WHO = { guide: { name: 'Grete', pitch: 0.95, rate: 0.9 }, writer: { name: 'Sam', pitch: 1.2, rate: 0.97 }, me: { name: 'You', pitch: 1, rate: 1 } };
+var G4W_NB = 'oao.g4ela.ww.nb';
+function g4wFace(who, size) {
+  return '<span class="g4w-face g4w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' + esc(G4W_WHO[who].name.charAt(0)) + '</span>';
+}
+function g4wSay(text, who, done) {
+  var w = G4W_WHO[who] || G4W_WHO.guide;
+  if (!('speechSynthesis' in window)) { if (done) done(); return; }
+  try {
+    var q = speechSynthesis; q.cancel();
+    var u = new SpeechSynthesisUtterance(text), v = q.getVoices().filter(function (x) { return /^en(-|_)US/i.test(x.lang); });
+    var want = who === 'writer' ? /Guy|Andrew|Brian|David|Mark|Alex|Fred|(^|\W)Male/i : /Aria|Jenny|Ava|Samantha|Zira|Google US English/i;
+    var pick = v.filter(function (x) { return want.test(x.name); })[0] || v[0];
+    if (pick) u.voice = pick; u.pitch = w.pitch; u.rate = w.rate;
+    u.onend = u.onerror = function () { if (done) done(); };
+    q.speak(u);
+  } catch (e) { if (done) done(); }
+}
+function g4wSpeak(text, onWord, onEnd) {
+  if (!('speechSynthesis' in window)) { if (onEnd) onEnd(); return null; }
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  var vs = speechSynthesis.getVoices(), pref = [/Natural/i, /Aria/i, /Jenny/i, /Samantha/i, /Google US English/i, /Zira/i];
+  var en = vs.filter(function (v) { return /^en(-|_)US/i.test(v.lang); });
+  for (var i = 0; i < pref.length && !u.voice; i++) { var hit = en.filter(function (v) { return pref[i].test(v.name); })[0]; if (hit) u.voice = hit; }
+  if (!u.voice && en[0]) u.voice = en[0];
+  u.rate = 0.9; u.pitch = 1.05;
+  if (onWord) u.onboundary = function (e) { if (e.name === 'word' || e.name === undefined) onWord(e.charIndex); };
+  u.onend = u.onerror = function () { if (onEnd) onEnd(); };
+  speechSynthesis.speak(u);
+  return u;
+}
+function g4wWords(text) { var out = [], re = /\S+/g, m; while ((m = re.exec(text))) out.push({ w: m[0], i: m.index }); return out; }
+var G4W_TIRED = {
+  big: [['enormous', 'an enormous bulletin board'], ['huge', 'a huge wave'], ['giant', 'a giant pancake'], ['gigantic', 'a gigantic dog']],
+  small: [['tiny', 'a tiny bird'], ['little', 'a little nest'], ['teeny', 'a teeny bug']],
+  good: [['great', 'a great day'], ['wonderful', 'a wonderful surprise'], ['kind', 'a kind friend'], ['tasty', 'a tasty pancake']],
+  bad: [['awful', 'an awful smell'], ['terrible', 'a terrible storm'], ['scary', 'a scary noise']],
+  said: [['shouted', '“Look!” he shouted.'], ['whispered', 'She whispered a secret.'], ['asked', '“Why?” I asked.'], ['laughed', '“Ha!” Dad laughed.'], ['cried', '“Help!” she cried.']],
+  went: [['ran', 'I ran outside.'], ['hurried', 'We hurried home.'], ['walked', 'I walked to the door.'], ['raced', 'He raced down the hall.']],
+  got: [['grabbed', 'I grabbed my coat.'], ['found', 'I found a shell.'], ['picked up', 'I picked up the bird.']],
+  happy: [['glad', 'I was glad to see her.'], ['excited', 'I was excited to go.'], ['proud', 'I felt proud.'], ['thrilled', 'She was thrilled!']],
+  sad: [['upset', 'I was upset.'], ['gloomy', 'a gloomy day'], ['heartbroken', 'He was heartbroken.']],
+  scared: [['afraid', 'I was afraid of the dark.'], ['nervous', 'My hands felt nervous.'], ['frightened', 'The cat looked frightened.']],
+  nice: [['friendly', 'a friendly neighbor'], ['kind', 'a kind nurse'], ['gentle', 'a gentle voice']],
+  fun: [['exciting', 'an exciting ride'], ['silly', 'a silly game'], ['amazing', 'an amazing trip']],
+  looked: [['stared', 'I stared at the bird.'], ['peeked', 'I peeked under the bed.'], ['noticed', 'I noticed a crack.']],
+  very: [['really', 'really fast'], ['super', 'super loud']],
+  things: [['toys', 'my toys'], ['tools', 'Dad’s tools'], ['clothes', 'my clothes']],
+  stuff: [['toys', 'my toys'], ['snacks', 'our snacks'], ['books', 'my books']]
+};
+var G4W_GLASS_Q = {
+  capital: 'Does this sentence start with a capital letter?',
+  endmark: 'How does this sentence end? Does it need a period, a question mark or an exclamation point?',
+  i: 'When you write about yourself, how do you write the word I?',
+  andthen: 'You used “and then” a lot. Could some of these start new sentences?',
+  repeat: 'You used this word three times or more. Could you use a different word for one of them?',
+  samestart: 'These sentences start the same way. Could you start one a different way?',
+  long: 'This sentence is very long. Is it really two sentences?'
+};
+var G4W_STOP = /^(the|and|then|that|this|with|they|were|have|from|when|what|there|their|very|just|into|your|said|went|was|for|but|she|her|his|him|you|are|had|not|all|our|one|two|got|out|saw)$/i;
+function g4wGlasses(text, rules) {
+  var marks = [], on = {}; (rules || []).forEach(function (r) { on[r] = 1; });
+  var sents = [], re = /[^.!?\n]+[.!?]*["”’]?/g, m;
+  while ((m = re.exec(text))) { var s = m[0], lead = s.match(/^\s*/)[0].length; if (s.trim()) sents.push({ t: s.trim(), i: m.index + lead, end: m.index + s.replace(/\s+$/, '').length }); }
+  sents.forEach(function (s, k) {
+    var fw = s.t.match(/^["“‘(]*([A-Za-z]+)/);
+    if (on.capital && fw && /^[a-z]/.test(fw[1])) { var off = s.t.indexOf(fw[1]); marks.push({ a: s.i + off, b: s.i + off + fw[1].length, r: 'capital' }); }
+    if (on.endmark && !/[.!?]["”’]?$/.test(s.t)) { var lw = s.t.match(/(\S+)$/); if (lw) marks.push({ a: s.end - lw[1].length, b: s.end, r: 'endmark' }); }
+    if (on.long && s.t.split(/\s+/).length > 25) { var f = s.t.match(/^\S+/)[0]; marks.push({ a: s.i, b: s.i + f.length, r: 'long' }); }
+  });
+  if (on.i) { var ri = /(^|[^A-Za-z’'])(i)(?=$|[^A-Za-z’'])/g; while ((m = ri.exec(text))) marks.push({ a: m.index + m[1].length, b: m.index + m[1].length + 1, r: 'i' }); }
+  if (on.andthen) { var at = [], ra = /\band then\b/gi; while ((m = ra.exec(text))) at.push({ a: m.index, b: m.index + m[0].length, r: 'andthen' }); if (at.length >= 2) marks = marks.concat(at); }
+  if (on.repeat) {
+    var cnt = {}, rw = /[A-Za-z’']+/g, ws = [];
+    while ((m = rw.exec(text))) { var w = m[0].toLowerCase(); if (w.length < 4 || G4W_STOP.test(w)) continue; ws.push({ w: w, a: m.index, b: m.index + m[0].length }); cnt[w] = (cnt[w] || 0) + 1; }
+    ws.forEach(function (x) { if (cnt[x.w] >= 3) marks.push({ a: x.a, b: x.b, r: 'repeat', w: x.w }); });
+  }
+  if (on.samestart) {
+    for (var k = 0; k + 2 < sents.length; k++) {
+      var f0 = (sents[k].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase();
+      if (f0 && [1, 2].every(function (d) { return ((sents[k + d].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase() === f0); })) {
+        [0, 1, 2].forEach(function (d) { marks.push({ a: sents[k + d].i, b: sents[k + d].i + f0.length, r: 'samestart' }); });
+      }
+    }
+  }
+  marks.sort(function (x, y) { return x.a - y.a || y.b - x.b; });
+  var out = [], last = -1; marks.forEach(function (x) { if (x.a >= last) { out.push(x); last = x.b; } });
+  return out;
+}
+function g4wMarkHTML(text, marks, cls) {
+  var h = '', p = 0;
+  marks.forEach(function (x, n) { h += esc(text.slice(p, x.a)) + '<mark class="' + cls + '" data-n="' + n + '" tabindex="0" role="button">' + esc(text.slice(x.a, x.b)) + '</mark>'; p = x.b; });
+  return (h + esc(text.slice(p))).replace(/\n/g, '<br>');
+}
+function g4wDiff(a, b) {   /* word-level LCS: [{t, k:'same'|'del'|'add'}] */
+  var A = a.split(/(\s+)/).filter(Boolean), B = b.split(/(\s+)/).filter(Boolean), n = A.length, m = B.length;
+  if (n * m > 400000) return [{ t: a, k: 'del' }, { t: ' ', k: 'same' }, { t: b, k: 'add' }];
+  var L = []; for (var i = 0; i <= n; i++) { L.push(new Array(m + 1).fill(0)); }
+  for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  var out = []; i = 0; j = 0;
+  while (i < n && j < m) { if (A[i] === B[j]) { out.push({ t: A[i], k: 'same' }); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) { out.push({ t: A[i++], k: 'del' }); } else { out.push({ t: B[j++], k: 'add' }); } }
+  while (i < n) out.push({ t: A[i++], k: 'del' }); while (j < m) out.push({ t: B[j++], k: 'add' });
+  return out;
+}
+function g4wMountStudio(ta, cfg) {
+  if (!ta || ta._studio) return; ta._studio = 1; cfg = cfg || {};
+  var KEY = 'oao.g4ela.ww.st.' + LID + '.' + ta.id;
+  var wrap = document.createElement('div'); wrap.className = 'g4w-st';
+  var tools = [['bold', '<b>B</b>', 'Bold'], ['italic', '<i>I</i>', 'Italic'], ['underline', '<u>U</u>', 'Underline'], ['insertUnorderedList', '•&nbsp;List', 'Bulleted list'], ['undo', '↶', 'Undo'], ['redo', '↷', 'Redo']];
+  wrap.innerHTML = '<div class="g4w-st-bar" role="toolbar" aria-label="Writing tools">' +
+    tools.map(function (t) { return '<button type="button" class="g4w-st-b" data-cmd="' + t[0] + '" aria-label="' + t[2] + '" title="' + t[2] + '">' + t[1] + '</button>'; }).join('') +
+    '<button type="button" class="g4w-st-b g4w-st-size" aria-label="Make the words bigger" title="Bigger words">A<span>A</span></button>' +
+    '<span class="g4w-st-wc" aria-live="polite">0 words</span></div>' +
+    '<div class="g4w-st-ed" contenteditable="true" spellcheck="true" lang="en" role="textbox" aria-multiline="true" aria-label="' + esc(cfg.label || 'Your writing') + '" data-ph="' + esc(ta.getAttribute('placeholder') || 'Start writing here...') + '"></div>' +
+    '<div class="g4w-st-read" hidden aria-live="off"></div>' +
+    '<div class="g4w-st-row">' +
+      '<button type="button" class="g4w-st-act g4w-st-hear">🔊 Hear your writing</button>' +
+      (cfg.mic !== false && (window.SpeechRecognition || window.webkitSpeechRecognition) ? '<button type="button" class="g4w-st-act g4w-st-mic">🎤 Say it, then fix it</button>' : '') +
+      ((cfg.glasses || []).length ? '<button type="button" class="g4w-st-act g4w-st-gl">👓 Put on the editing glasses</button>' : '') +
+      (cfg.stronger ? '<button type="button" class="g4w-st-act g4w-st-sw">💪 Stronger words</button>' : '') +
+      (cfg.compare ? '<button type="button" class="g4w-st-act g4w-st-ba">↔ Before and after</button>' : '') +
+    '</div><p class="g4w-st-live" aria-live="polite"></p><div class="g4w-st-panel" hidden></div>';
+  ta.parentNode.insertBefore(wrap, ta); ta.classList.add('g4w-seed-hidden'); ta.hidden = true;
+  var ed = wrap.querySelector('.g4w-st-ed'), wc = wrap.querySelector('.g4w-st-wc'), rd = wrap.querySelector('.g4w-st-read'),
+      live = wrap.querySelector('.g4w-st-live'), panel = wrap.querySelector('.g4w-st-panel');
+  var saved = Sparkle.get(KEY, null);
+  if (saved && saved.html) ed.innerHTML = saved.html;
+  else if (cfg.startHTML) ed.innerHTML = cfg.startHTML;
+  else if (ta.value) ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>');
+  function text() {
+    var c = ed.cloneNode(true);
+    c.querySelectorAll('li').forEach(function (li) { li.insertBefore(document.createTextNode('• '), li.firstChild); li.appendChild(document.createTextNode('\n')); });
+    c.querySelectorAll('br').forEach(function (b) { b.replaceWith('\n'); });
+    c.querySelectorAll('div, p').forEach(function (d) { d.insertBefore(document.createTextNode('\n'), d.firstChild); });
+    return c.textContent.replace(/\u00a0/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+  }
+  function sync() {
+    var t = text(), n = t ? t.split(/\s+/).length : 0;
+    wc.textContent = n + (n === 1 ? ' word' : ' words');
+    ed.classList.toggle('empty', !t);
+    Sparkle.set(KEY, { html: ed.innerHTML, text: t, t: Date.now() });
+    if (ta.value !== t) { ta.value = t; ta.dispatchEvent(new Event('input', { bubbles: true })); }
+    if (!panel.hidden && panel._mode) paint(panel._mode);
+  }
+  ed.addEventListener('input', sync);
+  function pull() { if (ta.value.trim() && ta.value.trim() !== text()) { ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>'); sync(); } }
+  ta.addEventListener('input', pull);
+  [600, 1600].forEach(function (ms) { setTimeout(function () { if (!text()) pull(); }, ms); });
+  ed.addEventListener('paste', function (e) { e.preventDefault(); var t = (e.clipboardData || window.clipboardData).getData('text'); document.execCommand('insertText', false, t); });
+  wrap.querySelectorAll('.g4w-st-b[data-cmd]').forEach(function (b) {
+    b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    b.addEventListener('click', function () { ed.focus(); document.execCommand(b.getAttribute('data-cmd'), false, null); sync(); });
+  });
+  var sizes = ['', 'g4w-st-big', 'g4w-st-bigger'], si = 0;
+  wrap.querySelector('.g4w-st-size').addEventListener('click', function () { ed.classList.remove(sizes[si]); rd.classList.remove(sizes[si]); si = (si + 1) % 3; if (sizes[si]) { ed.classList.add(sizes[si]); rd.classList.add(sizes[si]); } });
+
+  /* Hear your writing: the browser's voice, each word lights up */
+  var hear = wrap.querySelector('.g4w-st-hear');
+  function stopHear() { if ('speechSynthesis' in window) speechSynthesis.cancel(); rd.hidden = true; ed.hidden = false; hear.textContent = '🔊 Hear your writing'; hear.classList.remove('on'); }
+  document.addEventListener('click', function (e) { if (hear.classList.contains('on') && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) stopHear(); });
+  hear.addEventListener('click', function () {
+    if (hear.classList.contains('on')) { stopHear(); return; }
+    var t = text(); if (!t) { live.textContent = 'Write something first. Then you can hear it.'; return; }
+    if (!('speechSynthesis' in window)) { live.textContent = 'This browser can’t read aloud. Try reading it to yourself in a whisper.'; return; }
+    var ws = g4wWords(t); rd.innerHTML = ''; var p = 0;
+    ws.forEach(function (x, k) { rd.appendChild(document.createTextNode(t.slice(p, x.i))); var s = document.createElement('span'); s.textContent = x.w; s.dataset.i = x.i; rd.appendChild(s); p = x.i + x.w.length; });
+    rd.innerHTML = rd.innerHTML.replace(/\n/g, '<br>');
+    var spans = rd.querySelectorAll('span');
+    ed.hidden = true; rd.hidden = false; hear.textContent = '⏹ Stop'; hear.classList.add('on');
+    g4wSpeak(t, function (ci) { spans.forEach(function (s) { var i = +s.dataset.i; s.classList.toggle('now', ci >= i && ci < i + s.textContent.length); }); }, stopHear);
+  });
+
+  /* Say it, then fix it: speech to text */
+  var micB = wrap.querySelector('.g4w-st-mic'), rec = null;
+  if (micB) micB.addEventListener('click', function () {
+    if (rec) { rec.stop(); return; }
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition; rec = new SR();
+    rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = true;
+    micB.textContent = '⏹ Stop talking'; micB.classList.add('on'); live.textContent = 'I’m listening. Say your sentence.';
+    rec.onresult = function (e) {
+      var fin = '', mid = '';
+      for (var i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript; else mid += e.results[i][0].transcript; }
+      if (mid) live.textContent = '… ' + mid;
+      if (fin) {
+        ed.focus(); var sel = window.getSelection();
+        if (!sel.rangeCount || !ed.contains(sel.anchorNode)) { var r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); sel.removeAllRanges(); sel.addRange(r); }
+        var before = text(); document.execCommand('insertText', false, (before && !/\s$/.test(before) ? ' ' : '') + fin.trim());
+        sync(); live.textContent = 'Got it. Now read it and fix anything that’s not right.';
+      }
+    };
+    rec.onerror = function (e) { live.textContent = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Ask a grown-up to allow it.' : 'I didn’t catch that. Try again.'; };
+    rec.onend = function () { rec = null; micB.textContent = '🎤 Say it, then fix it'; micB.classList.remove('on'); };
+    try { rec.start(); } catch (e) { rec = null; }
+  });
+
+  /* the three panels: glasses, stronger words, before and after */
+  function paint(mode) {
+    var t = text(); panel._mode = mode;
+    if (mode === 'gl') {
+      var mk = g4wGlasses(t, cfg.glasses);
+      panel.innerHTML = '<div class="g4w-st-ph">👓 Editing glasses</div>' +
+        (!t ? '<p>Write something first.</p>' : mk.length ? '<p class="g4w-st-pk">There ' + (mk.length > 1 ? 'are' : 'is') + ' <b>' + mk.length + '</b> thing' + (mk.length > 1 ? 's' : '') + ' to check. Tap each yellow part.</p><div class="g4w-st-view">' + g4wMarkHTML(t, mk, 'g4w-gl') + '</div><p class="g4w-st-q" hidden></p>'
+          : '<p class="g4w-st-pk">✓ Nothing to check here. Read it out loud one more time to be sure.</p>') +
+        '<button type="button" class="g4w-st-close">Back to my writing</button>';
+      panel.querySelectorAll('.g4w-gl').forEach(function (g) {
+        function show() { var x = mk[+g.dataset.n], q = panel.querySelector('.g4w-st-q'); panel.querySelectorAll('.g4w-gl').forEach(function (o) { o.classList.toggle('on', o === g); }); q.hidden = false; q.innerHTML = '' + esc(G4W_GLASS_Q[x.r] || ''); }
+        g.addEventListener('click', show); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+      });
+    } else if (mode === 'sw') {
+      var tired = Object.assign({}, G4W_TIRED), add = cfg.addWords || {};
+      Object.keys(add).forEach(function (k) { tired[k] = add[k].map(function (w) { return w; }).concat(tired[k] || []); });
+      var marks = [], re = new RegExp('\\b(' + Object.keys(tired).join('|') + ')\\b', 'gi'), m;
+      while ((m = re.exec(t))) marks.push({ a: m.index, b: m.index + m[0].length, w: m[0].toLowerCase(), occ: marks.filter(function (x) { return x.w === m[0].toLowerCase(); }).length });
+      panel.innerHTML = '<div class="g4w-st-ph">💪 Stronger words</div>' +
+        (marks.length ? '<p class="g4w-st-pk">Tap a dotted word to see stronger choices. You decide which word fits.</p><div class="g4w-st-view">' + g4wMarkHTML(t, marks, 'g4w-sw') + '</div><div class="g4w-st-choose" hidden></div>'
+          : '<p class="g4w-st-pk">No tired words found. Nice word choices!</p>') + '<button type="button" class="g4w-st-close">Back to my writing</button>';
+      panel.querySelectorAll('.g4w-sw').forEach(function (s) {
+        s.addEventListener('click', function () {
+          var x = marks[+s.dataset.n], box = panel.querySelector('.g4w-st-choose'), opts = tired[x.w] || [];
+          box.hidden = false;
+          box.innerHTML = '<p>Instead of <b>' + esc(t.slice(x.a, x.b)) + '</b>, you could try:</p><div class="g4w-st-opts">' +
+            opts.map(function (o, k) { var w = Array.isArray(o) ? o : [o, '']; return '<button type="button" class="g4w-st-opt" data-k="' + k + '"><b>' + esc(w[0]) + '</b>' + (w[1] ? '<small>' + esc(w[1]) + '</small>' : '') + '</button>'; }).join('') +
+            '<button type="button" class="g4w-st-opt keep">Keep my word</button></div>';
+          box.querySelectorAll('.g4w-st-opt').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (b.classList.contains('keep')) { box.hidden = true; return; }
+              var o = opts[+b.dataset.k], nw = Array.isArray(o) ? o[0] : o, orig = t.slice(x.a, x.b);
+              if (/^[A-Z]/.test(orig)) nw = nw.charAt(0).toUpperCase() + nw.slice(1);
+              replaceNth(x.w, x.occ, nw); sync(); paint('sw'); live.textContent = 'Swapped in “' + nw + '.” Read the sentence again to check it sounds right.';
+            });
+          });
+        });
+      });
+    } else if (mode === 'ba') {
+      var old = typeof cfg.compare === 'string' ? ((Sparkle.get(cfg.compare, null) || {}).text || '') : (cfg.compare.text || '');
+      panel.innerHTML = '<div class="g4w-st-ph">↔ Before and after</div>' +
+        (!old ? '<p class="g4w-st-pk">There’s no earlier draft on this computer to compare with.</p>' :
+        '<p class="g4w-st-pk"><span class="g4w-ba-add">Green</span> words are new. <span class="g4w-ba-del">Crossed-out</span> words you took away.</p><div class="g4w-ba"><div><b>Before</b><div class="g4w-st-view">' + esc(old).replace(/\n/g, '<br>') + '</div></div><div><b>After (now)</b><div class="g4w-st-view">' +
+          g4wDiff(old, t).map(function (d) { return d.k === 'same' ? esc(d.t) : d.k === 'add' ? '<ins>' + esc(d.t) + '</ins>' : '<del>' + esc(d.t) + '</del>'; }).join('').replace(/\n/g, '<br>') + '</div></div></div>') +
+        '<button type="button" class="g4w-st-close">Back to my writing</button>';
+    }
+    var cl = panel.querySelector('.g4w-st-close'); if (cl) cl.onclick = function () { panel.hidden = true; panel._mode = null; ed.hidden = false; ed.focus(); };
+  }
+  function replaceNth(word, nth, nw) {
+    var walker = document.createTreeWalker(ed, NodeFilter.SHOW_TEXT), node, seen = 0, re = new RegExp('\\b' + word + '\\b', 'gi'), m;
+    while ((node = walker.nextNode())) { re.lastIndex = 0; while ((m = re.exec(node.nodeValue))) { if (seen === nth) { node.nodeValue = node.nodeValue.slice(0, m.index) + nw + node.nodeValue.slice(m.index + m[0].length); return; } seen++; } }
+  }
+  [['.g4w-st-gl', 'gl'], ['.g4w-st-sw', 'sw'], ['.g4w-st-ba', 'ba']].forEach(function (p) {
+    var b = wrap.querySelector(p[0]); if (b) b.addEventListener('click', function () { stopHear(); panel.hidden = false; paint(p[1]); panel.scrollIntoView({ block: 'nearest' }); });
+  });
+  sync();
+  return { text: text, ed: ed };
+}
+function g4wStudio() {
+  var S = DATA.ww.studio; if (!S) return;
+  (S.boxes || ['journal-writing']).forEach(function (id) {
+    var ta = document.getElementById(id); if (!ta) return;
+    var cfg = Object.assign({}, S);
+    if (S.compareLid) cfg.compare = 'oao.g4ela.ww.st.' + S.compareLid + '.' + id;
+    g4wMountStudio(ta, cfg);
+  });
+}
+function g4wDemoApply(doc, mv) {
+  var i = mv.find ? doc.indexOf(mv.find) : -1;
+  if (mv.act === 'type') return mv.find && i >= 0 ? doc.slice(0, i + mv.find.length) + mv.text + doc.slice(i + mv.find.length) : doc + mv.text;
+  if (mv.act === 'replace' && i >= 0) return doc.slice(0, i) + mv.text + doc.slice(i + mv.find.length);
+  if (mv.act === 'strike' && i >= 0) return doc.slice(0, i) + doc.slice(i + mv.find.length);
+  return doc;
+}
+function g4wDemo(D) {
+  var host = document.querySelector(D.host || (D.id ? '.g4w-demo-host[data-demo="' + D.id + '"]' : '.g4w-demo-host:not([data-demo])'));
+  if (!host) return;
+  var states = [D.doc], crossed = [[]];
+  D.moves.forEach(function (mv) {
+    states.push(g4wDemoApply(states[states.length - 1], mv));
+    crossed.push(crossed[crossed.length - 1].concat(mv.act === 'cross' && mv.find ? [mv.find] : []));
+  });
+  var N = D.moves.length, cur = -1, playing = false, timer = null, token = 0;
+  var box = document.createElement('div'); box.className = 'g4w-demo g4w-demo-talk';
+  box.innerHTML = '<div class="g4w-demo-grid"><div class="g4w-demo-pagewrap"><div class="g4w-demo-pagek">' + esc(D.pageLabel || (G4W_WHO.writer.name + '’s page')) + '</div><div class="g4w-demo-paper" aria-live="polite"></div></div>' +
+    '<div class="g4w-demo-chat" aria-live="polite"></div></div>' +
+    '<div class="g4w-demo-ask" hidden></div>' +
+    '<div class="g4w-demo-ctl"><button type="button" class="g4w-demo-back" aria-label="Back one part">◀ Back</button>' +
+    '<button type="button" class="g4w-demo-play">▶ Play</button><button type="button" class="g4w-demo-next" aria-label="Next part">Next ▶</button><span class="g4w-demo-step"></span></div>';
+  host.appendChild(box);
+  var paper = box.querySelector('.g4w-demo-paper'), chat = box.querySelector('.g4w-demo-chat'),
+      stepL = box.querySelector('.g4w-demo-step'), playB = box.querySelector('.g4w-demo-play'), askB = box.querySelector('.g4w-demo-ask');
+  function bubble(who, text, now) {
+    var w = G4W_WHO[who] ? who : (who === 'me' ? 'me' : 'guide');
+    var name = w === 'me' ? ((typeof profile === 'function' && profile() && profile().name) || 'You') : G4W_WHO[w].name;
+    return '<div class="g4w-bub g4w-bub-' + w + (now ? ' now' : '') + '">' + (w === 'me' ? '' : g4wFace(w, 40)) + '<p><b>' + esc(name) + '</b>' + esc(text) + '</p></div>';
+  }
+  function paintChat(n) {
+    var h = '';
+    if (n < 0 && D.intro) h = '<p class="g4w-demo-hint">' + esc(D.intro) + '</p>';
+    for (var k = 0; k <= Math.min(n, N - 1); k++) h += bubble(D.moves[k].who || 'guide', D.moves[k].say || '', k === n);
+    if (n >= N) h += bubble(D.endWho || 'guide', D.end || 'Now it’s your turn.', true);
+    chat.innerHTML = h;
+    var last = chat.lastElementChild; if (last) chat.scrollTop = chat.scrollHeight;
+  }
+  function crossHTML(html, n) { (crossed[n] || []).forEach(function (c) { var e = esc(c); html = html.split(e).join('<s class="g4w-d-cross">' + e + '</s>'); }); return html; }
+  function render(doc, mv, phase, n) {
+    var ci = n === undefined ? cur + 1 : n;
+    if (!mv || !mv.find || doc.indexOf(mv.find) < 0 || phase === 'after' && mv.act !== 'highlight' && mv.act !== 'glasses') { paper.innerHTML = crossHTML(esc(doc), ci).replace(/\n/g, '<br>'); return; }
+    var i = doc.indexOf(mv.find), a = crossHTML(esc(doc.slice(0, i)), ci), f = esc(mv.find), z = crossHTML(esc(doc.slice(i + mv.find.length)), ci);
+    var cls = { highlight: 'g4w-d-hl', glasses: 'g4w-d-gl', replace: 'g4w-d-x', strike: 'g4w-d-x', type: 'g4w-d-at', cross: 'g4w-d-hl' }[mv.act] || 'g4w-d-hl';
+    var inner = (crossed[ci - 1] || []).indexOf(mv.find) >= 0 ? '<s class="g4w-d-cross">' + f + '</s>' : f;
+    paper.innerHTML = (a + '<span class="' + cls + '">' + inner + '</span>' + (mv.act === 'glasses' && mv.q ? '<span class="g4w-d-q">👓 ' + esc(mv.q) + '</span>' : '') + '<span class="g4w-d-type"></span>' + z).replace(/\n/g, '<br>');
+  }
+  function typeIn(txt, done, my) {
+    var slot = paper.querySelector('.g4w-d-type'); if (!slot) { done(); return; }
+    var k = 0; (function tick() { if (my !== token) return; slot.textContent = txt.slice(0, ++k); if (k < txt.length) timer = setTimeout(tick, 34); else done(); })();
+  }
+  function showAsk() {
+    var A = D.ask; if (!A) return;
+    var KEY = 'oao.g4ela.ww.ask.' + LID + (D.id ? '.' + D.id : ''), mine = Sparkle.get(KEY, null), who = A.who || 'writer';
+    askB.hidden = false;
+    function paint() {
+      askB.innerHTML = bubble(who, A.q, !mine) +
+        '<p class="g4w-demo-askk">Tap your answer. It’s just for you and ' + esc(G4W_WHO[who].name) + '.</p><div class="g4w-opts">' +
+        A.opts.map(function (o, k) { return '<button type="button" class="g4w-opt-btn' + (mine && mine.k === k ? ' picked' : '') + '" data-k="' + k + '">' + esc(o.t) + '</button>'; }).join('') + '</div>' +
+        (mine ? bubble('me', A.opts[mine.k].t, false) + bubble(who, A.opts[mine.k].reply, true) : '');
+      askB.querySelectorAll('.g4w-opt-btn').forEach(function (b) {
+        b.onclick = function () {
+          var k = +b.dataset.k, o = A.opts[k]; mine = { k: k, t: o.t }; Sparkle.set(KEY, mine); paint();
+          if (window.innerWidth <= 760) { var lb = askB.lastElementChild, r = lb && lb.getBoundingClientRect(); if (r && r.bottom > innerHeight - 110) scrollBy({ top: r.bottom - innerHeight + 130, behavior: 'smooth' }); }
+          var clip = A.clips && A.clips[k]; if (clip) { var au = new Audio(clip); au.onerror = function () { g4wSay(o.reply, who); }; au.play().catch(au.onerror); } else g4wSay(o.reply, who);
+        };
+      });
+    }
+    paint();
+    /* the caller speaks the question, after the demo's closing line; recorded clip only */
+    return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; new Audio(A.clip).play().catch(function () {}); };
+  }
+  function show(n, animate) {
+    token++; var my = token; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
+    cur = n;
+    stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
+    box.querySelector('.g4w-demo-back').disabled = n < 0; box.querySelector('.g4w-demo-next').disabled = n >= N;
+    if (n < N) askB.hidden = true;
+    paintChat(n);
+    if (n < 0) { render(states[0], null, null, 0); return; }
+    if (n >= N) {
+      render(states[N], null, null, N); var wasPlaying = playing; playing = false; playB.textContent = '↺ Again'; var sayAsk = showAsk();
+      if (animate && wasPlaying) {
+        var then = function () { if (my === token && sayAsk) sayAsk(); };
+        if (!D.end) then();
+        else if (D.endClip) { var ae = new Audio(D.endClip); ae.onended = then; ae.onerror = function () { g4wSay(D.end, D.endWho || 'guide', then); }; ae.play().catch(ae.onerror); }
+        else g4wSay(D.end, D.endWho || 'guide', then);
+      }
+      return;
+    }
+    var mv = D.moves[n];
+    var after = function () {
+      if (my !== token) return;
+      if (mv.act === 'replace' || mv.act === 'type') render(states[n + 1], mv, 'after', n + 1);
+      if (mv.act === 'cross') render(states[n + 1], mv, 'show', n + 1);
+      if (mv.act === 'strike') { var x = paper.querySelector('.g4w-d-x'); if (x) x.classList.add('gone'); setTimeout(function () { if (my === token) render(states[n + 1], null, null, n + 1); }, 500); }
+    };
+    if (!animate) { if (mv.act === 'highlight' || mv.act === 'glasses') render(states[n], mv, null, n + 1); else render(states[n + 1], mv, 'after', n + 1); return; }
+    render(states[n], mv.act === 'none' ? null : mv, null, n);
+    var spoken = false, moved = false;
+    function both() { if (spoken && moved && playing && my === token) timer = setTimeout(function () { show(cur + 1, true); }, 650); }
+    var moveDone = function () { after(); moved = true; both(); };
+    if (mv.act === 'type' || mv.act === 'replace') setTimeout(function () { typeIn(mv.text, moveDone, my); }, mv.act === 'replace' ? 900 : 300);
+    else setTimeout(moveDone, mv.act === 'none' ? 100 : 900);
+    var clip = D.clips && D.clips[n];
+    if (clip) { var au = new Audio(clip); au.onended = function () { spoken = true; both(); }; au.onerror = function () { g4wSay(mv.say, mv.who, function () { spoken = true; both(); }); }; au.play().catch(au.onerror); }
+    else g4wSay(mv.say || '', mv.who, function () { spoken = true; both(); });
+  }
+  /* leaving the step stops the talk */
+  document.addEventListener('click', function (e) {
+    if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; }
+  });
+  playB.addEventListener('click', function () {
+    if (playing) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; return; }
+    audioStopAll(); playing = true; playB.textContent = '⏸ Pause'; show(cur >= N - 1 ? 0 : cur + 1, true);
+  });
+  box.querySelector('.g4w-demo-next').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.min(N, cur + 1), true); });
+  box.querySelector('.g4w-demo-back').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.max(-1, cur - 1), false); });
+  show(-1);
+}
+function g4wGuess() {
+  (DATA.ww.guess || []).forEach(function (G) {
+    var host = document.querySelector('.g4w-guess-host[data-guess="' + G.id + '"]'); if (!host || host._g) return; host._g = 1;
+    var KEY = 'oao.g4ela.ww.guess.' + LID + '.' + G.id, mine = Sparkle.get(KEY, null);
+    var rv = G.reveal && document.querySelector(G.reveal);
+    function paint() {
+      host.innerHTML = '<div class="g4w-guess"><p class="g4w-guess-q">' + esc(G.q) + '</p><div class="g4w-opts">' +
+        G.opts.map(function (o, k) {
+          var cls = mine === null ? '' : (o.ok ? ' right' : (mine === k ? ' wrong' : ' dim'));
+          return '<button type="button" class="g4w-opt-btn g4w-guess-btn' + cls + '" data-k="' + k + '"' + (mine !== null ? ' aria-pressed="' + (mine === k) + '"' : '') + '>' + esc(o.t) + '</button>';
+        }).join('') + '</div>' +
+        (mine !== null ? '<p class="g4w-guess-why ' + (G.opts[mine].ok ? 'ok' : 'no') + '">' + (G.opts[mine].ok ? '✅ ' : '🤔 ') + esc(G.opts[mine].why) + '</p>' +
+          (G.opts[mine].ok ? '' : '<p class="g4w-guess-why ok">✅ ' + esc(G.opts.filter(function (o) { return o.ok; })[0].why) + '</p>') +
+          (G.more ? '<p class="g4w-guess-more">' + esc(G.more) + '</p>' : '') : '') + '</div>';
+      host.querySelectorAll('.g4w-guess-btn').forEach(function (b) {
+        b.onclick = function () {
+          if (mine !== null) return;
+          mine = +b.dataset.k; Sparkle.set(KEY, mine); paint();
+        };
+      });
+      if (rv) rv.classList.toggle('show', mine !== null);
+    }
+    paint();
+  });
+}
+function g4wNbSave(page) {
+  var L = Sparkle.get(G4W_NB, []) || [], i = L.map(function (x) { return x.lid; }).indexOf(page.lid), first = i < 0;
+  page.t = Date.now(); if (first) L.push(page); else L[i] = page;
+  Sparkle.set(G4W_NB, L); return first;
+}
+function g4wNbShelf(nowLid, fresh) {
+  var L = Sparkle.get(G4W_NB, []) || []; if (!L.length) return '';
+  return '<div class="g4w-nb' + (fresh ? ' fresh' : '') + '"><div class="g4w-nb-h">📒 My Writer’s Notebook' + (fresh ? ' <span class="g4w-nb-saved">Page saved!</span>' : '') + '</div><div class="g4w-nb-row">' +
+    L.map(function (p) {
+      return '<details class="g4w-nb-page' + (p.lid === nowLid ? ' now' : '') + '"><summary><span class="g4w-nb-l">Lesson ' + esc(p.lid) + '</span><b>' + esc(p.title) + '</b></summary><div class="g4w-nb-text">' + esc(p.text).replace(/\n/g, '<br>') + '</div></details>';
+    }).join('') + '<div class="g4w-nb-page next" aria-hidden="true"><span class="g4w-nb-l">Next</span><b>Your next page</b></div></div>' +
+    '<p class="g4w-nb-note">Your notebook remembers your pages on this computer.</p></div>';
+}
+function g4wCheck() {
+  var W = DATA.ww.check; if (!W) return;
+  var host = document.querySelector('.g4w-wwcheck-host'), box = document.getElementById(W.box || 'journal-writing');
+  if (!host || !box || host._w) return; host._w = 1;
+  var KEY = 'oao.g4ela.ww.wwcheck.' + LID, on = Sparkle.get(KEY, []) || [];
+  function paint() {
+    var wrote = (box.value || '').trim().length >= (W.min || 10), all = on.length >= W.items.length && wrote;
+    var fresh = false;
+    if (all && true) fresh = g4wNbSave({ lid: LID, title: W.title || 'My writing', text: box.value.trim() });
+    host.innerHTML = '<ul class="g4w-seed-checks g4w-wwc">' + W.items.map(function (t, i) {
+        var ok = on.indexOf(i) >= 0;
+        return '<li><button type="button" class="g4w-wwc-btn' + (ok ? ' ok' : '') + '" data-i="' + i + '" aria-pressed="' + ok + '"><span aria-hidden="true">' + (ok ? '✅' : '⬜') + '</span> ' + esc(t) + '</button></li>';
+      }).join('') + '</ul>' +
+      (!wrote ? '<p class="g4w-seed-notyet">Write in your box first. Then these lines will save your page.</p>' : '') +
+      (all ? '<p class="g4w-seed-next">' + esc(W.next || '') + '</p>' : '') +
+      (all ? g4wNbShelf(LID, fresh) : '');
+    host.querySelectorAll('.g4w-wwc-btn').forEach(function (b) {
+      b.onclick = function () { var i = +b.dataset.i, k = on.indexOf(i); if (k >= 0) on.splice(k, 1); else on.push(i); Sparkle.set(KEY, on); paint(); };
+    });
+  }
+  box.addEventListener('input', function () { clearTimeout(host._t); host._t = setTimeout(paint, 400); });
+  paint();
+}
+/* what the student wrote on earlier days of this essay, above today's box: the notebook page if there is one,
+   otherwise the Workshop entry that lesson saved (oao.g4ela.writing) */
+function g4wPageCarry() {
+  var C = DATA.ww.carry || [], host = document.querySelector('.g4w-carry-host'); if (!host || !C.length) return;
+  var nb = Sparkle.get(G4W_NB, []) || [], old = Sparkle.get('oao.g4ela.writing', {}) || {};
+  var pages = C.map(function (c) {
+    var p = nb.filter(function (x) { return String(x.lid) === c.lid; })[0];
+    var t = old[c.lid] && old[c.lid].text || p && p.text || '';
+    return { lid: c.lid, title: c.title, text: t.trim() };
+  }).filter(function (p) { return p.text; });
+  host.innerHTML = pages.length
+    ? '<div class="g4w-page-carry"><div class="g4w-carry-k">📒 ' + esc(DATA.ww.carryTitle || 'Your writing so far') + '</div><div class="g4w-carry-pages">' + pages.map(function (p) {
+        return '<div class="g4w-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div></div>'
+    : '<p class="g4w-carry-none">📒 Open your own essay document. Your earlier writing isn’t saved on this computer.</p>';
+}
+function buildWW() {
+  var W = DATA.ww; if (!W) return;
+  ['guide', 'writer'].forEach(function (k) { var o = (W.who || {})[k] || {}; for (var p in o) G4W_WHO[k][p] = o[p]; });
+  var goal = document.querySelector('.g4w-goal'), act = goal && goal.closest('.activity'); if (!act) return;
+  /* the week path and the notebook pages do these two jobs now */
+  act.querySelectorAll('.spk-goal, .spk-earlier').forEach(function (g) { g.remove(); });
+  /* the guide's recorded clip belongs with the goal it says */
+  var clip = act.querySelector(':scope > [data-spk-slot="workshop"]'); if (clip) goal.insertBefore(clip, goal.firstChild);
+  var ra = clip && clip.querySelector('.spk-readalong summary'); if (ra) ra.textContent = '📄 Read ' + G4W_WHO.guide.name + '’s words instead';
+  goal.querySelectorAll('.g4w-hear-eg').forEach(function (b) {
+    b.onclick = function () {
+      if (b.classList.contains('on')) { speechSynthesis.cancel(); return; }
+      audioStopAll(); b.classList.add('on');
+      g4wSay(b.parentNode.querySelector('.g4w-eg-t').textContent, 'guide', function () { b.classList.remove('on'); });
+    };
+  });
+  if (W.demo) g4wDemo(W.demo);
+  g4wGuess(); g4wPageCarry(); g4wStudio(); g4wCheck();
+}
+
 function boot() {
   /* Each step is isolated. Previously all eighteen sat inside one
      try/catch, so a lesson whose DATA was missing a key — no DOL pair,
@@ -5336,6 +5826,7 @@ function buildWordSay() {
     ['wordgame',    buildWordGame],
     ['watch',       liftWatchBlock],
     ['media',       buildMedia],
+    ['ww',          buildWW],
     ['captions',    captionAllFilms],
     ['bridgekit',   buildBridgeKit],
     ['ntskit',      buildNtsKit],

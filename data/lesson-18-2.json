@@ -295,10 +295,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Zoom in on one word in your quote.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Zoom in on one word in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -338,5 +340,150 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam zooms in on one word",
+   "doc": "The narrator says “she answered politely.” That shows courage.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my quote from Chapter 1, and what I wrote after it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This tells me what you think. But it doesn’t tell me how the quote proves it.",
+     "find": "That shows courage."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "You’re right. I’ll take that out and look at the quote again.",
+     "find": " That shows courage."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Pick one word. What about this one? How else could she have answered him?",
+     "find": "politely"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Politely. Not loudly, not in a whisper, not running for her mother.",
+     "find": "politely.”",
+     "text": " Politely. Not loudly, not in a whisper, not running for her mother."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So that one word tells you Annemarie chose how to act. That’s courage.",
+     "find": "for her mother.",
+     "text": " That single word tells you Annemarie chose how to act. She wasn’t reacting; she was deciding. That’s courage."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I see it. You told me what the word isn’t. Then you told me what it shows.",
+     "find": "chose how to act"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one word from your quote and tell why it matters.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you choose your word?",
+    "opts": [
+     {
+      "t": "Find a word that tells how someone acts",
+      "reply": "That’s what I did. Politely tells how she answered."
+     },
+     {
+      "t": "Find the strongest verb",
+      "reply": "Good idea. Ask why the author didn’t use a plainer one."
+     },
+     {
+      "t": "Cover each word and see which one I miss",
+      "reply": "I like that. If the sentence falls flat without it, that’s your word."
+     },
+     {
+      "t": "I don’t have a quote yet",
+      "reply": "Go back to your chapter. Copy one short line exactly, with quotation marks."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise plodded past the sleeping hare. Why does the word plodded matter?",
+    "opts": [
+     {
+      "t": "Not ran, not raced. Plodded tells you he was slow, but he kept going.",
+      "ok": true,
+      "why": "Yes! It says what the word isn’t. Then it tells what the word shows."
+     },
+     {
+      "t": "Plodded is a verb, and it tells about the past.",
+      "ok": false,
+      "why": "That’s true, but it doesn’t tell what the word shows about the tortoise."
+     },
+     {
+      "t": "The tortoise went by the hare.",
+      "ok": false,
+      "why": "That tells what happened again. It never explains the word plodded."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My zoom-in",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My zoom-in",
+   "items": [
+    "I picked one word from my quote.",
+    "I told what that word shows.",
+    "I wrote 3 sentences about it."
+   ],
+   "next": "Next time, you’ll tie each body paragraph back to your claim.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "17.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "18.1",
+    "title": "My stretched SO-WHAT"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }

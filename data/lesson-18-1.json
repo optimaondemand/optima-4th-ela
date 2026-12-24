@@ -319,10 +319,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Stretch one of your SO-WHATs.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Stretch one SO-WHAT in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -335,5 +337,141 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam stretches his SO-WHAT",
+   "doc": "That kind of calm under fear takes real courage.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the so-what from my essay. It’s about Annemarie and the soldier in Chapter 1. It’s only one sentence."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You say it takes real courage. Why should I believe you? Tell me what most children would do.",
+     "find": "takes real courage"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Okay. A scared kid usually freezes or shouts.",
+     "find": "real courage.",
+     "text": " A scared kid usually freezes or shouts."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I’ll tell what Annemarie did instead. She answered the soldier’s question carefully.",
+     "find": "freezes or shouts.",
+     "text": " Annemarie did neither. She answered the soldier’s question carefully, knowing her sister’s safety might depend on every word."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I want to end with a picture. That is courage on a knife’s edge.",
+     "find": "every word.",
+     "text": " That is courage on a knife’s edge."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A knife’s edge is thin, and one slip hurts. So I can see how careful she had to be. That’s a strong ending.",
+     "find": "on a knife’s edge"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one so-what and stretch it.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you add first?",
+    "opts": [
+     {
+      "t": "What most people would do",
+      "reply": "That’s where I started too. Try: Most people would."
+     },
+     {
+      "t": "An example from the book",
+      "reply": "Good. Tell exactly what your character did in that moment."
+     },
+     {
+      "t": "A picture to end with",
+      "reply": "Fun! Think of something you can see or touch that fits your idea."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your so-what out loud. Then ask: why should anyone believe me?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "SO-WHAT: The tortoise never gives up. Which sentence adds a contrast?",
+    "opts": [
+     {
+      "t": "Most racers would quit once the hare was out of sight.",
+      "ok": true,
+      "why": "Yes! It tells what most racers would do, so the tortoise stands out."
+     },
+     {
+      "t": "The tortoise has a hard green shell.",
+      "ok": false,
+      "why": "That tells how he looks. It doesn’t tell what other racers would do."
+     },
+     {
+      "t": "The tortoise never, ever gives up.",
+      "ok": false,
+      "why": "That says the same thing again. A contrast tells what others would do."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My stretched SO-WHAT",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My stretched SO-WHAT",
+   "items": [
+    "I told what most people would do.",
+    "I gave an example of what my character did.",
+    "I ended with a picture the reader can see."
+   ],
+   "next": "Next time, you’ll zoom in on one word from a quote.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "17.4",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "carryTitle": "Your body paragraphs"
  }
 }

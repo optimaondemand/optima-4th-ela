@@ -2484,10 +2484,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Knot each body paragraph.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write a knot sentence for each body paragraph in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2514,6 +2516,153 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam ties his knots",
+   "doc": "My claim: Annemarie shows real courage in Ch. 1.\nBody 1 ends: That is courage on a knife’s edge.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my claim, made short. And here’s how my first body paragraph ends."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like this ending. But a reader could forget what you’re trying to prove.",
+     "find": "That is courage on a knife’s edge."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "The key word in my claim is courage. I’ll use it in one more sentence.",
+     "find": "real courage"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And that is exactly why Annemarie’s actions in Chapter 1 show real courage, not just luck.",
+     "find": "knife’s edge.",
+     "text": " And that is exactly why Annemarie’s actions in Ch. 1 show real courage, not just luck."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There’s your knot. The word courage is back, so I remember your claim.",
+     "find": "not just luck"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My second paragraph needs its own knot. Annemarie’s instinct to protect Kirsti is courage of the most everyday kind.",
+     "find": "not just luck.",
+     "text": "\nBody 2 ends: Annemarie’s instinct to protect Kirsti is courage of the most everyday kind."
+    }
+   ],
+   "end": "Now it’s your turn. Write one knot for each body paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s the key word in your claim?",
+    "opts": [
+     {
+      "t": "Courage",
+      "reply": "Same as mine! Make sure your knot tells about your own paragraph."
+     },
+     {
+      "t": "Loyalty",
+      "reply": "Good one. Use the word loyalty, or loyal, in each knot."
+     },
+     {
+      "t": "A different word",
+      "reply": "Check your claim. Is that the word you’re trying to prove?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your claim again. Look for the word that names what your character shows."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The tortoise is determined. Which last sentence is a knot?",
+    "opts": [
+     {
+      "t": "Every slow step shows how determined the tortoise is.",
+      "ok": true,
+      "why": "Yes! It uses determined, the key word from the claim."
+     },
+     {
+      "t": "The race was over before lunch.",
+      "ok": false,
+      "why": "That tells when the race ended. The key word, determined, isn’t there."
+     },
+     {
+      "t": "The hare was a very fast runner.",
+      "ok": false,
+      "why": "That’s about the hare. The claim is about the tortoise."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My knot sentences",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My knot sentences",
+   "items": [
+    "I found the key word in my claim.",
+    "I wrote one knot for each body paragraph.",
+    "Each knot uses my key word."
+   ],
+   "next": "Next time, you’ll put all five moves into one paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "17.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "18.1",
+    "title": "My stretched SO-WHAT"
+   },
+   {
+    "lid": "18.2",
+    "title": "My zoom-in"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }
 </script>
@@ -3199,49 +3348,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Evidence + Drafting</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Elaborate + Explain</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: each body paragraph should end by connecting back to your CLAIM. Don&rsquo;t leave the reader hanging &mdash; remind them of the big idea.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has stretched SO-WHATs and zoom-ins. Today he adds a closing sentence to each body paragraph that connects back to his big claim about courage.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s body 1 ends: <em>That is courage on a knife&rsquo;s edge.</em> (Strong &mdash; but doesn&rsquo;t mention his claim.)</div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s body 1 NOW ends: <em>That is courage on a knife&rsquo;s edge. And that is exactly why Annemarie&rsquo;s actions in Ch. 1 show real courage, not just luck.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam added one sentence that PULLS the paragraph back to his claim. The reader is reminded WHY this paragraph matters. It&rsquo;s like tying a knot at the end of a stitch.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>tie each body paragraph back to your claim</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A knot is a last sentence that uses a key word from your claim. For example, my claim is: The third pig is wise. My knot is: Choosing bricks is what a wise pig would do. The word wise ties it back.</p></div>
+        <p class="g4w-arc-k">This week: make your body paragraphs stronger</p><ol class="g4w-arc"><li class="done">Stretch</li><li class="done">Zoom</li><li class="now">Knot</li><li>Combine</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Knot the Stitch</div>
-        <p style="font-size:14px;">Each body paragraph ends with a sentence that includes a KEY WORD from your claim.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s knots (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:8px;"><strong>Claim&rsquo;s key word:</strong> COURAGE</div><div style="background:#E8F1E8;border-radius:6px;padding:8px;margin-bottom:6px;"><strong style="color:#4A7C2E;">Body 1 knot:</strong> That is exactly why her actions in Ch. 1 show real courage, not just luck.</div><div style="background:#E8F1E8;border-radius:6px;padding:8px;"><strong style="color:#4A7C2E;">Body 2 knot:</strong> Annemarie&rsquo;s instinct to protect Kirsti is courage of the most everyday kind.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; knot each body paragraph:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>The KEY WORD from my claim:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>Body 1 knot sentence:</strong> ____________________________________</p><p style="margin:0;"><strong>Body 2 knot sentence:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam ties his knots</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the knot</h3>
+      <p class="g4w-ww-say">Read the claim. Then tap the last sentence that ties back to it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: tie your knots</h3>
+      <p class="g4w-ww-say">Find the key word in your claim. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write ONE knot sentence for each of your body paragraphs. Each must include the key word from your claim (courage or loyalty).</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Body 1 knot: That is exactly why ___ shows real ___. Body 2 knot: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;That is exactly why ___ shows real ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;___ is ___ of the most ___ kind.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;In this moment, ___ proves that ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Write ONE knot sentence for each of your body paragraphs. Each must include the key word from your claim (courage or loyalty).</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Body 1 knot: That is exactly why ___ shows real ___. Body 2 knot: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
