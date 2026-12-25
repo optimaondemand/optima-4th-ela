@@ -2493,13 +2493,157 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Reread your essay and make two changes that make it stronger.",
-    "In the box, tell what you changed and why.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 changes and your reasons in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam revises his essay",
+   "doc": "They heard “Go Down, Moses,” and they knew it was time to move. First she went to check the road. Songs were a good way to talk.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is part of my second body paragraph. I’m not fixing spelling today. I’m looking at my ideas."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She checked the road first? Then why do I hear about it second?",
+     "find": "First she went to check the road."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "You’re right. I’ll put it in the order it happened.",
+     "find": "They heard “Go Down, Moses,” and they knew it was time to move. First she went to check the road.",
+     "text": "First she went to check the road. Then they heard “Go Down, Moses,” and they knew it was time to move."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And good is a weak word. What kind of way was it? A secret way.",
+     "find": "a good way",
+     "text": "a secret way"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I’ll write down one change and my reason.",
+     "find": "way to talk.",
+     "text": "\nChange 1: I moved “First she went to check the road,” because it happened first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me the change and the reason. The reason shows you did it on purpose.",
+     "find": "because it happened first"
+    }
+   ],
+   "end": "Now it’s your turn. Read your essay and make two changes.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you look at first?",
+    "opts": [
+     {
+      "t": "Are my ideas clear?",
+      "reply": "Read one paragraph to somebody. Ask them to tell it back to you."
+     },
+     {
+      "t": "Is it in a good order?",
+      "reply": "Good. Try moving one sentence and read it again."
+     },
+     {
+      "t": "Can I use stronger words?",
+      "reply": "Look for good, nice and a lot. Swap one."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Find the paragraph you like least. Start there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which change is a revision?",
+    "opts": [
+     {
+      "t": "“Bees make noise” turns into “Bees hum all day long.”",
+      "ok": true,
+      "why": "Yes! Hum is a stronger word, and now the reader can hear it."
+     },
+     {
+      "t": "“bees hum.” turns into “Bees hum.”",
+      "ok": false,
+      "why": "That fixes a capital letter. It’s editing, and that comes next time."
+     },
+     {
+      "t": "“Bees hum” turns into “Bees hum.”",
+      "ok": false,
+      "why": "That adds a period. It’s editing, and that comes next time."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My 2 revisions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My 2 revisions",
+   "items": [
+    "I made 2 changes in my essay.",
+    "I told what I changed.",
+    "I told why each change makes it stronger."
+   ],
+   "next": "Next time, you’ll edit for spelling, capitals and commas.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   },
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }
 </script>
 </head>
@@ -3297,21 +3441,33 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-        <span class="wp-step done"><span class="wp-step-mark">✓</span><span class="wp-step-name">Draft</span><span class="wp-step-wk">Wk 23&ndash;24</span></span>
-        <span class="wp-step current"><span class="wp-step-mark">★</span><span class="wp-step-name">Revise</span><span class="wp-step-wk">Wk 25 D1</span></span>
-        <span class="wp-step"><span class="wp-step-mark">○</span><span class="wp-step-name">Edit</span><span class="wp-step-wk">Wk 25 D2</span></span>
-        <span class="wp-step"><span class="wp-step-mark">○</span><span class="wp-step-name">Publish</span><span class="wp-step-wk">Wk 25 D3</span></span>
-        <span class="wp-step"><span class="wp-step-mark">○</span><span class="wp-step-name">Present</span><span class="wp-step-wk">Wk 25 D4</span></span>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>make 2 changes that make your essay stronger</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell what you changed, and tell why. For example: I changed “bees go to flowers” to “bees zoom to flowers,” because zoom shows how fast they fly.</p></div>
+        <p class="g4w-arc-k">This week: polish and share your essay</p><ol class="g4w-arc"><li class="now">Revise</li><li>Edit</li><li>Publish</li><li>Present</li></ol>
       </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> REVISE your expository essay. Revising means improving your <strong>ideas</strong>, <strong>organization</strong>, and <strong>word choice</strong> &mdash; not fixing spelling yet.</p></div>
+      <h3 class="chapter-section-title g4w-h">Sam revises his essay</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the revision</h3>
+      <p class="g4w-ww-say">Revising makes ideas, order or words stronger. Tap the change that does that.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">What to look for</h3>
+      <p class="g4w-ww-say">Read the questions. Then ask them about your essay.</p>
       <div class="key-concept" style="margin-bottom:14px;">
         <div class="key-concept-label">📋 What Revision Looks Like</div>
         <p style="font-size:14px;">Reread your essay. Ask yourself: Are my ideas clear? Is my information in a logical order? Are there stronger words I could use? Make at least <strong>TWO changes</strong> that strengthen your writing.</p>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Describe at least two changes you made and explain why each one strengthens your essay.</p></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your 2 revisions</h3>
+      <p class="g4w-ww-say">Open your essay. Make 2 changes. Then tell what you changed and why.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Describe at least two changes you made and explain why each change strengthens your essay.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Revision" placeholder="Change 1: I changed ___ because ___. Change 2: I changed ___ because ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

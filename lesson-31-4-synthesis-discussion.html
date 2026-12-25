@@ -2415,11 +2415,149 @@ body {
   {
    "find": "Writing Connection",
    "steps": [
-    "Write one sentence: your theme across the books and in real life.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your one sentence in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes one big sentence",
+   "doc": "Across all five books I read this year, the theme of helping is good.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I need one sentence for the whole year. No pressure!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good is a sleepy word. What do your books show about helping?",
+     "find": "is good"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They show that one small act can change somebody’s whole life.",
+     "find": "is good.",
+     "text": "shows that one small act can change somebody’s whole life."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Hoo! Now bring it home. Is that true outside of books?",
+     "find": "one small act"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It is, because people remember who helped them.",
+     "find": "whole life.",
+     "text": "whole life, and this is true in real life because people remember who helped them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your theme, what it means and why it’s true, all in one sentence.",
+     "find": "people remember who helped them"
+    }
+   ],
+   "end": "Now it’s your turn. Name your theme first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part do you need to work on?",
+    "opts": [
+     {
+      "t": "What my theme means",
+      "reply": "Cover up your books. What did they teach you?"
+     },
+     {
+      "t": "Real life",
+      "reply": "Look at what you wrote in Lesson 31.1. You already have an example."
+     },
+     {
+      "t": "Making it one sentence",
+      "reply": "Write two sentences first. Then join them with and."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with: Across all five books I read this year."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence says the most?",
+    "opts": [
+     {
+      "t": "Honesty shows that one hard truth can save you from ten more lies.",
+      "ok": true,
+      "why": "Yes! It tells what honesty does."
+     },
+     {
+      "t": "Honesty is an important theme.",
+      "ok": false,
+      "why": "It names the theme, but what does it mean?"
+     },
+     {
+      "t": "Books teach us lessons about honesty.",
+      "ok": false,
+      "why": "Which lessons? This one doesn’t say."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My final sentence",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My final sentence",
+   "items": [
+    "I named my theme.",
+    "I told what it means across my books.",
+    "I told why it’s true in real life."
+   ],
+   "next": "Next week, you’ll polish your work and share it.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My theme in real life"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }
 </script>
 </head>
@@ -3150,17 +3288,40 @@ Of prancing Poetry &mdash;</div>
   <div class="activity bl-gold" data-std="ELA.4.C.1.4" data-std-id="31.4-11">
     <div class="activity-head"><div class="activity-num" style="background:#C7922C;">B</div><div><div class="activity-title">✍️ Part B: Writing Connection</div><div class="activity-sub">Write your final comparison sentence for the year.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>say what your theme means in one strong sentence</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell what it means, not just that it’s good. For example: “Patience is nice” is too plain. Try this: Patience shows that slow work can win, and that’s true in real life because gardens don’t grow in a day.</p></div>
+        <p class="g4w-arc-k">This week: compare your books</p><ol class="g4w-arc"><li class="done">Theme in real life</li><li class="done">Two characters</li><li class="done">Comparison paragraph</li><li class="now">Final sentence</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam writes one big sentence</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the strong sentence</h3>
+      <p class="g4w-ww-say">A strong sentence tells what the theme means. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Think first</h3>
+      <p class="g4w-ww-say">Read this and think about it. You don’t write yet.</p>
       <div class="callout callout-think">
         <span class="callout-icon">💭</span>
         <p>This is your final writing task for the year. You have read five extraordinary books, compared themes, and thought hard about what those themes mean. Now put it all in one sentence.</p>
       </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your final sentence</h3>
+      <p class="g4w-ww-say">Use the theme you traced all week. Then write one sentence.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="q-block"><div class="q-text"><span class="q-num">B</span>Write your <strong>FINAL comparison sentence</strong> &mdash; a one-sentence takeaway that captures what your theme means across all the novels <em>and</em> in real life. This should be specific, not generic. Don&rsquo;t write &ldquo;books teach us important lessons.&rdquo; Write what <em>your</em> theme &mdash; the one you traced all week &mdash; actually means.</div><div class="q-hint">Start by naming your theme. Then say what it means across all five books. Then connect it to something true in real life.</div></div>
-      <div class="task-box" style="margin-bottom:12px;background:#FFF8F0;border-color:#F5E6C8;">
+      <div class="textbox-prompt">Write one strong, specific takeaway sentence about what your year&rsquo;s theme means across all five books and in real life.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing: Final Takeaway" style="min-height:80px;" placeholder="Across all five books I read this year, the theme of... shows that... and this is true in real life because..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <div class="task-box" style="margin-bottom:12px;background:#FFF8F0;border-color:#F5E6C8;">
         <div class="task-label">✏️ Sentence Frame (use this or write your own)</div>
         <div class="task-sentence" style="border-left-color:#C7922C;font-size:14px;">Across all five books I read this year &mdash; <em>Mrs. Frisby and the Rats of NIMH</em>, <em>Anne of Green Gables</em>, <em>Number the Stars</em>, <em>Freedom Train: The Story of Harriet Tubman</em>, and <em>Prince Caspian</em> &mdash; the theme of [your theme] shows that [what this means], and this is true in real life because [connection].</div>
       </div>
-      <div class="textbox-prompt">Write one strong, specific takeaway sentence about what your year&rsquo;s theme means across all five books and in real life.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing: Final Takeaway" style="min-height:80px;" placeholder="Across all five books I read this year, the theme of... shows that... and this is true in real life because..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
   

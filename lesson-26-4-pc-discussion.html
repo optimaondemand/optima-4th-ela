@@ -2064,9 +2064,12 @@ body {
   {
    "find": "Writing Connection",
    "steps": [
-    "Read the prompt.",
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
     "Write your reflection in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2074,6 +2077,145 @@ body {
   "src": "plates/pc-ch2.jpg",
   "alt": "The roofless ruin of a great stone hall, its tall arches open to the sky and hung with ivy.",
   "credit": "From Chapter 2. The Transept of Tintern Abbey, J. M. W. Turner, 1794. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam explains what a writer does well",
+   "doc": "L. M. Montgomery is good at describing places.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Mine is about the writer of Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good at it how? I mend books all day, and I look at one page at a time. Pick one thing she does.",
+     "find": "good at describing places"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "One thing she does well is use color.",
+     "find": "L. M. Montgomery is good at describing places.",
+     "text": "One thing L. M. Montgomery does well is use color."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Here’s my example. In Chapter 2, she says the air under the apple trees is a purple twilight.",
+     "find": "use color.",
+     "text": " In Chapter 2, she says the air under the apple trees is “a purple twilight.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And what did that do for you when you read it?",
+     "find": "“a purple twilight.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I could see what time of day it was, and I wanted to ride through it, too.",
+     "find": "purple twilight.”",
+     "text": " She never says it’s getting late. The color shows me, and it makes me want to ride through it, too."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what she does, where she does it and what it does to you.",
+     "find": "The color shows me"
+    }
+   ],
+   "end": "Now it’s your turn. Choose one thing Lewis does well.",
+   "ask": {
+    "who": "writer",
+    "q": "What did you notice Lewis doing?",
+    "opts": [
+     {
+      "t": "He describes places",
+      "reply": "Pick one place. Find the words that let you see it."
+     },
+     {
+      "t": "He uses sounds and smells",
+      "reply": "Good. Find one you could almost hear."
+     },
+     {
+      "t": "He makes me wonder",
+      "reply": "Nice. Find a clue he gave you before he told you the answer."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of the part you remember best. Go back and see how he wrote it."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The writer uses sounds well. Which sentence proves it?",
+    "opts": [
+     {
+      "t": "The gate creaks and the dry leaves crunch, so I can hear someone coming.",
+      "ok": true,
+      "why": "Yes! It gives the sounds and tells what they do for the reader."
+     },
+     {
+      "t": "The writer is really good at sounds.",
+      "ok": false,
+      "why": "That’s the claim again. Which sounds?"
+     },
+     {
+      "t": "The story takes place in the fall.",
+      "ok": false,
+      "why": "That tells when. It isn’t a sound."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What Lewis does well",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What Lewis does well",
+   "items": [
+    "I named one thing Lewis does well.",
+    "I gave an example from this week’s chapters.",
+    "I told what it helped me see or feel."
+   ],
+   "next": "Next week, you’ll compare characters.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "26.1",
+    "title": "Two places compared"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
  }
 }
 </script>
@@ -2824,9 +2966,28 @@ The trees lean close as if to say,
   <div class="activity bl-gold" data-std="ELA.4.C.1.4" data-std-id="26.4-12">
     <div class="activity-head"><div class="activity-num" style="background:#C7922C;">C</div><div><div class="activity-title">&#x270F;&#xFE0F; Writing Connection &mdash; Week Closer</div><div class="activity-sub">Reflect on Lewis&rsquo;s craft as a writer.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>name one thing the writer does well, and prove it</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Name it, then show it. For example: The person who told “The Three Little Pigs” uses repeating words well. The wolf says he’ll huff and puff at every house, so you know what’s coming, and you want to join in.</p></div>
+        <p class="g4w-arc-k">This week: how a writer builds a world</p><ol class="g4w-arc"><li class="done">Compare places</li><li class="done">One small sound</li><li class="done">Describe a character</li><li class="now">Explain Lewis’s craft</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam explains what a writer does well</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the proof</h3>
+      <p class="g4w-ww-say">Read the claim. Then tap the sentence that proves it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: explain what Lewis does well</h3>
+      <p class="g4w-ww-say">Choose one thing. Find one example from Chapters 1 to 3. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <p>You&rsquo;ve now spent a week inside C.S. Lewis&rsquo;s fantasy world. Write 3&ndash;4 sentences: What is ONE thing Lewis does well as a writer to help you SEE and FEEL the setting of Narnia? Give a specific example from this week&rsquo;s reading.</p>
       <div class="textbox-prompt">Choose one thing Lewis does well &mdash; describing places, using sensory details, building mystery &mdash; and give an example.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Lewis's craft" placeholder="One thing Lewis does well as a writer is..." oninput="autoSave(this);gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

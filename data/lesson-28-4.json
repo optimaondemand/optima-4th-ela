@@ -254,10 +254,153 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Decide what makes a good leader.",
-    "Write five to seven sentences: your claim, two pieces of evidence from Ch. 7–9, and why they prove it.",
-    "Use two complex sentences. Then tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your leadership paragraph in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes about a leader",
+   "doc": "A good leader is good. Harriet Tubman was a good leader.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using Harriet Tubman, because I just wrote about her."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That doesn’t tell me much. What does a good leader do?",
+     "find": "A good leader is good."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A good leader takes the danger first.",
+     "find": "A good leader is good.",
+     "text": "A good leader takes the danger first."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Here’s my evidence. She checked the road alone because someone could have been waiting there.",
+     "find": "Harriet Tubman was a good leader.",
+     "text": "For example, Harriet Tubman left her group hiding and checked the road alone because someone could have been waiting there (Sterling, p. 97)."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "One more, from Chapter 14. When she looked back on her trips, she could say, I never lost a passenger.",
+     "find": "p. 97).",
+     "text": " When she looked back on her trips, she could say, “I never lost a passenger” (Ch. 14)."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And what it shows. People follow a leader who goes first.",
+     "find": "(Ch. 14).",
+     "text": " This shows that people will follow a leader who goes first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your last sentence goes back to your claim. That’s how I know your evidence belongs here.",
+     "find": "a leader who goes first"
+    }
+   ],
+   "end": "Now it’s your turn. Decide what a good leader does.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your claim?",
+    "opts": [
+     {
+      "t": "Think of a leader I’d follow",
+      "reply": "Good. What does that person do? That’s your claim."
+     },
+     {
+      "t": "Think of a leader who got it wrong",
+      "reply": "Smart. A good leader does the opposite."
+     },
+     {
+      "t": "Look at my notes",
+      "reply": "Nice. Find two choices that have something in common."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this out loud: I would follow someone who."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The tortoise is patient. Which sentence is evidence?",
+    "opts": [
+     {
+      "t": "He kept walking, even when the hare was far ahead.",
+      "ok": true,
+      "why": "Yes! It’s something he did, and it proves he’s patient."
+     },
+     {
+      "t": "The tortoise is very patient.",
+      "ok": false,
+      "why": "That’s the claim again. What did he do?"
+     },
+     {
+      "t": "Tortoises are my favorite animal.",
+      "ok": false,
+      "why": "That’s an opinion about tortoises. It doesn’t prove he’s patient."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What makes a good leader",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What makes a good leader",
+   "items": [
+    "My claim tells what a good leader does.",
+    "I gave 2 pieces of evidence from Chapters 7 to 9.",
+    "I told what my evidence shows."
+   ],
+   "next": "Next week, you’ll write about the theme.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "27.4",
+    "title": "My comparison paragraph"
+   }
+  ],
+  "carryTitle": "A paragraph you already wrote",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }

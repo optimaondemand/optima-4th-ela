@@ -5272,7 +5272,7 @@ function buildVirtue4() {
                  demo: { title, doc, moves: [{who, act, say, find, text}], end, ask },
                  guess: [{ id, q, opts: [{t, ok, why}] }],
                  studio: { boxes, label, glasses, mic }, check: { box, title, items, next, min },
-                 carry: [{ lid, title }], carryTitle }
+                 carry: [{ lid, title }], carryTitle, carryNone }
    Demo lines use the browser's voice until clips exist (demo.clips, demo.endClip, ask.clip, ask.clips).
    Everything saved stays on this computer (keys oao.g4ela.ww.*).
    ══════════════════════════════════════════════════════════════ */
@@ -5733,7 +5733,7 @@ function g4wPageCarry() {
   host.innerHTML = pages.length
     ? '<div class="g4w-page-carry"><div class="g4w-carry-k">📒 ' + esc(DATA.ww.carryTitle || 'Your writing so far') + '</div><div class="g4w-carry-pages">' + pages.map(function (p) {
         return '<div class="g4w-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div></div>'
-    : '<p class="g4w-carry-none">📒 Open your own essay document. Your earlier writing isn’t saved on this computer.</p>';
+    : '<p class="g4w-carry-none">📒 ' + esc(DATA.ww.carryNone || 'Open your own essay document. Your earlier writing isn’t saved on this computer.') + '</p>';
 }
 function buildWW() {
   var W = DATA.ww; if (!W) return;

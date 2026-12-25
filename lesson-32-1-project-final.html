@@ -2407,12 +2407,154 @@ body {
   {
    "find": "Writing Connection",
    "steps": [
-    "Write a title for your comparison piece.",
-    "Make it name the theme.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your titles in the box and choose one.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tries out titles",
+   "doc": "Title 1: Two Books About Helping",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My paragraph compares Mrs. Frisby and Harriet Tubman. This is my first title."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know the topic now. But what did they do that would make me look twice?",
+     "find": "Two Books"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Mrs. Frisby freed Jeremy from the string, strand by strand. That could be a title.",
+     "find": "About Helping",
+     "text": "\nTitle 2: Strand by Strand"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And Harriet went back for people, trip after trip. I can use both.",
+     "find": "Strand by Strand",
+     "text": "\nTitle 3: Strand by Strand, Trip by Trip"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll add a little more, so readers know it’s about helping.",
+     "find": "Trip by Trip",
+     "text": ": How Helping Adds Up"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now both of them are in the title, and so is your theme. I’d open that one!",
+     "find": "Strand by Strand, Trip by Trip"
+    }
+   ],
+   "end": "Now it’s your turn. Try two or three titles.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your title?",
+    "opts": [
+     {
+      "t": "Use words from my paragraph",
+      "reply": "Good. Look for your best three or four words."
+     },
+     {
+      "t": "Ask a question",
+      "reply": "Fun! Make sure your paragraph answers it."
+     },
+     {
+      "t": "Use my theme word",
+      "reply": "Nice. Add something that only fits your two books."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Write three fast ones. Don’t judge them yet. Then pick."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A paragraph tells how two characters tell the truth when it’s hard. Which title fits best?",
+    "opts": [
+     {
+      "t": "The Hardest Word to Say",
+      "ok": true,
+      "why": "Yes! It hints at telling the truth, and I want to know what the word is."
+     },
+     {
+      "t": "My Paragraph",
+      "ok": false,
+      "why": "That could be anybody’s paragraph. What’s yours about?"
+     },
+     {
+      "t": "Two Characters Tell the Truth in Two Books",
+      "ok": false,
+      "why": "That tells everything. There’s nothing left to wonder about."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My title",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My title",
+   "items": [
+    "I tried at least 2 titles.",
+    "My best title hints at my theme.",
+    "It would make a reader curious."
+   ],
+   "next": "In Lesson 32.4, you’ll write the last line of your year.",
+   "min": 15
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My theme in real life"
+   },
+   {
+    "lid": "31.4",
+    "title": "My final sentence"
+   }
+  ],
+  "carryTitle": "What you wrote about your theme",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }
 </script>
 </head>
@@ -3303,13 +3445,34 @@ return all.length?all[all.length-1]:null;}
   <div class="activity bl-gold" data-std="ELA.K12.EE.6.1" data-std-id="32.1-12">
     <div class="activity-head"><div class="activity-num" style="background:#F9A825;">B</div><div><div class="activity-title">✍️ Part B: Writing Connection</div><div class="activity-sub">Title your comparison piece.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write a title that makes a reader curious</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Hint at your theme, but don’t tell everything. For example, “A Story About a Tortoise” tells the topic. “One More Slow Step” makes me want to know who’s stepping.</p></div>
+        <p class="g4w-arc-k">This week: finish the year</p><ol class="g4w-arc"><li class="now">Title</li><li>My growth as a reader</li><li>Portfolio</li><li>My last line</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam tries out titles</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: pick the title</h3>
+      <p class="g4w-ww-say">A good title hints at the theme. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Think first</h3>
+      <p class="g4w-ww-say">Read this and think about it. You don’t write yet.</p>
       <div class="callout callout-think">
         <span class="callout-icon">💭</span>
         <p>Every strong piece of writing has a title that does more than just name it. A great title for your comparison piece should hint at the theme and make a reader curious to learn more.</p>
       </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your title</h3>
+      <p class="g4w-ww-say">Try 2 or 3 titles. Then choose your best one.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="q-block"><div class="q-text"><span class="q-num">B</span>Write the title for your comparison piece. A good title names the theme and hints at what the reader will learn.</div><div class="q-hint">Think about the theme you are comparing. What title would make a reader curious to keep reading?</div></div>
       <div class="textbox-prompt">Write a title that names your theme and hints at the idea you are comparing. Try two or three options and choose your best.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing: Title for Your Comparison" placeholder="Possible title 1: &#10;Possible title 2: &#10;My best title: &#10;I chose this because..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
   

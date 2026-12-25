@@ -258,10 +258,164 @@
   {
    "find": "Final Literary Response",
    "steps": [
-    "Pick one of the two questions.",
-    "Write five to seven sentences: a claim, three pieces of evidence from the book, and why it matters.",
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your final response in the box.",
+    "Tap the three check lines.",
     "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his final response",
+   "doc": "Anne of Green Gables is about family. Marilla lets Anne stay.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m writing my last paragraph about Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What does it say about family?",
+     "find": "is about family"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It shows that a family is made of people who choose each other.",
+     "find": "Anne of Green Gables is about family.",
+     "text": "In Anne of Green Gables, L. M. Montgomery shows that a family is made of people who choose each other."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Evidence one. Marilla demonstrates this when she keeps Anne instead of sending her to Mrs. Blewett.",
+     "find": "Marilla lets Anne stay.",
+     "text": "For example, Marilla demonstrates this when she keeps Anne instead of sending her to Mrs. Blewett."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Evidence two. Matthew shows it when he gets her a dress with puffed sleeves.",
+     "find": "Mrs. Blewett.",
+     "text": " Matthew also shows this when he gets Anne a dress with puffed sleeves."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And evidence three comes from the last chapter. Anne gives up college so she can stay with Marilla.",
+     "find": "puffed sleeves.",
+     "text": " Even in the last chapter, Anne gives up college so she can stay with Marilla."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then why it matters. You don’t have to be born into a family to belong to it.",
+     "find": "stay with Marilla.",
+     "text": " This matters because you don’t have to be born into a family to belong to it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "The start, the middle and the end of the book, and all three say choose. That’s strong proof.",
+     "find": "people who choose each other"
+    }
+   ],
+   "end": "Now it’s your turn. Pick your question.",
+   "ask": {
+    "who": "writer",
+    "q": "Which question will you answer?",
+    "opts": [
+     {
+      "t": "What makes a true leader",
+      "reply": "Good. Your paragraph from Lesson 28.4 can help you start."
+     },
+     {
+      "t": "What the book says about loyalty",
+      "reply": "Nice. Think of someone who stayed and someone who didn’t."
+     },
+     {
+      "t": "I like both",
+      "reply": "List evidence for each one. Pick the longer list."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Ask which character you’d want on your side. That may be your first piece of evidence."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The smallest billy goat is clever. Which evidence proves it?",
+    "opts": [
+     {
+      "t": "He tells the troll to wait for his bigger brother.",
+      "ok": true,
+      "why": "Yes! His plan gets him across the bridge."
+     },
+     {
+      "t": "He has a small voice.",
+      "ok": false,
+      "why": "That’s about how he sounds. Does it show he’s clever?"
+     },
+     {
+      "t": "The troll lives under the bridge.",
+      "ok": false,
+      "why": "That’s about the troll. The claim is about the goat."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My final response",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My final response",
+   "items": [
+    "My first sentence makes a claim.",
+    "I gave 3 pieces of evidence from the book.",
+    "My last sentence tells why it matters."
+   ],
+   "next": "Next week, you’ll compare all five books you read this year.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "28.4",
+    "title": "What makes a good leader"
+   },
+   {
+    "lid": "29.4",
+    "title": "My theme paragraph"
+   }
+  ],
+  "carryTitle": "Paragraphs that can help you",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }

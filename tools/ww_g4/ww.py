@@ -9,7 +9,7 @@ Kept word for word: the task prompt, any card a spec names in `keep`, its graded
     python3 tools/ww_g4/ww.py 18            check, then write the four lessons and their data files
     python3 tools/ww_g4/ww.py 18 --clips    print the unrecorded lines and the character count
 Run from the repo root on lessons that do not have the routine yet (git checkout them first to rebuild)."""
-import glob, importlib, json, re, sys
+import glob, html, importlib, json, re, sys
 sys.path.insert(0, 'tools/ww_g4')
 
 def read(p):
@@ -34,7 +34,7 @@ def body(S, d, X, prompt, box, frames, panel, keep):
          '        <p class="g4w-arc-k">%s</p><ol class="g4w-arc">%s</ol>\n      </div>\n') % (X['today'], X['example'], S.PATH_LABEL, lis)
     b += H(X['demo']['title'], 'Tap <b>Play</b>. Then answer Sam’s question.') + '      <div class="g4w-demo-host"></div>\n'
     b += H(X['guessH'], X['guessSay']) + '      <div class="g4w-guess-host" data-guess="ww"></div>\n'
-    if keep: b += H(X['keepH'], X['keepSay']) + '      ' + keep + '\n'
+    if keep: b += H(X.get('keepH', 'Think first'), X.get('keepSay', 'Read this and think about it. You don’t write yet.')) + '      ' + keep + '\n'
     b += H(X['turnH'], X['turnSay'])
     b += '      <div class="g4w-box">\n      <div class="g4w-carry-host"></div>\n'
     if X.get('tips'): b += '      <ul class="g4w-moves">%s</ul>\n' % ''.join('<li>%s</li>' % m for m in X['tips'])
@@ -43,6 +43,20 @@ def body(S, d, X, prompt, box, frames, panel, keep):
     b += '      </div>\n'
     b += H('Check your work', 'Tap each line that is true. Three taps save this page to your notebook.') + '      <div class="g4w-wwcheck-host"></div>\n'
     return b + ('      ' + panel + '\n    ' if panel else '    ')
+
+def connection(old, box):
+    """Weeks 26-32: the task is a "Writing Connection". Every piece of it stays word for word: the opening thought becomes
+    its own step, the sentence frame folds under the box, and the rest sits right above the box."""
+    kids, i = [], old.index('>') + 1; stop = old.index(box)
+    while True:
+        m = re.compile(r'<(div|p)\b').search(old, i, stop)
+        if not m: break
+        j = end_of(old, m.start()) if m.group(1) == 'div' else old.index('</p>', i) + 4
+        assert not old[i:m.start()].strip(), old[i:m.start()]
+        kids.append(old[m.start():j]); i = j
+    keep = [k for k in kids if 'callout-think' in k[:40]]
+    fr = [k for k in kids if 'Sentence Frame' in k or 'Sentence frame' in k]
+    return keep, '\n      '.join(k for k in kids if k not in keep + fr), '\n'.join(fr)
 
 def check(S):
     for d, X in S.DAYS.items():
@@ -64,28 +78,32 @@ def apply(week):
         f, = glob.glob('lesson-%d-%d-*.html' % (week, d)); s, nl = read(f)
         if 'g4w-goal' in s: sys.exit(f + ' already has the routine; git checkout it first')
         boxes = re.findall(r'<textarea[^>]*\bid="([^"]+)"', s)
-        t = re.search(r'activity-title">Writer&rsquo;s Workshop', s).start()
+        t = s.rindex('activity-title"', 0, s.index('id="journal-writing"')); name = html.unescape(re.match(r'[^>]*>([^<]*)', s[t:]).group(1))
         b = s.index('<div class="activity-body">', t); e = end_of(s, b); old = s[b:e]
-        prompt = re.search(r'<div class="textbox-prompt">.*?</div>', old, re.S).group(0)
         box = re.search(r'<textarea class="journal-box" id="journal-writing".*?</textarea>', old, re.S).group(0)
-        def card(label):   # a whole colored card, found by its label
-            i = old.rindex('<div class="key-concept"', 0, old.index(label)); return old[i:end_of(old, i)]
-        frames = re.search(r'Sentence Frames You Can Borrow.*?(<ul.*?</ul>)', old, re.S)
-        frames = frames.group(1) if frames else ''
-        if X.get('framesCard'): frames = re.search(r'</div>\s*(<p.*</p>)', card(X['framesCard']), re.S).group(1)
-        keep = card(X['keep']) if X.get('keep') else ''
+        if 'Workshop' in name:
+            prompt = re.search(r'<div class="textbox-prompt">.*?</div>', old, re.S).group(0)
+            def card(label):   # a whole colored card, found by its label
+                i = old.rindex('<div class="key-concept"', 0, old.index(label)); return old[i:end_of(old, i)]
+            frames = re.search(r'Sentence Frames You Can Borrow.*?(<ul.*?</ul>)', old, re.S)
+            frames = frames.group(1) if frames else ''
+            if X.get('framesCard'): frames = re.search(r'</div>\s*(<p.*</p>)', card(X['framesCard']), re.S).group(1)
+            keep = X.get('keep') or []; keep = [card(k) for k in ([keep] if isinstance(keep, str) else keep)]
+        else: keep, prompt, frames = connection(old, box)
+        parts = keep + [prompt, box, frames]; keep = '\n      '.join(keep)
         p = old.find('<!-- ESSAY SO FAR PANEL -->'); panel = old[p:end_of(old, old.index('<div', p))] if p >= 0 else ''
         s = s[:b] + '<div class="activity-body">\n' + body(S, d, X, prompt, box, frames, panel, keep) + '</div>' + s[e:]
         assert boxes == re.findall(r'<textarea[^>]*\bid="([^"]+)"', s), 'answer boxes changed'
-        assert all(x in s for x in (prompt, box, frames, panel, keep))
+        assert all(x in s for x in parts + [panel])
         assert s.count('<div') == s.count('</div>'), (f, s.count('<div') - s.count('</div>'))
         jf = 'data/lesson-%d-%d.json' % (week, d); js, jnl = read(jf); D = json.loads(js)
         D['ww'] = dict(who=S.WHO, demo=X['demo'], guess=[dict(id='ww', **X['guess'])],
                        studio=dict(boxes=['journal-writing'], label=X['title'], glasses=S.GLASSES, stronger=False, mic=False),
                        check=dict(box='journal-writing', title=X['title'], items=X['items'], next=X['next'], min=X.get('min', 40)),
                        carry=[dict(lid=l, title=n) for l, n in X['carry']], carryTitle=X['carryTitle'])
-        row, = [r for r in D['todo'] if r['find'] == 'Writer.s Workshop']
-        row['steps'] = ['Listen to today’s goal.', 'Play Sam’s demo and answer his question.', 'Try the practice question.', X['todo'], 'Tap the three check lines.', 'Add the new part to your essay draft.' if panel else 'Tap Copy today’s writing and paste it into your own document.']
+        if week > 25: D['ww']['carryNone'] = 'Your earlier writing isn’t saved on this computer. You can open it in Canvas.'
+        row, = [r for r in D['todo'] if re.search(r['find'], name) or r['find'] == 'Writer.s Workshop']; copies = any('Copy today' in x for x in row['steps'])
+        row['steps'] = ['Listen to today’s goal.', 'Play Sam’s demo and answer his question.', 'Try the practice question.', X['todo'], 'Tap the three check lines.', 'Add the new part to your essay draft.' if panel else 'Tap Copy today’s writing and paste it into your own document.'][:6 if panel or copies else 5]
         text = json.dumps(D, ensure_ascii=False, indent=1) + '\n'
         s, n = re.subn(r'(<script type="application/json" id="oao-data">\n).*?(</script>)', lambda m: m.group(1) + text + m.group(2), s, count=1, flags=re.S); assert n == 1
         write(f, s, nl); write(jf, text, jnl); print('wrote', f, len(s.encode()), 'bytes')

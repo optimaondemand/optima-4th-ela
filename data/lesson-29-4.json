@@ -253,10 +253,157 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "State a theme in one sentence.",
-    "Give two examples from Chapters 10–12 and explain how each one shows it.",
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your theme paragraph in the box.",
+    "Tap the three check lines.",
     "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes a theme paragraph",
+   "doc": "Anne of Green Gables is about forgiving.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My book is Anne of Green Gables, and my topic is forgiving."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s one word. What does the writer say about it?",
+     "find": "forgiving"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She shows that when people refuse to forgive, they lose time with a friend.",
+     "find": "Anne of Green Gables is about forgiving.",
+     "text": "In Anne of Green Gables, L. M. Montgomery shows that when people refuse to forgive, they lose time with a friend."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Example one. In Chapter 28, Gilbert rescues Anne and asks to be friends, but she says no.",
+     "find": "with a friend.",
+     "text": " For example, in Chapter 28, Gilbert rescues Anne and asks to be friends, but she says no."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Example two is the opposite. In Chapter 38, she finally makes up with him, and they have years of talking to catch up on.",
+     "find": "she says no.",
+     "text": " In contrast, when Anne finally makes up with him in Chapter 38, they have years of talking to catch up on."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then what it all shows.",
+     "find": "to catch up on.",
+     "text": " This shows that Montgomery believes forgiving someone gives you both a new start."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One time she said no, and one time she said yes. Put side by side, they prove your theme.",
+     "find": "In contrast"
+    }
+   ],
+   "end": "Now it’s your turn. Start with your theme.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will you write first?",
+    "opts": [
+     {
+      "t": "My theme",
+      "reply": "Good. Say what happens to people who won’t trust."
+     },
+     {
+      "t": "My examples",
+      "reply": "Okay. Find one no and one yes in Chapters 10 to 12."
+     },
+     {
+      "t": "What it shows",
+      "reply": "Smart. Some writers start at the end. Then go back and prove it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your note boxes from this week. You may have a theme sentence already."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a theme from “The Tortoise and the Hare”?",
+    "opts": [
+     {
+      "t": "Small steps add up when you keep going.",
+      "ok": true,
+      "why": "Yes! It says something about life, not only about a tortoise."
+     },
+     {
+      "t": "Racing.",
+      "ok": false,
+      "why": "That’s a topic. What does the story say about it?"
+     },
+     {
+      "t": "The tortoise wins the race.",
+      "ok": false,
+      "why": "That tells what happened. What does it teach?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My theme paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme paragraph",
+   "items": [
+    "My first sentence states a theme.",
+    "I gave 2 examples from Chapters 10 to 12.",
+    "I told what my examples show."
+   ],
+   "next": "Next week, you’ll finish the book.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "28.4",
+    "title": "What makes a good leader"
+   },
+   {
+    "lid": "29.1",
+    "title": "What Aslan means"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }

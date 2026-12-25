@@ -591,13 +591,157 @@ body{font-family:'Nunito','Century Gothic','Arial Rounded MT Bold',Verdana,sans-
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Practice reading your essay out loud.",
-    "Pick one visual and the sentence where you show it.",
-    "In the box, sum up your essay and name your visual.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your summary and your visual in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam gets ready to present",
+   "doc": "My essay is about Harriet Tubman’s songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is how I was going to start."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What about her songs? Tell me what you found out.",
+     "find": "Harriet Tubman’s songs"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My essay is about how Harriet Tubman used songs to send secret messages.",
+     "find": "Harriet Tubman’s songs.",
+     "text": "how Harriet Tubman used songs to send secret messages."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now the one thing to remember. A song could keep people safe.",
+     "find": "secret messages.",
+     "text": " The one thing I want you to remember is that a song could keep people safe."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I drew a dark swamp with music notes over it. I’ll hold it up when I say, then they heard her song.",
+     "find": "keep people safe.",
+     "text": " My visual is my drawing of a dark swamp with music notes over it. I’ll show it when I say, “Then they heard her song.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "On my tours, I stop walking at the best part. You’re doing the same thing with your picture.",
+     "find": "“Then they heard her song.”"
+    }
+   ],
+   "end": "Now it’s your turn. Practice first. Then write.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will you read your essay to?",
+    "opts": [
+     {
+      "t": "Someone at home",
+      "reply": "Good. Ask them what they remember when you’re done."
+     },
+     {
+      "t": "A classmate",
+      "reply": "Nice. Look up at them between sentences."
+     },
+     {
+      "t": "I’ll record myself",
+      "reply": "Okay. Hold your visual up to the camera."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Practice on a pet or a stuffed animal first. I do."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "An essay is about how bees share news. Which sentence should people remember?",
+    "opts": [
+     {
+      "t": "A bee’s dance tells the hive where food is.",
+      "ok": true,
+      "why": "Yes! It’s the big idea of the whole essay."
+     },
+     {
+      "t": "I found my facts in a library book.",
+      "ok": false,
+      "why": "That tells where the facts came from. What did they show?"
+     },
+     {
+      "t": "Bees have wings.",
+      "ok": false,
+      "why": "That’s true, but it isn’t what the essay is about."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My presentation",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My presentation",
+   "items": [
+    "I practiced my essay out loud.",
+    "I told the one thing to remember.",
+    "I named my visual and the sentence it goes with."
+   ],
+   "next": "Next week, you’ll start a new book, Prince Caspian.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   },
+   {
+    "lid": "25.2",
+    "title": "My 2 corrections"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }
 </script>
 </head>
@@ -1360,21 +1504,36 @@ I, too, am America.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div class="callout callout-tip" style="margin-bottom:14px;">
-        <span class="callout-icon">&#127908;</span>
-        <p><strong>Today you will PRESENT your published essay.</strong> Practice reading it aloud &mdash; clearly and with expression. Share your work with a family member, a classmate, or record yourself reading it.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>practice your essay aloud, then sum it up</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Say what it’s about, and what to remember. For example: My essay is about how bees share news. Remember that a dance can be a map. I’ll show my drawing of the dance when I say that.</p></div>
+        <p class="g4w-arc-k">This week: polish and share your essay</p><ol class="g4w-arc"><li class="done">Revise</li><li class="done">Edit</li><li class="done">Publish</li><li class="now">Present</li></ol>
       </div>
-
+      <h3 class="chapter-section-title g4w-h">Sam gets ready to present</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the main thing</h3>
+      <p class="g4w-ww-say">The main thing is what you want people to remember. Tap it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Get ready to present</h3>
+      <p class="g4w-ww-say">Read the tips. Then choose your visual.</p>
       <div class="key-concept" style="background:#FFF3DC;border-color:#F5E6C8;margin-bottom:14px;">
         <div class="key-concept-label">&#128204; Presentation Tips</div>
         <p style="font-size:14px;"><strong>Read clearly:</strong> Slow down. Let your audience follow your ideas.</p>
         <p style="font-size:14px;"><strong>Use expression:</strong> Your voice should match the importance of what you&rsquo;re saying.</p>
         <p style="font-size:14px;"><strong>Look up:</strong> If you can, make eye contact with your audience between sentences.</p>
       </div>
-
       <div class="key-concept" style="background:#EAF6FB;border-color:#B6DCEB;margin-bottom:14px;"><div class="key-concept-label" style="color:#0E5A7A;">🖼️ Add One Visual for Emphasis</div><p style="font-size:14px;">Choose <strong>one</strong> visual to show while you present: a map of the Combahee River, a picture of Harriet Tubman, or a drawing you make. Then choose the exact sentence where you show it &mdash; your most important one. Showing it right then tells your audience: <em>this is the part to remember.</em> If you record yourself, hold it up to the camera on that sentence.</p></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: sum up your essay</h3>
+      <p class="g4w-ww-say">Practice reading your essay out loud. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">After practicing your presentation, answer: What is your essay about? What is ONE thing you want your audience to remember? Write 2&ndash;3 sentences summarizing your essay and your key finding. Then write which visual you chose and the sentence you show it on.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Essay Presentation Summary" placeholder="My essay is about... The one thing I want my audience to remember is... My visual is... I show it when I say..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

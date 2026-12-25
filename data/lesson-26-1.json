@@ -303,9 +303,11 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Think about the train station and the island.",
-    "Write two or three sentences comparing them.",
-    "Use one detail from each place."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your comparison in the box.",
+    "Tap the three check lines."
    ]
   }
  ],
@@ -313,5 +315,133 @@
   "src": "plates/pc-ch1.jpg",
   "alt": "A wild, rocky island shore under a dark sky, with thin trees and a wood behind.",
   "credit": "On Valaam Island, Arkhip Kuindzhi, 1873. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam compares two places",
+   "doc": "Anne’s room and the Avenue are different.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m comparing two places from Anne of Green Gables. This is my first try."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Different how? Take me into her room first. What would I see?",
+     "find": "are different"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’d see bare white walls. So I’ll write that.",
+     "find": "Anne’s room and the Avenue are different.",
+     "text": "On her first night, Anne’s room has bare white walls"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then the Avenue. The apple blossoms cover the road like a roof.",
+     "find": "bare white walls",
+     "text": ", but the Avenue has apple blossoms that cover the road like a roof."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Last, I’ll tell how each one feels. The room feels cold, and the Avenue feels like magic.",
+     "find": "like a roof.",
+     "text": " The room feels cold, and the Avenue feels like magic."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One detail from each place, and now I can stand in both of them.",
+     "find": "bare white walls"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one detail from each place.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your details?",
+    "opts": [
+     {
+      "t": "Look for things I can see",
+      "reply": "Good. Colors and shapes are easy to picture."
+     },
+     {
+      "t": "Look for sounds",
+      "reply": "I like that. A quiet place and a loud place feel very different."
+     },
+     {
+      "t": "Look for how it feels",
+      "reply": "Nice. Then find the words that made you feel that way."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Open to the first page of Chapter 1. Write down one thing you can see."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The three pigs built houses. Which sentence compares two of them?",
+    "opts": [
+     {
+      "t": "The straw house shakes in the wind, but the brick house stands still.",
+      "ok": true,
+      "why": "Yes! It gives a detail about each house, and but shows the difference."
+     },
+     {
+      "t": "The straw house shakes in the wind.",
+      "ok": false,
+      "why": "That’s a good detail. But it only tells about one house."
+     },
+     {
+      "t": "Both houses are houses.",
+      "ok": false,
+      "why": "That’s true, but there’s no detail. What does each one look like?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Two places compared",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Two places compared",
+   "items": [
+    "I wrote about both places.",
+    "I used a detail from each one.",
+    "I told how they’re different."
+   ],
+   "next": "In Lesson 26.4, you’ll explain one thing Lewis does well.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
  }
 }

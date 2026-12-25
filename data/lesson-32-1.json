@@ -217,10 +217,152 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Write a title for your comparison piece.",
-    "Make it name the theme.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your titles in the box and choose one.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tries out titles",
+   "doc": "Title 1: Two Books About Helping",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My paragraph compares Mrs. Frisby and Harriet Tubman. This is my first title."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know the topic now. But what did they do that would make me look twice?",
+     "find": "Two Books"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Mrs. Frisby freed Jeremy from the string, strand by strand. That could be a title.",
+     "find": "About Helping",
+     "text": "\nTitle 2: Strand by Strand"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And Harriet went back for people, trip after trip. I can use both.",
+     "find": "Strand by Strand",
+     "text": "\nTitle 3: Strand by Strand, Trip by Trip"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll add a little more, so readers know it’s about helping.",
+     "find": "Trip by Trip",
+     "text": ": How Helping Adds Up"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now both of them are in the title, and so is your theme. I’d open that one!",
+     "find": "Strand by Strand, Trip by Trip"
+    }
+   ],
+   "end": "Now it’s your turn. Try two or three titles.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your title?",
+    "opts": [
+     {
+      "t": "Use words from my paragraph",
+      "reply": "Good. Look for your best three or four words."
+     },
+     {
+      "t": "Ask a question",
+      "reply": "Fun! Make sure your paragraph answers it."
+     },
+     {
+      "t": "Use my theme word",
+      "reply": "Nice. Add something that only fits your two books."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Write three fast ones. Don’t judge them yet. Then pick."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A paragraph tells how two characters tell the truth when it’s hard. Which title fits best?",
+    "opts": [
+     {
+      "t": "The Hardest Word to Say",
+      "ok": true,
+      "why": "Yes! It hints at telling the truth, and I want to know what the word is."
+     },
+     {
+      "t": "My Paragraph",
+      "ok": false,
+      "why": "That could be anybody’s paragraph. What’s yours about?"
+     },
+     {
+      "t": "Two Characters Tell the Truth in Two Books",
+      "ok": false,
+      "why": "That tells everything. There’s nothing left to wonder about."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My title",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My title",
+   "items": [
+    "I tried at least 2 titles.",
+    "My best title hints at my theme.",
+    "It would make a reader curious."
+   ],
+   "next": "In Lesson 32.4, you’ll write the last line of your year.",
+   "min": 15
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My theme in real life"
+   },
+   {
+    "lid": "31.4",
+    "title": "My final sentence"
+   }
+  ],
+  "carryTitle": "What you wrote about your theme",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ }
 }

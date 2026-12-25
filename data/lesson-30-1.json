@@ -279,9 +279,11 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Read the opening of Peter’s challenge letter.",
-    "Write three or four sentences about why he uses such formal words.",
-    "Say what the words show about Peter and the moment."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your explanation in the box.",
+    "Tap the three check lines."
    ]
   }
  ],
@@ -289,5 +291,132 @@
   "src": "plates/pc-ch13.jpg",
   "alt": "A scribe in a hooded robe writes carefully at a slanted desk surrounded by books.",
   "credit": "Jean Miélot at His Desk, Jean Le Tavernier, about 1450–1460. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam explains a fancy apology",
+   "doc": "Anne talks fancy when she says sorry to Mrs. Lynde.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from Chapter 10 of Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Let me hear it. Which words sound fancy to you?",
+     "find": "fancy"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She says she couldn’t tell all her sorrow if she used up a whole dictionary.",
+     "find": "Anne talks fancy when she says sorry to Mrs. Lynde.",
+     "text": "When Anne says sorry to Mrs. Lynde, she says she couldn’t tell all her sorrow if she “used up a whole dictionary.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She could have just said sorry. What do all those extra words tell you about her?",
+     "find": "“used up a whole dictionary.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They show that Anne loves drama. They also show how much she wants to be forgiven.",
+     "find": "whole dictionary.”",
+     "text": " The big words show that Anne loves drama. They also show how much she wants to be forgiven."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "First you looked at the words. Then you told me about the person who said them.",
+     "find": "how much she wants to be forgiven"
+    }
+   ],
+   "end": "Now it’s your turn. Read the first part of Peter’s letter out loud.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you look at first?",
+    "opts": [
+     {
+      "t": "The words he chose",
+      "reply": "Good. Pick one you’d never say to a friend. Why did he need it?"
+     },
+     {
+      "t": "Who will read it",
+      "reply": "Smart. How do you want an enemy to feel when he opens it?"
+     },
+     {
+      "t": "How it sounds out loud",
+      "reply": "Nice. Read it slowly. Who else talks like that?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Write the letter the way you’d text it. Then ask what’s missing."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The troll roars, “Who’s that tramping over my bridge?” What do his words show?",
+    "opts": [
+     {
+      "t": "He thinks the bridge belongs to him, and he’s angry.",
+      "ok": true,
+      "why": "Yes! The word my and the word tramping both show it."
+     },
+     {
+      "t": "He’s standing under a bridge.",
+      "ok": false,
+      "why": "That tells where he is. What do his words show?"
+     },
+     {
+      "t": "He says something to the goat.",
+      "ok": false,
+      "why": "True, but how does he say it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Why Peter writes that way",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Why Peter writes that way",
+   "items": [
+    "I told why Peter chose formal words.",
+    "I told what they show about Peter.",
+    "I told what they show about the moment."
+   ],
+   "next": "In Lesson 30.4, you’ll write your final response to the book.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
  }
 }

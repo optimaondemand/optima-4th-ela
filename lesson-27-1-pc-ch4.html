@@ -2010,9 +2010,11 @@ body {
   {
    "find": "Writing Connection",
    "steps": [
-    "Think about Miraz and Doctor Cornelius.",
-    "Write one way they are alike and one way they are different.",
-    "Use a detail from Chapter 4."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your comparison in the box.",
+    "Tap the three check lines."
    ]
   }
  ],
@@ -2020,6 +2022,127 @@ body {
   "src": "plates/pc-ch4.jpg",
   "alt": "A teacher shows a model of the planets by lamplight while children lean in to watch.",
   "credit": "A Philosopher Lecturing on the Orrery, Joseph Wright of Derby, about 1766. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam compares two adults",
+   "doc": "Matthew and Marilla are nice to Anne.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m comparing the two people who take care of Anne in Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One word for two people? Tell me something they both do.",
+     "find": "are nice to Anne"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They both give Anne a home.",
+     "find": "are nice to Anne",
+     "text": "both give Anne a home"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now how they’re different. Marilla makes her plain dresses. Matthew gets her one with puffed sleeves.",
+     "find": "a home.",
+     "text": " But Marilla makes her plain dresses, and Matthew gets her one with puffed sleeves."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Two dresses, and I can already tell these two people apart.",
+     "find": "plain dresses"
+    }
+   ],
+   "end": "Now it’s your turn. Start with how they’re alike.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part is easier for you?",
+    "opts": [
+     {
+      "t": "How they’re alike",
+      "reply": "Good. Write that first. Use the word both."
+     },
+     {
+      "t": "How they’re different",
+      "reply": "Then start there. You can move your sentences later."
+     },
+     {
+      "t": "Finding a detail",
+      "reply": "Nice. Pick something each one says or does."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Ask what each one wants for Caspian. Write down two answers."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise walks slowly. The hare runs fast. How are they alike?",
+    "opts": [
+     {
+      "t": "Both of them want to win the race.",
+      "ok": true,
+      "why": "Yes! It’s true about both of them."
+     },
+     {
+      "t": "The hare is faster.",
+      "ok": false,
+      "why": "That’s how they’re different."
+     },
+     {
+      "t": "The tortoise has a shell.",
+      "ok": false,
+      "why": "That’s only about the tortoise. What’s true about both?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Two adults compared",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Two adults compared",
+   "items": [
+    "I told one way they’re alike.",
+    "I told one way they’re different.",
+    "I used something from Chapter 4."
+   ],
+   "next": "In Lesson 27.4, you’ll write a whole comparison paragraph.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
  }
 }
 </script>
@@ -2823,9 +2946,28 @@ return all.length?all[all.length-1]:null;}
   <div class="activity bl-gold" data-std="ELA.4.C.1.4" data-std-id="27.1-11">
     <div class="activity-head"><div class="activity-num" style="background:#C7922C;">C</div><div><div class="activity-title">&#x270F;&#xFE0F; Writing Connection</div><div class="activity-sub">Compare two characters from Chapter 4.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>tell one way two people are alike and one way they’re different</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Use both for alike, and but for different. For example: The wolf and the fox both want supper, but the wolf uses his breath, and the fox uses a trick.</p></div>
+        <p class="g4w-arc-k">This week: compare characters</p><ol class="g4w-arc"><li class="now">Compare two adults</li><li>Write urgent news</li><li>Move between events</li><li>Comparison paragraph</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam compares two adults</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find what’s alike</h3>
+      <p class="g4w-ww-say">Read about the two characters. Then tap how they’re alike.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: compare Miraz and Doctor Cornelius</h3>
+      <p class="g4w-ww-say">Open your book to Chapter 4. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <p>Compare Miraz and Doctor Cornelius. Write 2&ndash;3 sentences explaining ONE way they are similar and ONE way they are different in how they treat Caspian.</p>
       <div class="textbox-prompt">Think about what each adult teaches Caspian and how they treat him.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Comparing Miraz and Doctor Cornelius" placeholder="Miraz and Doctor Cornelius are similar because they both... but they are different because..." oninput="autoSave(this);gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

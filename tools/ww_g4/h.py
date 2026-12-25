@@ -13,4 +13,6 @@ def D(title, today, example, demoH, doc, moves, end, ask, guessH, guessSay, gues
                 guess=guess, turnH=turnH, turnSay=turnSay, carry=carry, carryTitle=carryTitle, items=items, next=next, todo=todo, **kw)
 GRETE = dict(guide=dict(name='Grete'), writer=dict(name='Sam'))
 MARCUS = dict(guide=dict(name='Marcus', male=True, pitch=0.85), writer=dict(name='Sam'))
+NELL = dict(guide=dict(name='Nell'), writer=dict(name='Sam'))
+OPTI = dict(guide=dict(name='Opti', male=True, pitch=1.05), writer=dict(name='Sam'))
 GLASSES = ['capital', 'endmark', 'i', 'andthen']

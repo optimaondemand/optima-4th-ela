@@ -229,11 +229,155 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Practice reading your essay out loud.",
-    "Pick one visual and the sentence where you show it.",
-    "In the box, sum up your essay and name your visual.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your summary and your visual in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam gets ready to present",
+   "doc": "My essay is about Harriet Tubman’s songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is how I was going to start."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What about her songs? Tell me what you found out.",
+     "find": "Harriet Tubman’s songs"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My essay is about how Harriet Tubman used songs to send secret messages.",
+     "find": "Harriet Tubman’s songs.",
+     "text": "how Harriet Tubman used songs to send secret messages."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now the one thing to remember. A song could keep people safe.",
+     "find": "secret messages.",
+     "text": " The one thing I want you to remember is that a song could keep people safe."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I drew a dark swamp with music notes over it. I’ll hold it up when I say, then they heard her song.",
+     "find": "keep people safe.",
+     "text": " My visual is my drawing of a dark swamp with music notes over it. I’ll show it when I say, “Then they heard her song.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "On my tours, I stop walking at the best part. You’re doing the same thing with your picture.",
+     "find": "“Then they heard her song.”"
+    }
+   ],
+   "end": "Now it’s your turn. Practice first. Then write.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will you read your essay to?",
+    "opts": [
+     {
+      "t": "Someone at home",
+      "reply": "Good. Ask them what they remember when you’re done."
+     },
+     {
+      "t": "A classmate",
+      "reply": "Nice. Look up at them between sentences."
+     },
+     {
+      "t": "I’ll record myself",
+      "reply": "Okay. Hold your visual up to the camera."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Practice on a pet or a stuffed animal first. I do."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "An essay is about how bees share news. Which sentence should people remember?",
+    "opts": [
+     {
+      "t": "A bee’s dance tells the hive where food is.",
+      "ok": true,
+      "why": "Yes! It’s the big idea of the whole essay."
+     },
+     {
+      "t": "I found my facts in a library book.",
+      "ok": false,
+      "why": "That tells where the facts came from. What did they show?"
+     },
+     {
+      "t": "Bees have wings.",
+      "ok": false,
+      "why": "That’s true, but it isn’t what the essay is about."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My presentation",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My presentation",
+   "items": [
+    "I practiced my essay out loud.",
+    "I told the one thing to remember.",
+    "I named my visual and the sentence it goes with."
+   ],
+   "next": "Next week, you’ll start a new book, Prince Caspian.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   },
+   {
+    "lid": "25.2",
+    "title": "My 2 corrections"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

@@ -280,9 +280,11 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Think of a time a group you were in couldn’t agree.",
-    "Write two or three sentences about it.",
-    "Use one sentence with because, although, when or even though."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write about your group in the box.",
+    "Tap the three check lines."
    ]
   }
  ],
@@ -290,5 +292,126 @@
   "src": "plates/pc-ch7.jpg",
   "alt": "Ancient standing stones on a wide plain under a stormy sky with a double rainbow.",
   "credit": "Stonehenge, John Constable, 1835. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tells about a family vote",
+   "doc": "We got a dog. My sister wanted to name him Pickles. I wanted Rocket. We voted.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is about the day my family tried to name our dog."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You two sound like that council in Chapter 7. Can you put both ideas in one sentence?",
+     "find": "My sister wanted to name him Pickles. I wanted Rocket."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Although my sister wanted to name him Pickles, I wanted Rocket.",
+     "find": "My sister wanted to name him Pickles. I wanted Rocket.",
+     "text": "Although my sister wanted to name him Pickles, I wanted Rocket."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I’ll tell more about the vote. We voted three times because nobody would change their mind.",
+     "find": "We voted.",
+     "text": "We voted three times because nobody would change their mind. Now his name is Rocket Pickles."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Because tells me why it took three votes. And I’d like to meet Rocket Pickles.",
+     "find": "because nobody would change their mind"
+    }
+   ],
+   "end": "Now it’s your turn. Tell what happened to your group.",
+   "ask": {
+    "who": "writer",
+    "q": "Which group will you write about?",
+    "opts": [
+     {
+      "t": "My family",
+      "reply": "Good. What did each person want?"
+     },
+     {
+      "t": "A team or a class",
+      "reply": "Nice. Tell what you had to decide."
+     },
+     {
+      "t": "My friends",
+      "reply": "Okay. Tell how you worked it out."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think about picking a game, a movie or a snack. Who wanted what?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells why?",
+    "opts": [
+     {
+      "t": "The hare lost because he stopped to nap.",
+      "ok": true,
+      "why": "Yes! Because joins what happened to the reason."
+     },
+     {
+      "t": "The hare lost. He took a nap.",
+      "ok": false,
+      "why": "Those are two short sentences. Which word could join them?"
+     },
+     {
+      "t": "The hare and the tortoise raced.",
+      "ok": false,
+      "why": "That tells what they did. It doesn’t tell why."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "When we couldn’t agree",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "When we couldn’t agree",
+   "items": [
+    "I told what we couldn’t agree on.",
+    "I told what happened.",
+    "I used because, although, when or even though."
+   ],
+   "next": "In Lesson 28.4, you’ll write about what makes a good leader.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
  }
 }
