@@ -270,13 +270,13 @@
    }
   },
   "demo": {
-   "title": "Sam does four checks",
+   "title": "Sam does three checks",
    "doc": "The runaways hid somewhere. Tubman led many people and she sang to them and they listened and they knew when to move.",
    "moves": [
     {
      "who": "writer",
      "act": "none",
-     "say": "I’m going to check this part four times. Each time, I only look for one thing."
+     "say": "I’m going to check this part three times. Each time, I only look for one thing."
     },
     {
      "who": "writer",
@@ -306,20 +306,13 @@
      "text": " to freedom. When they heard her sing, they knew it was time to move."
     },
     {
-     "who": "writer",
-     "act": "type",
-     "say": "Check four is my ending. Does it answer my question? I’ll add a sentence that does. Songs kept them safe when written notes could not.",
-     "find": "time to move.",
-     "text": "\nSongs kept them safe when written notes could not."
-    },
-    {
      "who": "guide",
      "act": "highlight",
-     "say": "Four small checks, and each one found something. You’ll write the full ending soon.",
-     "find": "Songs kept them safe"
+     "say": "Three small checks, and each one found something. Now I know exactly where they hid.",
+     "find": "in a swamp near the road"
     }
    ],
-   "end": "Now it’s your turn. Do your four checks, one at a time.",
+   "end": "Now it’s your turn. Do your three checks, one at a time.",
    "ask": {
     "who": "writer",
     "q": "Which check will help your essay the most?",
@@ -337,8 +330,8 @@
       "reply": "Read it aloud. When you run out of breath, look for a place to stop."
      },
      {
-      "t": "My ending",
-      "reply": "Read your question. Then read your last sentence. Do they match?"
+      "t": "I’m not sure yet",
+      "reply": "Do them in order. Start with where, when or how."
      }
     ]
    }
@@ -370,7 +363,7 @@
    "boxes": [
     "journal-writing"
    ],
-   "label": "My four checks",
+   "label": "My three checks",
    "glasses": [
     "capital",
     "endmark",
@@ -382,9 +375,9 @@
   },
   "check": {
    "box": "journal-writing",
-   "title": "My four checks",
+   "title": "My three checks",
    "items": [
-    "I did all 4 checks.",
+    "I did all 3 checks.",
     "I checked one thing at a time.",
     "I wrote what I changed, or “No change needed.”"
    ],
