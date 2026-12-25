@@ -220,7 +220,7 @@ function hookGather() {
       f.qs.forEach(function (q, i) {
         var s = f.st[i]; if (!s) return;
         if (q.type === 'mc' && s.first != null) lines.push((i + 1) + '. ' + q.q + '\n   ' + (s.first === q.answer ? '✓ ' : '✗ first try: ' + (q.choices[s.first] || '') + ' · then ') + (s.first === q.answer ? q.choices[q.answer] : (s.pick === q.answer ? 'got it on the second try' : 'shown the answer')));
-        else if (q.type === 'write' && s.text && s.text.trim()) lines.push((i + 1) + '. ' + q.q + '\n   ' + s.text.trim());
+        else if (q.type === 'write' && !window.OAO_TURNIN && s.text && s.text.trim()) lines.push((i + 1) + '. ' + q.q + '\n   ' + s.text.trim());
         else if (q.type === 'think' && s.done) lines.push((i + 1) + '. ' + q.q + '\n   (thought about it)');
       });
       if (lines.length) txt += '\n' + f.label + '\n' + lines.join('\n') + '\n';

@@ -4272,13 +4272,13 @@ function hookGather() {
     var copia = ['journal-copia1', 'journal-copia2', 'journal-copia3']
       .map(function (id) { var e = document.getElementById(id); return e && e.value.trim() ? e.value.trim() : null; })
       .filter(Boolean);
-    if (copia.length) {
+    if (copia.length && !window.OAO_TURNIN) {
       extra += '\n✎ COPIA — SAY IT THREE WAYS\n────────────────\n';
       copia.forEach(function (c, i) { extra += (i + 1) + '. ' + c + '\n'; });
     }
     /* the boxes the layer added (the DOL fix, reading notes, other on-page
        answers) go into what the student copies and turns in */
-    var added = Array.prototype.filter.call(document.querySelectorAll('textarea.spk-onpage'), function (e) { return e.value.trim(); });
+    var added = window.OAO_TURNIN ? [] : Array.prototype.filter.call(document.querySelectorAll('textarea.spk-onpage'), function (e) { return e.value.trim(); });
     if (added.length) {
       extra += '\n📝 MORE OF MY WORK\n────────────────\n';
       added.forEach(function (e) { extra += (e.getAttribute('data-label') || e.id) + '\n' + e.value.trim() + '\n\n'; });
@@ -5168,7 +5168,7 @@ function buildLens4() {
   var _o = window.gatherAnswers;
   if (typeof _o === 'function') window.gatherAnswers = function () {
     var r = _o.apply(this, arguments), out = document.getElementById('gatheredOutput');
-    if (out && typeof pick === 'number') out.value += '\n🔍 MY READING LENS\n────────────────\nLens: ' + lenses[pick].name + '\n' + ((ta && ta.value.trim()) || '(no answer)') + '\n';
+    if (out && !window.OAO_TURNIN && typeof pick === 'number') out.value += '\n🔍 MY READING LENS\n────────────────\nLens: ' + lenses[pick].name + '\n' + ((ta && ta.value.trim()) || '(no answer)') + '\n';
     return r;
   };
   paint();
@@ -5254,7 +5254,7 @@ function buildVirtue4() {
   var _o = window.gatherAnswers;
   if (typeof _o === 'function') window.gatherAnswers = function () {
     var r = _o.apply(this, arguments), o = document.getElementById('gatheredOutput');
-    if (o) {
+    if (o && !window.OAO_TURNIN) {
       var t = '';
       if (V.kind === 'sort') V.items.forEach(function (it, i) { if (mine.sort && mine.sort[i] !== undefined) t += (mine.sort[i] === it.ok ? '✅ ' : '⬜ ') + it.t + '\n'; });
       else if (V.kind === 'pillars') { V.items.forEach(function (it, i) { if (mine.pil && mine.pil[i]) t += ((it.ok || []).indexOf(mine.pil[i]) >= 0 ? '✅ ' : '⬜ ') + mine.pil[i] + ': ' + it.t + '\n'; }); if (mine.why && mine.why.trim()) t += mine.why.trim() + '\n'; }

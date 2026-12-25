@@ -47,7 +47,7 @@ for f, fl in PROJECTS.items():
       '  <div class="standards-toggle-bar" onclick="this.classList.toggle(\'open\');this.nextElementSibling.classList.toggle(\'open\');">\n'
       '    <span class="standards-toggle-label">Standards Alignment</span>\n    <span class="standards-toggle-arrow">▼</span>\n  </div>\n'
       '  <div class="standards-panel">\n    <div class="standards-panel-inner">\n'
-      '      <div class="standards-group">\n        <div class="standards-group-label">Florida B.E.S.T.</div>\n'
+      '      <div class="standards-group">\n        <div class="standards-group-label">CPALMS</div>\n'
       '        <div class="standards-codes">' + ' · '.join(f'<span class="fl-code">{c}</span>' for c in fl) + '</div>\n      </div>\n'
       '      <div class="standards-group">\n        <div class="standards-group-label">Texas TEKS</div>\n'
       '        <div class="standards-codes">' + ' · '.join(f'<span class="tx-code">{t}</span>' for t in tx) + '</div>\n      </div>\n'
