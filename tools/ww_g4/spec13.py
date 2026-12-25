@@ -3,7 +3,7 @@ from h import *
 WHO = MARILLA; PATH = ['Capitals and end marks', 'Dialogue', 'Words and spelling', 'Read aloud']; PATH_LABEL = 'This week: edit your story'
 DAYS = {
  1: D('Three things I fixed', 'fix every missing capital and end mark',
-  'Go one line at a time. For example: the hens got out marilla was not pleased. That needs two capitals to start, a capital for my name, and two periods. It takes a minute, and it looks a good deal better.',
+  'Go one line at a time. For example: the hens got out marilla was not pleased. It needs a capital on the first word, a period after out, and a capital on my name. It takes a minute, and it looks a good deal better.',
   'Sam checks Scene 1', 'Mateo froze with one cleat on. today was tryouts he had wanted to make the team since he was seven.', [
    W('none', 'I typed this fast. Now I’m reading it slowly, one line at a time.'),
    W('replace', 'This is the start of a sentence. It needs a capital T.', 'today was', 'Today was'),
