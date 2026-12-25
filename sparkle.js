@@ -5287,7 +5287,7 @@ function g4wSay(text, who, done) {
   try {
     var q = speechSynthesis; q.cancel();
     var u = new SpeechSynthesisUtterance(text), v = q.getVoices().filter(function (x) { return /^en(-|_)US/i.test(x.lang); });
-    var want = who === 'writer' ? /Guy|Andrew|Brian|David|Mark|Alex|Fred|(^|\W)Male/i : /Aria|Jenny|Ava|Samantha|Zira|Google US English/i;
+    var want = who === 'writer' || w.male ? /Guy|Andrew|Brian|David|Mark|Alex|Fred|(^|\W)Male/i : /Aria|Jenny|Ava|Samantha|Zira|Google US English/i;
     var pick = v.filter(function (x) { return want.test(x.name); })[0] || v[0];
     if (pick) u.voice = pick; u.pitch = w.pitch; u.rate = w.rate;
     u.onend = u.onerror = function () { if (done) done(); };

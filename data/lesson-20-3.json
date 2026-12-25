@@ -305,10 +305,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Pick your research question.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your research question in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -335,5 +337,143 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tests his questions",
+   "doc": "How did slavery end in the U.S.?\nWhere was Harriet born?\nHow did she use songs?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to test three questions to see which one fits."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "People write whole books about that one. It’s too big for a short essay.",
+     "find": "How did slavery end in the U.S.?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Too big. I’ll cross it off.",
+     "find": "How did slavery end in the U.S.?\n"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And how long would this answer be?",
+     "find": "Where was Harriet born?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "One sentence. So that’s too small.",
+     "find": "Where was Harriet born?\n"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This one’s just right. I’ll make it clearer. How did Harriet Tubman use songs and signals on the Underground Railroad?",
+     "find": "How did she use songs?",
+     "text": "How did Harriet Tubman use songs and signals on the Underground Railroad?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s about one thing, and there’s plenty to find out. That’s a question you can work with.",
+     "find": "songs and signals"
+    }
+   ],
+   "end": "Now it’s your turn. Test your questions and choose one.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s true about your favorite question?",
+    "opts": [
+     {
+      "t": "It might be too big",
+      "reply": "Pick one part of it. Ask about one person, one place or one thing."
+     },
+     {
+      "t": "It might be too small",
+      "reply": "Add how or why, so there’s more to explain."
+     },
+     {
+      "t": "It seems just right",
+      "reply": "Great. Say it out loud. Does it ask about one thing?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Guess how long the answer is. One sentence, or a few paragraphs?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which question is just right for a short essay?",
+    "opts": [
+     {
+      "t": "How do honeybees make honey?",
+      "ok": true,
+      "why": "Yes! It’s about one thing, and it takes a few paragraphs to explain."
+     },
+     {
+      "t": "What do all the animals in the world eat?",
+      "ok": false,
+      "why": "There are too many animals. That would fill a lot of books."
+     },
+     {
+      "t": "What color is honey?",
+      "ok": false,
+      "why": "A word or two answers that. It’s too small."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My research question",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My research question",
+   "items": [
+    "My question is about one thing.",
+    "It takes more than one sentence to answer.",
+    "I can find facts about it."
+   ],
+   "next": "Next time, you’ll plan where to look for answers.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "20.2",
+    "title": "My questions"
+   }
+  ],
+  "carryTitle": "Your list"
  }
 }

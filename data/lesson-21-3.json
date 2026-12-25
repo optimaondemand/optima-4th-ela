@@ -268,10 +268,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from your third source.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -298,5 +300,147 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds a third source",
+   "doc": "I have two sources. That’s enough, right?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have two sources. That’s enough, right?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Two is a good start. But have you heard from Harriet herself yet?",
+     "find": "two sources"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I found a book by Sarah Bradford. Harriet told her the stories, so it has Harriet’s own words in it.",
+     "find": "I have two sources. That’s enough, right?",
+     "text": "Sarah Bradford’s book, 1869 (primary source)"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Harriet said she had a right to two things, liberty or death. She meant it.",
+     "find": "(primary source)",
+     "text": "\n• Harriet said she had a right to two things: liberty or death"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she used songs as secret signals to people who were hiding.",
+     "find": "liberty or death",
+     "text": "\n• used songs as secret signals to people who were hiding"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You marked what kind of source it is. Her own words will make your essay stronger.",
+     "find": "(primary source)"
+    }
+   ],
+   "end": "Now it’s your turn. Find a third source and take notes.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of source will you use?",
+    "opts": [
+     {
+      "t": "A primary source",
+      "reply": "Great. Look for quotation marks. That’s where the person’s own words are."
+     },
+     {
+      "t": "A library book",
+      "reply": "Good. Write the title and the author first."
+     },
+     {
+      "t": "Another website",
+      "reply": "Okay. Make sure it’s a different site from last time."
+     },
+     {
+      "t": "A documentary",
+      "reply": "Nice. Pause it when you hear a fact you can use."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a primary source about beekeeping in 1900?",
+    "opts": [
+     {
+      "t": "A letter a beekeeper wrote in 1900",
+      "ok": true,
+      "why": "Yes! The beekeeper was there, and these are the beekeeper’s own words."
+     },
+     {
+      "t": "A new library book about bees",
+      "ok": false,
+      "why": "That’s a good source, but the writer wasn’t there in 1900."
+     },
+     {
+      "t": "A website for kids about honey",
+      "ok": false,
+      "why": "That could help, but it was written much later."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My third-source notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My third-source notes",
+   "items": [
+    "I named my third source.",
+    "I told what kind of source it is.",
+    "I wrote at least 5 notes."
+   ],
+   "next": "Next time, you’ll sort all your notes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   },
+   {
+    "lid": "21.2",
+    "title": "My website notes"
+   }
+  ],
+  "carryTitle": "Your research so far"
  }
 }

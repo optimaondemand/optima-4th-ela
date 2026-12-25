@@ -2384,10 +2384,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Brainstorm 5-10 questions.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your questions in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2427,6 +2429,140 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam lists his questions",
+   "doc": "Was Harriet brave?\nDid she like dogs?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here are my first two questions."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can answer that with yes, and then we’re done. Try a question that starts with how.",
+     "find": "Was Harriet brave?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. How did she avoid getting caught?",
+     "find": "Was Harriet brave?",
+     "text": "How did she avoid getting caught?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I don’t think a book will tell me about the dogs. What did the Civil War have to do with her?",
+     "find": "Did she like dogs?",
+     "text": "What did the Civil War have to do with her?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I can’t stop! How did she use songs? What happened to her family? Where is St. Catharines, Canada?",
+     "find": "to do with her?",
+     "text": "\nHow did she use songs?\nWhat happened to her family?\nWhere is St. Catharines, Canada?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s five questions, and a book could help with every one. You don’t have to pick yet.",
+     "find": "How did she use songs?"
+    }
+   ],
+   "end": "Now it’s your turn. List everything you wonder about.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you wonder about most?",
+    "opts": [
+     {
+      "t": "Harriet’s family",
+      "reply": "Good. Try starting with: What happened to."
+     },
+     {
+      "t": "How people escaped",
+      "reply": "Start with how. How did they, or how did she."
+     },
+     {
+      "t": "Life in Maryland back then",
+      "reply": "You could ask what a day was like for someone Harriet’s age."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Flip back through Chapters 1 and 2. What made you stop and think?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which question could a book answer?",
+    "opts": [
+     {
+      "t": "How do honeybees tell each other where the flowers are?",
+      "ok": true,
+      "why": "Yes! It starts with how, and books about bees explain it."
+     },
+     {
+      "t": "Are honeybees nice?",
+      "ok": false,
+      "why": "Nice is an opinion. Two books could disagree."
+     },
+     {
+      "t": "Do I like honey?",
+      "ok": false,
+      "why": "Only you know that one. A book can’t tell you."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My questions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My questions",
+   "items": [
+    "I wrote at least 5 questions.",
+    "A book or a website could answer them.",
+    "Most of them start with how, why, what or where."
+   ],
+   "next": "Next time, you’ll choose one question to research.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.1",
+    "title": "My opinion and research sentences"
+   }
+  ],
+  "carryTitle": "Your page from last time"
  }
 }
 </script>
@@ -3206,51 +3342,35 @@ I know what the caged bird feels!</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: BRAINSTORM. A research project starts with curiosity. What do you wonder about Tubman, the Underground Railroad, or the time she lived in? Today you cast a wide net.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam brainstorms 10 things he&rsquo;s curious about. Some are good research topics. Some aren&rsquo;t (yet). Today: get curious.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s first three ideas: <em>Was Harriet brave? Was she nice? Did she like dogs?</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s better list:<br>1. How did Tubman find safe houses?<br>2. What was her real name at birth?<br>3. How many trips on the Underground Railroad did she make?<br>4. How did she avoid getting caught?<br>5. What did the Civil War have to do with her?</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s better list is full of QUESTIONS that have ANSWERS in books &mdash; not just yes/no feelings. Research questions need an answer you can FIND, not just decide.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>list at least 5 questions you wonder about</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Ask things a book can answer. For example, Are bees nice? is hard to look up. But How do bees find flowers? is a question you can find out about.</p></div>
+        <p class="g4w-arc-k">This week: find your research question</p><ol class="g4w-arc"><li class="done">Research</li><li class="now">Wonder</li><li>Choose</li><li>Sources</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: 10 Curiosity Questions</div>
-        <p style="font-size:14px;">Write 5 to 10 questions. Don&rsquo;t pick the best one yet.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s 10 (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><ol style="margin:0 0 0 18px;"><li>How did Tubman find safe houses?</li><li>What was her real name at birth?</li><li>How many trips on the Underground Railroad?</li><li>How did she avoid getting caught?</li><li>What role did she play in the Civil War?</li><li>Who were the Quakers, and why did they help?</li><li>How did she communicate using songs?</li><li>What happened to her family?</li><li>Where is St. Catharines, Canada?</li><li>How long did slavery last in Maryland?</li></ol></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; brainstorm 5-10 questions:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>What do you wonder about Harriet Tubman?</strong> List as many questions as you can.</p><p style="margin:0;">1. ___<br>2. ___<br>3. ___<br>4. ___<br>5. ___<br>(More if you want.)</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam lists his questions</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find a question you can look up</h3>
+      <p class="g4w-ww-say">Think about where the answer would come from. Then tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: list your questions</h3>
+      <p class="g4w-ww-say">Don’t pick the best one yet. Just list.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Brainstorm at least 5 research questions you have about Harriet Tubman, the Underground Railroad, or slavery in 1820s Maryland. Don&rsquo;t worry yet about which one is best.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="1. How ___? 2. What ___? 3. Why ___? 4. ___? 5. ___?" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;How did ___?&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;What happened to ___?&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Why did ___?&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Where was ___?&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Brainstorm at least 5 research questions you have about Harriet Tubman, the Underground Railroad, or slavery in 1820s Maryland. Don&rsquo;t worry yet about which one is best.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="1. How ___? 2. What ___? 3. Why ___? 4. ___? 5. ___?" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

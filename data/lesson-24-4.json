@@ -225,11 +225,161 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Write your three-move conclusion.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 3-move conclusion in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his conclusion",
+   "doc": "That is how Tubman used songs. I hope you liked my essay.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my ending right now."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s polite. But I want to leave with something to think about.",
+     "find": "I hope you liked my essay."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Okay, I’ll take it out.",
+     "find": " I hope you liked my essay."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Move one, restate. Harriet Tubman turned songs into a way to talk in secret.",
+     "find": "That is how Tubman used songs.",
+     "text": "Harriet Tubman turned songs into a way to talk in secret."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move two, summarize. Her family knew she was leaving, and her passengers knew when to move, all because of a song.",
+     "find": "in secret.",
+     "text": " From the chariot song to the signal from the road, her music told people what no one could say out loud."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move three, a lasting thought. Her story reminds us that one voice can help other people get free.",
+     "find": "say out loud.",
+     "text": " Her story reminds us that one voice can help other people get free."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the part I’ll remember. You started with a question, and you answered it.",
+     "find": "one voice can help other people get free"
+    }
+   ],
+   "end": "Now it’s your turn. Write your three moves in order.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you want readers to remember?",
+    "opts": [
+     {
+      "t": "What Harriet did",
+      "reply": "Pick your best piece of evidence. Put it in move two."
+     },
+     {
+      "t": "Why it still matters",
+      "reply": "Good. That’s move three. Start with: Today."
+     },
+     {
+      "t": "How she did it",
+      "reply": "Say your thesis again in new words. That’s move one."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this sentence out loud: I never knew that."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Thesis: Many birds sing to guard a place. Which sentence is a lasting thought?",
+    "opts": [
+     {
+      "t": "The next time you hear a bird, it may be telling someone to stay away.",
+      "ok": true,
+      "why": "Yes! It gives the reader something to think about later."
+     },
+     {
+      "t": "Many birds sing to guard a place.",
+      "ok": false,
+      "why": "That’s the thesis, word for word. Move one needs new words."
+     },
+     {
+      "t": "A library book says robins sing from high branches.",
+      "ok": false,
+      "why": "That’s evidence. It could go in move two."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My conclusion",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My conclusion",
+   "items": [
+    "I said my main idea in new words.",
+    "I pointed back to my best evidence.",
+    "I ended with a lasting thought."
+   ],
+   "next": "Next week, you’ll polish your essay and share it.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

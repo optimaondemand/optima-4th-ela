@@ -2401,10 +2401,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from your website source.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2444,6 +2446,148 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes website notes",
+   "doc": "Cool article. Said lots about her songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read a page from the National Park Service. Here’s my note."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Lots of what? Read it again. Then look away and tell me one fact.",
+     "find": "Said lots"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. She made about 13 trips and led about 70 people to freedom.",
+     "find": "Cool article. Said lots about her songs.",
+     "text": "National Park Service\n• about 13 trips, about 70 people"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Two of her songs were Go Down, Moses and Bound for the Promised Land.",
+     "find": "about 70 people",
+     "text": "\n• sang “Go Down, Moses” and “Bound for the Promised Land”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "This one’s great for my question. She changed how fast she sang to show if it was safe.",
+     "find": "Promised Land”",
+     "text": "\n• changed how fast she sang to show if it was safe"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put the name of the site first. So anybody can check your facts.",
+     "find": "National Park Service"
+    }
+   ],
+   "end": "Now it’s your turn. Take notes from your website.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you write down first?",
+    "opts": [
+     {
+      "t": "The name of the website",
+      "reply": "Good. Do that before you read, so you don’t forget."
+     },
+     {
+      "t": "A fact",
+      "reply": "Okay. Then add the name of the site right away."
+     },
+     {
+      "t": "A whole sentence I like",
+      "reply": "Careful. If you copy it, you need quotation marks. Try your own words first."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with the name of the site. Then find one fact that fits your question."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The site says: Queen honeybees, which are larger than the other bees, lay all of the eggs. Which note is best?",
+    "opts": [
+     {
+      "t": "Bee site: the queen is the biggest bee and lays every egg",
+      "ok": true,
+      "why": "Yes! It keeps the facts, and the words are new."
+     },
+     {
+      "t": "Queen honeybees, which are larger than the other bees, lay all of the eggs",
+      "ok": false,
+      "why": "That copies the sentence word for word."
+     },
+     {
+      "t": "Queens are cool",
+      "ok": false,
+      "why": "That’s short, but the facts are gone."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My website notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My website notes",
+   "items": [
+    "I named the website.",
+    "I wrote at least 5 notes.",
+    "I used my own words."
+   ],
+   "next": "Next time, you’ll use a third source.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "20.4",
+    "title": "My source plan"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   }
+  ],
+  "carryTitle": "Your research so far"
  }
 }
 </script>
@@ -3220,50 +3364,35 @@ And places with no carpet on the floor&mdash;</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Take notes from a different kind of source &mdash; a website. (For example, the National Park Service Underground Railroad page.) Same rules: short, bulleted, factual.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam visits the National Park Service website. He looks for facts about Tubman&rsquo;s songs and signals. He takes new bullet notes.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s bad website note: <em>&ldquo;Cool article. Said lots about her songs.&rdquo;</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s good website notes:<br>&bull; NPS Underground Railroad site: Tubman known by code name &lsquo;Moses&rsquo;<br>&bull; NPS: she made ~13 trips, freed ~70 people<br>&bull; NPS: songs included <em>Go Down Moses</em>, <em>Wade in the Water</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> From websites, notes need: site name, short fact, no copy-paste of full paragraphs. You&rsquo;re grabbing the FACT, not the wording.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>take notes from a website in your own words</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Write the name of the site. Then write the fact in your own words. For example, the bee site has a long paragraph. My note just says: Bee site, worker bees are all female.</p></div>
+        <p class="g4w-arc-k">This week: gather your notes</p><ol class="g4w-arc"><li class="done">Book</li><li class="now">Website</li><li>One more</li><li>Sort</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Website Notes</div>
-        <p style="font-size:14px;">Same rules + name the website. Don&rsquo;t copy full sentences. Grab the fact, write it in your own short words.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s website notes (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><p style="margin:0 0 4px 0;"><strong>Source:</strong> National Park Service &mdash; Underground Railroad</p><ul style="margin:0 0 0 18px;"><li>Tubman&rsquo;s code name = Moses</li><li>~13 trips, ~70 people freed</li><li>Used spirituals: <em>Go Down Moses</em>, <em>Wade in the Water</em></li><li>Signals varied by region and season</li></ul></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; take notes from your website source:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>Website name + URL:</strong> ____________________________________</p><p style="margin:0 0 8px 0;"><strong>What I was looking for:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>5+ bullet notes:</strong></p><p style="margin:0;">&bull; ___<br>&bull; ___<br>&bull; ___<br>&bull; ___<br>&bull; ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam takes website notes</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: use your own words</h3>
+      <p class="g4w-ww-say">Read the sentence from the site. Then tap the note that keeps the facts and changes the words.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: take website notes</h3>
+      <p class="g4w-ww-say">Open your website. Then write at least 5 notes.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <ul class="g4w-moves"><li>Write the name of the website.</li><li>Read a little. Then look away.</li><li>Write the fact in your own words.</li></ul>
+      <div class="textbox-prompt">Take 5+ bullet notes from a WEBSITE about your research question. Name the site. Don&rsquo;t copy full sentences &mdash; grab the fact in your own short words.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Site: ___. Notes: ___ | ___ | ___ | ___ | ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;The site says ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;According to ___, ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;___ explained that ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Take 5+ bullet notes from a WEBSITE about your research question. Name the site. Don&rsquo;t copy full sentences &mdash; grab the fact in your own short words.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Site: ___. Notes: ___ | ___ | ___ | ___ | ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

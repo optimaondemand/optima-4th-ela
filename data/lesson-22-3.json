@@ -294,11 +294,155 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your body 1.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write body paragraph 1 in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes body paragraph 1",
+   "doc": "Tubman used songs. One was about a chariot. It was a goodbye.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My first idea is songs that carried a hidden message. Here’s my rough draft."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My topic sentence should name the idea. One way Tubman used songs was to carry a hidden message.",
+     "find": "Tubman used songs.",
+     "text": "One way Tubman used songs was to carry a hidden message."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Which song? When did she sing it? And where did you read that?",
+     "find": "One was about a chariot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When she ran away, she sang about a chariot as she walked past the cabins. Her family understood she was leaving. That’s on page 66.",
+     "find": "One was about a chariot. It was a goodbye.",
+     "text": "When she ran away, she walked past the slave quarters singing “When that old chariot comes, I’m going to leave you” (Sterling, p. 66). Her family heard a hymn, but they understood she was leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then my link. A song could say what words could not.",
+     "find": "she was leaving.",
+     "text": " A song could say what words could not."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There’s your source, right next to the fact. A reader can check it.",
+     "find": "(Sterling, p. 66)"
+    }
+   ],
+   "end": "Now it’s your turn. Turn your first idea into a paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you need most for this paragraph?",
+    "opts": [
+     {
+      "t": "A topic sentence",
+      "reply": "Start with: One way. Then name your first idea."
+     },
+     {
+      "t": "Facts",
+      "reply": "Use the notes in your first group. Pick the two best ones."
+     },
+     {
+      "t": "A link",
+      "reply": "Ask how your facts help answer your question."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell the idea first. Then add one fact at a time."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Topic: One way birds use songs is to guard a place. Which sentence belongs in this paragraph?",
+    "opts": [
+     {
+      "t": "A robin sings to tell other robins to stay out of its yard.",
+      "ok": true,
+      "why": "Yes! It’s a fact about using songs to guard a place."
+     },
+     {
+      "t": "Robins eat worms.",
+      "ok": false,
+      "why": "That’s true, but it’s about food. This paragraph is about songs."
+     },
+     {
+      "t": "I like robins.",
+      "ok": false,
+      "why": "That’s an opinion. A research paragraph needs facts."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Body paragraph 1",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1",
+   "items": [
+    "My topic sentence names my first idea.",
+    "I told where I found each fact.",
+    "My last sentence links back to my thesis."
+   ],
+   "next": "Next time, you’ll write your second body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

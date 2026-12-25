@@ -2405,13 +2405,146 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your thesis.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your thesis in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his thesis",
+   "doc": "Tubman used songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My question is how Harriet Tubman used songs and signals. Here’s my answer so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s true. But what kind of songs? And why songs? Why not just write a note?",
+     "find": "used songs"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the what. Harriet Tubman used coded songs and signals on the Underground Railroad.",
+     "find": "Tubman used songs.",
+     "text": "Harriet Tubman used coded songs and signals on the Underground Railroad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I’ll add the why. To communicate safely when written notes would have been deadly.",
+     "find": "Railroad.",
+     "text": "Railroad to communicate safely when written notes would have been deadly."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Who, what and why, all in one sentence. Now I know what your whole essay is about.",
+     "find": "to communicate safely"
+    }
+   ],
+   "end": "Now it’s your turn. Answer your question in one sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part do you need to work on?",
+    "opts": [
+     {
+      "t": "Who",
+      "reply": "That’s the person or group your question asks about."
+     },
+     {
+      "t": "What",
+      "reply": "Look at your two or three ideas. What do they have in common?"
+     },
+     {
+      "t": "Why",
+      "reply": "Add the word to, or because. Then finish the sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your question. Then answer it out loud, in one breath."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Question: Why do birds sing? Which sentence is a thesis?",
+    "opts": [
+     {
+      "t": "Many birds sing to find a mate and to keep other birds away.",
+      "ok": true,
+      "why": "Yes! It tells who, what and why in one sentence."
+     },
+     {
+      "t": "This essay is about birds.",
+      "ok": false,
+      "why": "That names the topic. It doesn’t answer the question."
+     },
+     {
+      "t": "Do all birds sing?",
+      "ok": false,
+      "why": "That’s another question. A thesis is an answer."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My thesis",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My thesis",
+   "items": [
+    "My thesis answers my question.",
+    "It tells who, what and why.",
+    "It’s one sentence."
+   ],
+   "next": "Next time, you’ll write your introduction.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   }
+  ],
+  "carryTitle": "Your research so far"
+ }
 }
 </script>
 </head>
@@ -3174,50 +3307,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Gather Notes</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> This week you start DRAFTING. Today: write a THESIS statement &mdash; one sentence that answers your research question.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has notes from three sources, sorted into categories. Today he writes the thesis &mdash; the one sentence that ANSWERS his research question.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s rough thesis: <em>Tubman used songs.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s sharper thesis: <em>Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> A thesis is ONE sentence. It answers the research question. It includes the WHO + WHAT + WHY. It&rsquo;s the spine of the whole essay.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>answer your research question in one sentence</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A thesis says who, what and why. For example: Honeybees dance in the hive to show other bees where food is. Who? Honeybees. What? They dance. Why? To show where food is.</p></div>
+        <p class="g4w-arc-k">This week: draft your essay</p><ol class="g4w-arc"><li class="now">Thesis</li><li>Intro</li><li>Body 1</li><li>Body 2</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Thesis Builder</div>
-        <p style="font-size:14px;">Three ingredients: WHO (the subject) + WHAT (the answer) + WHY (the reason).</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s thesis (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>WHO:</strong></div><div>Harriet Tubman</div><div><strong>WHAT:</strong></div><div>used coded songs and signals on the Underground Railroad</div><div><strong>WHY:</strong></div><div>to communicate safely when written notes would have been deadly</div></div><div style="background:#E8F1E8;border-radius:6px;padding:10px;margin-top:8px;"><strong style="color:#4A7C2E;">FULL THESIS:</strong><br>Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; build YOUR thesis:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>WHO:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>WHAT:</strong> ____________________________________</p><p style="margin:0 0 8px 0;"><strong>WHY:</strong> ____________________________________</p><p style="margin:0;"><strong>MY FULL THESIS:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam writes his thesis</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the thesis</h3>
+      <p class="g4w-ww-say">A thesis answers the question. Tap the one that does.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your thesis</h3>
+      <p class="g4w-ww-say">Read your question. Look at your ideas. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write ONE thesis sentence that answers your research question. Use the 3 ingredients: WHO + WHAT + WHY.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My thesis: ___ + ___ + ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;___ did ___ in order to ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;___ used ___ because ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Through ___, ___ was able to ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Write ONE thesis sentence that answers your research question. Use the 3 ingredients: WHO + WHAT + WHY.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My thesis: ___ + ___ + ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

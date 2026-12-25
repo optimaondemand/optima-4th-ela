@@ -249,11 +249,162 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Make the four editing passes, one at a time.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what you changed for each check.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam does four checks",
+   "doc": "The runaways hid somewhere. Tubman led many people and she sang to them and they listened and they knew when to move.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to check this part four times. Each time, I only look for one thing."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check one is where, when or how. They hid somewhere? I can say where. In a swamp near the road.",
+     "find": "somewhere",
+     "text": "in a swamp near the road"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check two is vague words. Many people turns into about 70 people.",
+     "find": "many people",
+     "text": "about 70 people"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read this one out loud. Where do you run out of breath?",
+     "find": "and she sang to them and they listened and they knew when to move"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right there! Check three is run-ons. I’ll make two sentences.",
+     "find": " and she sang to them and they listened and they knew when to move.",
+     "text": " to freedom. When they heard her sing, they knew it was time to move."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Check four is my ending. Does it answer my question? I’ll add a sentence that does. Songs kept them safe when written notes could not.",
+     "find": "time to move.",
+     "text": "\nSongs kept them safe when written notes could not."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Four small checks, and each one found something. You’ll write the full ending soon.",
+     "find": "Songs kept them safe"
+    }
+   ],
+   "end": "Now it’s your turn. Do your four checks, one at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check will help your essay the most?",
+    "opts": [
+     {
+      "t": "Where, when or how",
+      "reply": "Good. Find one sentence and ask if it tells enough."
+     },
+     {
+      "t": "Vague words",
+      "reply": "Hunt for many, some, a lot, very and things."
+     },
+     {
+      "t": "Run-on sentences",
+      "reply": "Read it aloud. When you run out of breath, look for a place to stop."
+     },
+     {
+      "t": "My ending",
+      "reply": "Read your question. Then read your last sentence. Do they match?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees visit things in the garden. Which word is vague?",
+    "opts": [
+     {
+      "t": "things",
+      "ok": true,
+      "why": "Yes! Things could be anything. Flowers would tell the reader more."
+     },
+     {
+      "t": "bees",
+      "ok": false,
+      "why": "Bees names exactly which insect."
+     },
+     {
+      "t": "garden",
+      "ok": false,
+      "why": "Garden tells where. That’s clear."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My four checks",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My four checks",
+   "items": [
+    "I did all 4 checks.",
+    "I checked one thing at a time.",
+    "I wrote what I changed, or “No change needed.”"
+   ],
+   "next": "In Lesson 24.4, you’ll write your conclusion.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   },
+   {
+    "lid": "24.1",
+    "title": "My two fixes"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

@@ -2394,10 +2394,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Plan your 3 sources.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Plan your 3 sources in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2413,6 +2415,140 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans his sources",
+   "doc": "I’ll just look it up.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I know my question, so here’s my plan. I’ll just look it up."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look it up where? When I get ready for a tour, I write down each place I’m going to check.",
+     "find": "look it up"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. One, our book. I’ll look for the parts about songs.",
+     "find": "I’ll just look it up.",
+     "text": "1. The book: Freedom Train, for the parts about songs"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Two, a website. The National Park Service has facts about the Underground Railroad.",
+     "find": "about songs",
+     "text": "\n2. A website: the National Park Service, for facts about the Underground Railroad"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Three, the library. I want one more book about Harriet Tubman.",
+     "find": "Underground Railroad",
+     "text": "\n3. The library: one more book about Harriet Tubman, for facts I don’t have yet"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You named the place, and you named what you want from it. Now you won’t get lost.",
+     "find": "for the parts about songs"
+    }
+   ],
+   "end": "Now it’s your turn. Plan your three sources.",
+   "ask": {
+    "who": "writer",
+    "q": "Which source will you try first?",
+    "opts": [
+     {
+      "t": "Freedom Train",
+      "reply": "Good start. You already have it."
+     },
+     {
+      "t": "A website",
+      "reply": "Ask a grown-up or your teacher which sites are good ones."
+     },
+     {
+      "t": "The library",
+      "reply": "A librarian can help you find a book fast."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with our book. Then see what it doesn’t tell you."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which plan will help the most?",
+    "opts": [
+     {
+      "t": "I’ll look in a library book about bees for how they find flowers.",
+      "ok": true,
+      "why": "Yes! It names a source, and it says what to look for."
+     },
+     {
+      "t": "I’ll look online.",
+      "ok": false,
+      "why": "Online where? And for what? A plan needs both."
+     },
+     {
+      "t": "I’ll read a book.",
+      "ok": false,
+      "why": "Which book? And what will you look for in it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My source plan",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My source plan",
+   "items": [
+    "I named 3 sources.",
+    "I told what I’ll look for in each one.",
+    "My sources fit my question."
+   ],
+   "next": "Next week, you’ll start taking notes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   }
+  ],
+  "carryTitle": "Your question"
  }
 }
 </script>
@@ -3166,50 +3302,34 @@ I know what the caged bird feels!</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: SOURCES. A research project needs information from books, websites, or people. Today: plan WHERE you&rsquo;ll go to find answers.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his research question. Now he plans WHERE he&rsquo;ll find answers.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s vague plan: <em>I&rsquo;ll just look it up.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s real plan: <em>(1) Freedom Train, the biography we&rsquo;re reading &mdash; the songs section. (2) the National Park Service website on the Underground Railroad. (3) the library&rsquo;s American history section for a children&rsquo;s book on Harriet Tubman.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam named THREE specific sources. He even named WHAT he&rsquo;ll look for in each. That&rsquo;s a research plan, not a guess.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>plan 3 places to look for answers</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Name the source, and tell what you’ll look for. For example: I’ll look in a library book about bees for facts on how they dance.</p></div>
+        <p class="g4w-arc-k">This week: find your research question</p><ol class="g4w-arc"><li class="done">Research</li><li class="done">Wonder</li><li class="done">Choose</li><li class="now">Sources</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: 3-Source Plan</div>
-        <p style="font-size:14px;">Pick 3 sources. For each, name WHAT you&rsquo;ll look for.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s 3-source plan (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>1. THE BOOK:</strong></div><div>Freedom Train &mdash; songs and signals sections</div><div><strong>2. A WEBSITE:</strong></div><div>National Park Service &mdash; Underground Railroad page</div><div><strong>3. THE LIBRARY:</strong></div><div>Children&rsquo;s history shelf &mdash; one more book on Tubman</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; plan YOUR 3 sources:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>1. THE BOOK (Freedom Train):</strong> I&rsquo;ll look in ___ for ___</p><p style="margin:0 0 4px 0;"><strong>2. A WEBSITE:</strong> I&rsquo;ll look at ___ for ___</p><p style="margin:0;"><strong>3. THE LIBRARY (or family/teacher):</strong> I&rsquo;ll ask/find ___ for ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam plans his sources</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the best plan</h3>
+      <p class="g4w-ww-say">A good plan says where and what. Tap the one that has both.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: plan your sources</h3>
+      <p class="g4w-ww-say">Read your question again. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Plan your 3 sources for the week ahead. Name each source AND name what you&rsquo;ll look for in it. Next week we start gathering notes.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Source 1: ___ for ___. Source 2: ___ for ___. Source 3: ___ for ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;I&rsquo;ll look in ___ for ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The National Park Service has ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;I can ask ___ about ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Plan your 3 sources for the week ahead. Name each source AND name what you&rsquo;ll look for in it. Next week we start gathering notes.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Source 1: ___ for ___. Source 2: ___ for ___. Source 3: ___ for ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

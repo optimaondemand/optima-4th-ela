@@ -249,10 +249,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Write one opinion sentence and one research sentence about Harriet (using Ch. 1).",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your two sentences in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -265,5 +267,120 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tries a research sentence",
+   "doc": "I think Harriet Tubman was the bravest person in American history.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I just finished an opinion essay, so this is how I start. I think Harriet Tubman was the bravest person in American history."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those two words tell me it’s an opinion, and that’s okay. Now, what does your book say?",
+     "find": "I think"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll look in Chapter 1. According to Sterling, Harriet was not yet eight, and she was up before the sun to light the fires.",
+     "find": "American history.",
+     "text": "\nAccording to Sterling, Harriet was not yet eight, and she was up before the sun to light the fires."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Dorothy Sterling wrote the book. So this tells me where you found your fact, and I can go check it.",
+     "find": "According to Sterling"
+    }
+   ],
+   "end": "Now it’s your turn. Write one of each.",
+   "ask": {
+    "who": "writer",
+    "q": "Which one is easier for you?",
+    "opts": [
+     {
+      "t": "Opinions",
+      "reply": "Me too. I write what I think first. Then I look for facts."
+     },
+     {
+      "t": "Research",
+      "reply": "Nice. Remember to say where you found it."
+     },
+     {
+      "t": "They’re both easy",
+      "reply": "Great. Make them sound different from each other."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Try this. Does it say I think? Or does it say according to?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is research?",
+    "opts": [
+     {
+      "t": "According to the library book, one hive can hold thousands of bees.",
+      "ok": true,
+      "why": "Yes! It gives a fact, and it tells where the fact came from."
+     },
+     {
+      "t": "Honeybees are cute.",
+      "ok": false,
+      "why": "Cute is what someone thinks. Somebody else could disagree."
+     },
+     {
+      "t": "I think everyone should like bees.",
+      "ok": false,
+      "why": "The words I think tell you it’s an opinion."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My opinion and research sentences",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My opinion and research sentences",
+   "items": [
+    "My opinion sentence tells what I think.",
+    "My research sentence has a fact from Chapter 1.",
+    "I named where I found the fact."
+   ],
+   "next": "Next time, you’ll list questions you wonder about.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": ""
  }
 }

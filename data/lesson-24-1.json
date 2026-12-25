@@ -297,11 +297,148 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Read your essay out loud and fix two sentences.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 fixes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam reads his essay aloud",
+   "doc": "Tubman sang song say goodbye to her family. The song it had a hidden message.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I thought this part was done. Then I read it out loud."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read that again, slowly. Say only the words that are there.",
+     "find": "sang song say goodbye"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Sang song say goodbye. Oh! I left out two words. Sang a song to say goodbye.",
+     "find": "sang song say goodbye",
+     "text": "sang a song to say goodbye"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And here I put in a word I don’t need. The song it had. It should be, the song had.",
+     "find": "The song it had",
+     "text": "The song had"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your eyes skipped right over that one. Your ears caught it.",
+     "find": "The song had"
+    }
+   ],
+   "end": "Now it’s your turn. Read your whole essay out loud.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you read your essay aloud?",
+    "opts": [
+     {
+      "t": "Read it to someone",
+      "reply": "Good. If they look lost, mark that sentence."
+     },
+     {
+      "t": "Read it to myself",
+      "reply": "Okay. Go slowly, and point to each word."
+     },
+     {
+      "t": "Let the computer read it",
+      "reply": "Paste it in the box and tap Hear your writing. Listen for missing words."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with one paragraph. Read it, fix it, and go on to the next."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees fly to the flowers and they they drink nectar. What’s wrong?",
+    "opts": [
+     {
+      "t": "A word is there twice.",
+      "ok": true,
+      "why": "Yes! It says they they. Take one out."
+     },
+     {
+      "t": "It needs a capital letter.",
+      "ok": false,
+      "why": "Look at the first word. Bees already has a capital B."
+     },
+     {
+      "t": "It’s too short.",
+      "ok": false,
+      "why": "Short is fine. Listen for a word you say two times."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My two fixes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My two fixes",
+   "items": [
+    "I read my whole essay out loud.",
+    "I fixed 2 sentences.",
+    "I wrote the before and after for each one."
+   ],
+   "next": "Next time, you’ll check your essay in four passes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

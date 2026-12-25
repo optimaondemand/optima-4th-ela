@@ -265,11 +265,141 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Add one fact to each of your body paragraphs.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 new facts in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam adds a fact",
+   "doc": "Tubman used songs to carry a hidden message. When she ran away, she sang about a chariot so her family would know. A song could say what words could not.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is body paragraph one, made short. It only has one fact."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a good fact. Did anybody else use a song that way? Check your notes.",
+     "find": "she sang about a chariot"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Yes! Years later her mother sang to tell Harriet’s father, locked in jail, that rescue was on the way.",
+     "find": "her family would know.",
+     "text": " Years later her mother sang “Good news, the chariot’s coming” to tell Harriet’s father, locked in jail, that rescue was on the way (Sterling, p. 112)."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put the new fact in the middle. So your last sentence still ties it together.",
+     "find": "A song could say what words could not."
+    }
+   ],
+   "end": "Now it’s your turn. Find one new fact for each paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you look for a new fact?",
+    "opts": [
+     {
+      "t": "My notes",
+      "reply": "Good. Look for one you haven’t used yet."
+     },
+     {
+      "t": "Freedom Train",
+      "reply": "Try the chapters you’ve read since you took notes."
+     },
+     {
+      "t": "My website",
+      "reply": "Okay. Write the name of the site with it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your paragraph. What would a reader still want to know?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Paragraph: Robins sing to guard a place. Which sentence adds a fact?",
+    "opts": [
+     {
+      "t": "A robin often sings from a high branch so other birds can hear it.",
+      "ok": true,
+      "why": "Yes! It tells something new that you could look up."
+     },
+     {
+      "t": "Robins are really, really great.",
+      "ok": false,
+      "why": "That’s a feeling, not a fact."
+     },
+     {
+      "t": "Robins sing to guard a place.",
+      "ok": false,
+      "why": "The paragraph already says that."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My new facts",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My new facts",
+   "items": [
+    "I wrote a new fact for body paragraph 1.",
+    "I wrote a new fact for body paragraph 2.",
+    "I told where I found them."
+   ],
+   "next": "Next time, you’ll trade vague words for names, dates and numbers.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

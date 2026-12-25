@@ -2433,13 +2433,157 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your body 1.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write body paragraph 1 in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes body paragraph 1",
+   "doc": "Tubman used songs. One was about a chariot. It was a goodbye.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My first idea is songs that carried a hidden message. Here’s my rough draft."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My topic sentence should name the idea. One way Tubman used songs was to carry a hidden message.",
+     "find": "Tubman used songs.",
+     "text": "One way Tubman used songs was to carry a hidden message."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Which song? When did she sing it? And where did you read that?",
+     "find": "One was about a chariot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When she ran away, she sang about a chariot as she walked past the cabins. Her family understood she was leaving. That’s on page 66.",
+     "find": "One was about a chariot. It was a goodbye.",
+     "text": "When she ran away, she walked past the slave quarters singing “When that old chariot comes, I’m going to leave you” (Sterling, p. 66). Her family heard a hymn, but they understood she was leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then my link. A song could say what words could not.",
+     "find": "she was leaving.",
+     "text": " A song could say what words could not."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There’s your source, right next to the fact. A reader can check it.",
+     "find": "(Sterling, p. 66)"
+    }
+   ],
+   "end": "Now it’s your turn. Turn your first idea into a paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you need most for this paragraph?",
+    "opts": [
+     {
+      "t": "A topic sentence",
+      "reply": "Start with: One way. Then name your first idea."
+     },
+     {
+      "t": "Facts",
+      "reply": "Use the notes in your first group. Pick the two best ones."
+     },
+     {
+      "t": "A link",
+      "reply": "Ask how your facts help answer your question."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell the idea first. Then add one fact at a time."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Topic: One way birds use songs is to guard a place. Which sentence belongs in this paragraph?",
+    "opts": [
+     {
+      "t": "A robin sings to tell other robins to stay out of its yard.",
+      "ok": true,
+      "why": "Yes! It’s a fact about using songs to guard a place."
+     },
+     {
+      "t": "Robins eat worms.",
+      "ok": false,
+      "why": "That’s true, but it’s about food. This paragraph is about songs."
+     },
+     {
+      "t": "I like robins.",
+      "ok": false,
+      "why": "That’s an opinion. A research paragraph needs facts."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Body paragraph 1",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1",
+   "items": [
+    "My topic sentence names my first idea.",
+    "I told where I found each fact.",
+    "My last sentence links back to my thesis."
+   ],
+   "next": "Next time, you’ll write your second body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }
 </script>
 </head>
@@ -3200,50 +3344,35 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Gather Notes</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: draft your FIRST body paragraph. Take Category 1 from last week&rsquo;s notes and turn it into a paragraph with topic sentence, facts, and a closing link.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam takes his Category 1 ("Songs that carried a hidden message") and writes a paragraph.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s rough draft: <em>Tubman used songs. One was about a chariot. It was a goodbye.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s drafted body 1: <em>One way Tubman used songs was to carry a hidden MESSAGE. When she ran away, she could not say goodbye out loud, because anyone might be listening. So she walked past the slave quarters singing &lsquo;When that old chariot comes, I&rsquo;m going to leave you&rsquo; (Sterling, p. 66). Her family heard a hymn about heaven, but they understood she was leaving. A song could say what words could not.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s body paragraph has 3 parts: TOPIC sentence (the category), FACTS (from his notes), and LINK back to the thesis.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>turn your first idea into a paragraph</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Topic, facts, link. For example: One way bees share news is by dancing. A library book says the dance points toward food (p. 12). So the whole hive knows where to fly.</p></div>
+        <p class="g4w-arc-k">This week: draft your essay</p><ol class="g4w-arc"><li class="done">Thesis</li><li class="done">Intro</li><li class="now">Body 1</li><li>Body 2</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Body Paragraph Structure</div>
-        <p style="font-size:14px;">Three parts: TOPIC sentence, FACTS (with sources), LINK back to thesis.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s body 1 (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>TOPIC:</strong></div><div>One way Tubman used songs was to carry a hidden MESSAGE.</div><div><strong>FACTS:</strong></div><div>She sang &lsquo;When that old chariot comes, I&rsquo;m going to leave you&rsquo; to say goodbye (Sterling, p. 66).</div><div><strong>LINK:</strong></div><div>A song could say what words could not.</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; draft YOUR body 1:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>TOPIC sentence (your Category 1):</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>FACTS (with source):</strong> ____________________________________</p><p style="margin:0;"><strong>LINK back to thesis:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam writes body paragraph 1</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the fact that fits</h3>
+      <p class="g4w-ww-say">Read the topic sentence. Then tap the sentence that belongs with it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write body paragraph 1</h3>
+      <p class="g4w-ww-say">Use the first idea from your sorted notes. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <ul class="g4w-moves"><li><b>Topic sentence:</b> name the idea.</li><li><b>Facts:</b> tell what you found, and where.</li><li><b>Link:</b> connect back to your thesis.</li></ul>
+      <div class="textbox-prompt">Draft your FIRST body paragraph using Category 1 from last week&rsquo;s notes. Three parts: topic sentence, facts (with sources), link back to thesis.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Topic: ___. Facts: According to ___, ___. Link: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;One way ___ ___ was ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;According to ___, ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;This ___ because ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Draft your FIRST body paragraph using Category 1 from last week&rsquo;s notes. Three parts: topic sentence, facts (with sources), link back to thesis.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Topic: ___. Facts: According to ___, ___. Link: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

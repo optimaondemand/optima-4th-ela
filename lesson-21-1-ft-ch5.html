@@ -2393,10 +2393,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from this week’s chapters.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2409,6 +2411,150 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes book notes",
+   "doc": "The chapter says some stuff about songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first note from Chapter 5."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "If you read this next week, will you know what you meant? What did she sing, and when?",
+     "find": "some stuff"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Let me find it. Page 49. She sang a forbidden song when the overseer turned away.",
+     "find": "The chapter says some stuff about songs.",
+     "text": "• p. 49: sang a forbidden song when the overseer turned away"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now you can find that page again when you need it.",
+     "find": "p. 49"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Page 53. She sang the song of Moses on the road at night.",
+     "find": "turned away",
+     "text": "\n• p. 53: sang the song of Moses on the road at night"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Page 55. With John, she sang lullabies, not freedom songs.",
+     "find": "road at night",
+     "text": "\n• p. 55: sang lullabies with John, not freedom songs"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One fact for each bullet, and no extra words. That’s all a note needs.",
+     "find": "sang lullabies with John"
+    }
+   ],
+   "end": "Now it’s your turn. Take your own notes from the book.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find facts for your question?",
+    "opts": [
+     {
+      "t": "Look for my key word",
+      "reply": "That’s what I do. I look for song, sing and sang."
+     },
+     {
+      "t": "Reread Chapter 5",
+      "reply": "Good. Stop each time you see something that fits your question."
+     },
+     {
+      "t": "Look back at earlier chapters",
+      "reply": "Yes! You can use those, too. Write down the page."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your question out loud first. Then start on the first page of Chapter 5."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a good note?",
+    "opts": [
+     {
+      "t": "p. 20: a queen bee lays the eggs",
+      "ok": true,
+      "why": "Yes! It’s short, it has one fact, and it has a page number."
+     },
+     {
+      "t": "Bees are amazing!",
+      "ok": false,
+      "why": "That’s a feeling. A note needs a fact and a page."
+     },
+     {
+      "t": "p. 20: it talks about queen bees",
+      "ok": false,
+      "why": "It has a page. But what does the page say about queen bees?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My book notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My book notes",
+   "items": [
+    "I wrote at least 5 notes.",
+    "Every note has a page number.",
+    "Each note has one fact."
+   ],
+   "next": "Next time, you’ll take notes from a website.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "20.4",
+    "title": "My source plan"
+   }
+  ],
+  "carryTitle": "Your question and plan"
  }
 }
 </script>
@@ -3163,50 +3309,35 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> This week you GATHER NOTES from your three sources. Today: take notes from your primary source, the biography you&rsquo;re reading.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam takes notes from Freedom Train. He&rsquo;s researching how Tubman used songs and signals. He doesn&rsquo;t just copy sentences. He writes short, useful notes.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s bad note: <em>&ldquo;The chapter says some stuff about songs.&rdquo;</em> (Too vague.)</div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s good notes:<br>&bull; p.49: back in the fields, H. sang a forbidden song when the overseer turned away<br>&bull; p.53: bought 2 steers, sang the song of Moses on the road at night<br>&bull; p.55: with John she sang lullabies, not freedom songs</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s good notes are SHORT. They include the PAGE NUMBER. They use BULLETS. Each note has ONE fact. Notes aren&rsquo;t sentences &mdash; they&rsquo;re grabs.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>take short notes from the book, with page numbers</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A note is short, and it tells the page. For example, page 12 of my bee book is full of sentences. My note just says: p. 12, bees dance to show where food is.</p></div>
+        <p class="g4w-arc-k">This week: gather your notes</p><ol class="g4w-arc"><li class="now">Book</li><li>Website</li><li>One more</li><li>Sort</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Book Notes</div>
-        <p style="font-size:14px;">Five rules for note-taking from a book: (1) bullet points, (2) page number, (3) short, (4) facts not feelings, (5) one fact per bullet.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s book notes (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><p style="margin:0 0 4px 0;"><strong>Source:</strong> Freedom Train (Sterling, 1954)</p><p style="margin:0 0 8px 0;"><strong>My research question:</strong> How did Tubman use songs/signals on the Underground Railroad?</p><ul style="margin:0 0 0 18px;"><li>p.49: sang a forbidden song when the overseer&rsquo;s back was turned</li><li>p.49: her mother worried she was &ldquo;born for trouble&rdquo;</li><li>p.53: sang the song of Moses out loud, even with patrollers near</li><li>p.55: with John, sang lullabies and nonsense songs again</li><li>p.55: did NOT sing freedom songs while she was happy with John</li></ul></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; take notes from this week&rsquo;s chapters:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>Source:</strong> Freedom Train (Sterling, 1954)</p><p style="margin:0 0 8px 0;"><strong>My research question:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>5+ bullet notes from Ch. 5 (or earlier chapters) with page numbers:</strong></p><p style="margin:0;">&bull; p. ___: ___<br>&bull; p. ___: ___<br>&bull; p. ___: ___<br>&bull; p. ___: ___<br>&bull; p. ___: ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam takes book notes</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the good note</h3>
+      <p class="g4w-ww-say">Look for one fact and a page number. Then tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: take book notes</h3>
+      <p class="g4w-ww-say">Open Freedom Train. Then write at least 5 notes.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <ul class="g4w-moves"><li>Write the page number.</li><li>Keep it short.</li><li>Write facts, not feelings.</li><li>Put one fact in each note.</li></ul>
+      <div class="textbox-prompt">Take 5+ bullet notes from this week&rsquo;s chapter about YOUR research question. Each note: a page number + ONE specific fact.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="p. ___: ___ | p. ___: ___ | p. ___: ___ | p. ___: ___ | p. ___: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;p. ___: ___&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Sterling says ___ on page ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The chapter shows ___ (p. ___).&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Take 5+ bullet notes from this week&rsquo;s chapter about YOUR research question. Each note: a page number + ONE specific fact.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="p. ___: ___ | p. ___: ___ | p. ___: ___ | p. ___: ___ | p. ___: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

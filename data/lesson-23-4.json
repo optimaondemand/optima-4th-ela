@@ -272,11 +272,164 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Fully elaborate one body paragraph.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Rewrite one body paragraph in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam rebuilds body paragraph 1",
+   "doc": "One way Tubman used songs was to carry a hidden message. She sang to say goodbye. A song could say what words could not.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s body paragraph one, made short. It needs everything from this week."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, specifics. I’ll tell what she sang, where she was, and the page.",
+     "find": "She sang to say goodbye.",
+     "text": "When she ran away, she walked past the slave quarters singing “When that old chariot comes, I’m going to leave you” (Sterling, p. 66)."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then a quote. Sterling says there were people in those cabins who never forgot the song they heard that night.",
+     "find": "(Sterling, p. 66).",
+     "text": " As Sterling writes, there were people in those cabins “who never forgot the song they heard that night.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now my new fact, with a name. Her mother, Old Rit, used the same trick to send news to Harriet’s father in jail.",
+     "find": "heard that night.”",
+     "text": " Years later her mother, Old Rit, used the same trick. With the sheriff standing right there, she sang “Good news, the chariot’s coming” to tell Harriet’s father in jail that rescue was on its way (Sterling, p. 112)."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And a stronger ending. The sheriff heard a hymn. Harriet’s father heard the plan.",
+     "find": "A song could say what words could not.",
+     "text": "The sheriff heard a hymn. Harriet’s father heard the plan."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A fact, a name and a quote, and they all fit your topic sentence. This one’s ready to polish.",
+     "find": "carry a hidden message"
+    }
+   ],
+   "end": "Now it’s your turn. Choose one body paragraph and rewrite it.",
+   "ask": {
+    "who": "writer",
+    "q": "Which paragraph will you rewrite?",
+    "opts": [
+     {
+      "t": "Body paragraph 1",
+      "reply": "Good. Read it out loud before you start."
+     },
+     {
+      "t": "Body paragraph 2",
+      "reply": "Nice. Check which pieces it already has."
+     },
+     {
+      "t": "The shorter one",
+      "reply": "Smart. It has the most room to grow."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Pick the one that fits your quote."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "One way bees share news is by dancing. A library book says one hive can hold 50,000 bees (p. 4). The dance tells them where to fly. What’s missing?",
+    "opts": [
+     {
+      "t": "A quote",
+      "ok": true,
+      "why": "Yes! Nobody’s exact words are in this paragraph yet."
+     },
+     {
+      "t": "A number",
+      "ok": false,
+      "why": "Look for 50,000. That’s the number."
+     },
+     {
+      "t": "A source",
+      "ok": false,
+      "why": "It says a library book, page 4. That’s the source."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My stronger paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My stronger paragraph",
+   "items": [
+    "I added a new fact.",
+    "I used a name, a date or a number.",
+    "I added a quote and named the source."
+   ],
+   "next": "Next week, you’ll read your whole essay aloud.",
+   "min": 120
+  },
+  "carry": [
+   {
+    "lid": "22.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "23.1",
+    "title": "My new facts"
+   },
+   {
+    "lid": "23.2",
+    "title": "My specific facts"
+   },
+   {
+    "lid": "23.3",
+    "title": "My quote sandwich"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

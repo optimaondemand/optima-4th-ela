@@ -298,10 +298,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your body paragraph 2.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write body paragraph 2 in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -317,5 +319,138 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes body paragraph 2",
+   "doc": "She also protected Kirsti. Annemarie is brave again.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my second reason. It still needs evidence."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll start with the words another reason, so the reader knows it’s new.",
+     "find": "She also protected Kirsti.",
+     "text": "Another reason Annemarie shows courage is that she protected her little sister Kirsti."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me that in your first paragraph. What did she do this time?",
+     "find": "Annemarie is brave again."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "In Chapter 1, she reached down for Kirsti’s hand. That small action shows she was thinking about someone else first.",
+     "find": "Annemarie is brave again.",
+     "text": "In Ch. 1, the narrator says “she reached down for Kirsti’s hand.” That small action shows Annemarie was thinking about someone else first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A new reason and a new quote. Now you have two ways to prove your claim.",
+     "find": "Another reason"
+    }
+   ],
+   "end": "Now it’s your turn. Choose a new reason and find a new quote.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you find your new quote?",
+    "opts": [
+     {
+      "t": "In the same chapter",
+      "reply": "Okay. Just make sure it shows something different."
+     },
+     {
+      "t": "In a different chapter",
+      "reply": "Good idea. That shows your character more than once."
+     },
+     {
+      "t": "In my evidence plan",
+      "reply": "Smart. You already did that work."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your second reason. Then ask: when did my character do that?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Paragraph 1 says the tortoise never stops. Which reason is new?",
+    "opts": [
+     {
+      "t": "He ignores the hare’s teasing.",
+      "ok": true,
+      "why": "Yes! That’s something different he does, so it needs its own evidence."
+     },
+     {
+      "t": "He keeps walking the whole way.",
+      "ok": false,
+      "why": "That’s the same as never stopping. Look for something different."
+     },
+     {
+      "t": "He wins the race.",
+      "ok": false,
+      "why": "That’s how the story ends. It doesn’t tell why he’s determined."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Body paragraph 2",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 2",
+   "items": [
+    "My reason is different from paragraph 1.",
+    "My quote is different, too.",
+    "My last sentence goes back to my claim."
+   ],
+   "next": "Next week, you’ll make your body paragraphs stronger.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "16.3",
+    "title": "My three reasons"
+   },
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }

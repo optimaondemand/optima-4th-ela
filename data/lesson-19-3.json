@@ -357,10 +357,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Run the 4-item pass on your essay.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your fixes in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -387,5 +389,146 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam edits his essay",
+   "doc": "annemarie doesnt no what the soldier will do. She keep her voice steady.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My ideas are good here. But I see mistakes. I’ll check four things, one at a time."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Homophones first. This no is the opposite of yes. I need know, with a k.",
+     "find": " no what",
+     "text": " know what"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Next, contractions. Does not turns into doesn’t. The apostrophe goes where the o was.",
+     "find": "doesnt",
+     "text": "doesn’t"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now agreement. She keep isn’t right. One person keeps.",
+     "find": "She keep",
+     "text": "She keeps"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Last, capitals. A name always gets one.",
+     "find": "annemarie",
+     "text": "Annemarie"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your ear can’t catch this one, because no and know sound the same. You had to look.",
+     "find": "know"
+    }
+   ],
+   "end": "Now it’s your turn. Check your essay for all four things.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check is hardest for you?",
+    "opts": [
+     {
+      "t": "Homophones",
+      "reply": "Me too. Stop at each one and ask what it means."
+     },
+     {
+      "t": "Contractions",
+      "reply": "Say the two long words. Then find the missing letters."
+     },
+     {
+      "t": "Agreement",
+      "reply": "Find who’s doing it. Is it one person, or more than one?"
+     },
+     {
+      "t": "Capitals",
+      "reply": "Check every first word. Then check every name."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise can here the crowd. Which word needs fixing?",
+    "opts": [
+     {
+      "t": "here",
+      "ok": true,
+      "why": "Yes! Here means this place. He’s using his ears, so it’s hear."
+     },
+     {
+      "t": "tortoise",
+      "ok": false,
+      "why": "A tortoise is an animal, not a name, so it doesn’t need a capital."
+     },
+     {
+      "t": "crowd",
+      "ok": false,
+      "why": "Crowd is spelled right. It means a big group of people."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My edits",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My edits",
+   "items": [
+    "I checked all 4 things.",
+    "I checked one thing at a time.",
+    "I listed each fix I made."
+   ],
+   "next": "Next time, you’ll publish your essay.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }

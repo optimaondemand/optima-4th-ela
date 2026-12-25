@@ -1952,13 +1952,164 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Make the four editing passes, one at a time.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what you changed for each check.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam does four checks",
+   "doc": "The runaways hid somewhere. Tubman led many people and she sang to them and they listened and they knew when to move.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to check this part four times. Each time, I only look for one thing."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check one is where, when or how. They hid somewhere? I can say where. In a swamp near the road.",
+     "find": "somewhere",
+     "text": "in a swamp near the road"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check two is vague words. Many people turns into about 70 people.",
+     "find": "many people",
+     "text": "about 70 people"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read this one out loud. Where do you run out of breath?",
+     "find": "and she sang to them and they listened and they knew when to move"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right there! Check three is run-ons. I’ll make two sentences.",
+     "find": " and she sang to them and they listened and they knew when to move.",
+     "text": " to freedom. When they heard her sing, they knew it was time to move."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Check four is my ending. Does it answer my question? I’ll add a sentence that does. Songs kept them safe when written notes could not.",
+     "find": "time to move.",
+     "text": "\nSongs kept them safe when written notes could not."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Four small checks, and each one found something. You’ll write the full ending soon.",
+     "find": "Songs kept them safe"
+    }
+   ],
+   "end": "Now it’s your turn. Do your four checks, one at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check will help your essay the most?",
+    "opts": [
+     {
+      "t": "Where, when or how",
+      "reply": "Good. Find one sentence and ask if it tells enough."
+     },
+     {
+      "t": "Vague words",
+      "reply": "Hunt for many, some, a lot, very and things."
+     },
+     {
+      "t": "Run-on sentences",
+      "reply": "Read it aloud. When you run out of breath, look for a place to stop."
+     },
+     {
+      "t": "My ending",
+      "reply": "Read your question. Then read your last sentence. Do they match?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees visit things in the garden. Which word is vague?",
+    "opts": [
+     {
+      "t": "things",
+      "ok": true,
+      "why": "Yes! Things could be anything. Flowers would tell the reader more."
+     },
+     {
+      "t": "bees",
+      "ok": false,
+      "why": "Bees names exactly which insect."
+     },
+     {
+      "t": "garden",
+      "ok": false,
+      "why": "Garden tells where. That’s clear."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My four checks",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My four checks",
+   "items": [
+    "I did all 4 checks.",
+    "I checked one thing at a time.",
+    "I wrote what I changed, or “No change needed.”"
+   ],
+   "next": "In Lesson 24.4, you’ll write your conclusion.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   },
+   {
+    "lid": "24.1",
+    "title": "My two fixes"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }
 </script>
 </head>
@@ -2638,20 +2789,19 @@ While follow eyes the steady keel, the vessel grim and daring;
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Gather Notes</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Organize + Draft</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Elaborate w/ Facts</span>
-        <span style="background:#2C3E6B;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Revise + Edit</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>check your essay 4 times, one thing at a time</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">One check at a time is easier. For example, first I look only for vague words. I find: Bees visit some plants. I change it to: Bees visit clover and apple trees. Then I start the next check.</p></div>
+        <p class="g4w-arc-k">This week: finish your essay</p><ol class="g4w-arc"><li class="done">Read aloud</li><li class="now">Edit</li><li>Conclusion</li></ol>
       </div>
-
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;">
-        <span class="callout-icon">🎯</span>
-        <p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Make four passes through your research writing — one check at a time. Don&rsquo;t try to fix everything at once.</p>
-      </div>
-
+      <h3 class="chapter-section-title g4w-h">Sam does four checks</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the vague word</h3>
+      <p class="g4w-ww-say">Read the sentence. Then tap the word that makes you guess.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your four checks</h3>
+      <p class="g4w-ww-say">Read the list. Then get your essay ready.</p>
       <div class="key-concept" style="background:#F0F4FF;border-color:#C8D4F0;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#2C3E6B;">📋 The Four-Item Edit Checklist</div>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:6px;">
@@ -2673,13 +2823,16 @@ While follow eyes the steady keel, the vessel grim and daring;
           </div>
         </div>
       </div>
-
-      <div class="callout callout-info" style="background:#E8EFF8;border-color:#C8D4F0;margin:0 0 10px 0;padding:10px 14px;">
-        <span class="callout-icon">📝</span>
-        <p style="font-size:14px;"><strong>Your turn.</strong> Go through each of the four checks on your research draft. In the box below, write what you changed or noticed for each one.</p>
-      </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write what you changed</h3>
+      <p class="g4w-ww-say">Do all four checks. Then write what you changed for each one.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">For each check: describe what you found and what you changed (or write &ldquo;No change needed&rdquo; if it was already strong).</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: revise and edit" placeholder="1. Prepositional phrases: I found/changed...&#10;2. Vague words: I found/changed...&#10;3. Run-ons: I found/changed...&#10;4. Ending: I found/changed..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

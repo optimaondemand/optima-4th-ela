@@ -275,11 +275,155 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Make your facts specific.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Fix 2 vague phrases in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam gets specific",
+   "doc": "Tubman led many people to freedom on a lot of trips. Someone wrote a book about her.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m looking for vague words in my essay. I think I see some here."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How many is many? Ten? A thousand? I can’t tell.",
+     "find": "many people"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My Park Service note says about 70 people.",
+     "find": "many people",
+     "text": "about 70 people"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And about 13 trips.",
+     "find": "a lot of trips",
+     "text": "about 13 trips"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I can fix this one with a name and a date. Sarah Bradford wrote a book about her in 1869.",
+     "find": "Someone wrote a book about her.",
+     "text": "Sarah Bradford wrote a book about her in 1869."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can picture it. And I trust you more, because you looked it up.",
+     "find": "about 70 people"
+    }
+   ],
+   "end": "Now it’s your turn. Find two vague phrases and fix them.",
+   "ask": {
+    "who": "writer",
+    "q": "Which vague word do you use the most?",
+    "opts": [
+     {
+      "t": "Many, or a lot",
+      "reply": "Look for a number in your notes."
+     },
+     {
+      "t": "People, or someone",
+      "reply": "Find out who it was. Use the name."
+     },
+     {
+      "t": "Back then",
+      "reply": "Find the year, and put it in."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read one sentence. Ask: which one? How many? When?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is the most specific?",
+    "opts": [
+     {
+      "t": "A honeybee has four wings.",
+      "ok": true,
+      "why": "Yes! It gives an exact number you can check."
+     },
+     {
+      "t": "Bees have some wings.",
+      "ok": false,
+      "why": "How many is some? The reader has to guess."
+     },
+     {
+      "t": "Bees can do a lot of things.",
+      "ok": false,
+      "why": "Which things? This one doesn’t tell us."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My specific facts",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My specific facts",
+   "items": [
+    "I found 2 vague phrases.",
+    "I used a name, a date or a number for each one.",
+    "My facts come from my notes."
+   ],
+   "next": "Next time, you’ll add a quote.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "23.1",
+    "title": "My new facts"
+   }
+  ],
+  "carryTitle": "Your essay so far"
+ }
 }

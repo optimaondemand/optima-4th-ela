@@ -2407,10 +2407,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from your third source.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2437,6 +2439,148 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds a third source",
+   "doc": "I have two sources. That’s enough, right?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have two sources. That’s enough, right?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Two is a good start. But have you heard from Harriet herself yet?",
+     "find": "two sources"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I found a book by Sarah Bradford. Harriet told her the stories, so it has Harriet’s own words in it.",
+     "find": "I have two sources. That’s enough, right?",
+     "text": "Sarah Bradford’s book, 1869 (primary source)"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Harriet said she had a right to two things, liberty or death. She meant it.",
+     "find": "(primary source)",
+     "text": "\n• Harriet said she had a right to two things: liberty or death"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she used songs as secret signals to people who were hiding.",
+     "find": "liberty or death",
+     "text": "\n• used songs as secret signals to people who were hiding"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You marked what kind of source it is. Her own words will make your essay stronger.",
+     "find": "(primary source)"
+    }
+   ],
+   "end": "Now it’s your turn. Find a third source and take notes.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of source will you use?",
+    "opts": [
+     {
+      "t": "A primary source",
+      "reply": "Great. Look for quotation marks. That’s where the person’s own words are."
+     },
+     {
+      "t": "A library book",
+      "reply": "Good. Write the title and the author first."
+     },
+     {
+      "t": "Another website",
+      "reply": "Okay. Make sure it’s a different site from last time."
+     },
+     {
+      "t": "A documentary",
+      "reply": "Nice. Pause it when you hear a fact you can use."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a primary source about beekeeping in 1900?",
+    "opts": [
+     {
+      "t": "A letter a beekeeper wrote in 1900",
+      "ok": true,
+      "why": "Yes! The beekeeper was there, and these are the beekeeper’s own words."
+     },
+     {
+      "t": "A new library book about bees",
+      "ok": false,
+      "why": "That’s a good source, but the writer wasn’t there in 1900."
+     },
+     {
+      "t": "A website for kids about honey",
+      "ok": false,
+      "why": "That could help, but it was written much later."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My third-source notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My third-source notes",
+   "items": [
+    "I named my third source.",
+    "I told what kind of source it is.",
+    "I wrote at least 5 notes."
+   ],
+   "next": "Next time, you’ll sort all your notes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   },
+   {
+    "lid": "21.2",
+    "title": "My website notes"
+   }
+  ],
+  "carryTitle": "Your research so far"
  }
 }
 </script>
@@ -3194,50 +3338,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: a third source. Could be another book from the library, a documentary, a museum site, a primary source (like Tubman&rsquo;s own quoted words). Different sources = a stronger essay.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam picks a third source &mdash; this time a primary source. Tubman&rsquo;s own words, as she told them to a writer years after her escape.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s before: <em>I have two sources. That&rsquo;s enough, right?</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam adds a primary source: Sarah Bradford&rsquo;s 1869 biography of Tubman, which contains Tubman&rsquo;s OWN words about her songs. Sam&rsquo;s notes:<br>&bull; Bradford 1869: Tubman said there were two things she had a right to: liberty or death.<br>&bull; Bradford: Tubman used songs as secret signals to the people she was hiding</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Three sources is the minimum for solid research. A primary source (someone&rsquo;s OWN words) is especially powerful. It&rsquo;s the voice of the person you&rsquo;re researching.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>take notes from a third source</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A primary source comes from someone who was there. For example, a beekeeper’s diary from 1900 is a primary source. A new book about beekeepers isn’t.</p></div>
+        <p class="g4w-arc-k">This week: gather your notes</p><ol class="g4w-arc"><li class="done">Book</li><li class="done">Website</li><li class="now">One more</li><li>Sort</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Third-Source Notes</div>
-        <p style="font-size:14px;">Pick a primary source if possible (Tubman&rsquo;s own words). Or a library book. Or a documentary. Same notes rules.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s third-source notes (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><p style="margin:0 0 4px 0;"><strong>Source:</strong> Sarah Bradford&rsquo;s 1869 biography (primary source)</p><ul style="margin:0 0 0 18px;"><li>Tubman: she had a right to liberty or death</li><li>Used songs as secret signals</li><li>Thomas Garrett, a Quaker in Wilmington, helped her many times</li></ul></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; take notes from your third source:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>Source:</strong> ____________________________________</p><p style="margin:0 0 8px 0;"><strong>Type:</strong> ☐ Primary (their own words) &nbsp; ☐ Library book &nbsp; ☐ Other website &nbsp; ☐ Documentary</p><p style="margin:0 0 4px 0;"><strong>5+ bullet notes:</strong></p><p style="margin:0;">&bull; ___<br>&bull; ___<br>&bull; ___<br>&bull; ___<br>&bull; ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam finds a third source</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the primary source</h3>
+      <p class="g4w-ww-say">Ask who was there. Then tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: take notes from a third source</h3>
+      <p class="g4w-ww-say">Write what kind of source it is. Then write at least 5 notes.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Take 5+ bullet notes from a THIRD source. Mark whether it&rsquo;s a primary source (their own words), a library book, or another website.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Source: ___. Type: ___. Notes: ___ | ___ | ___ | ___ | ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;In ___, ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Tubman said ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The documentary shows ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Take 5+ bullet notes from a THIRD source. Mark whether it&rsquo;s a primary source (their own words), a library book, or another website.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Source: ___. Type: ___. Notes: ___ | ___ | ___ | ___ | ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

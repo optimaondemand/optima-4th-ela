@@ -312,10 +312,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Revise your draft.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your changes in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -355,5 +357,143 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam reads his essay aloud",
+   "doc": "She did what she did even though she was scared at the moment when she did it. She was calm. She was very calm.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to read this part out loud. She did what she did even though she was scared at the moment when she did it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I heard you trip. And I heard the word did three times.",
+     "find": "She did what she did"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "What do I really mean? She acted while she was still scared.",
+     "find": "She did what she did even though she was scared at the moment when she did it.",
+     "text": "She acted while she was still scared."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read the next part, too. Does it say anything new the second time?",
+     "find": "She was very calm."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It just repeats. I’ll cut it.",
+     "find": " She was very calm."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Seven words. It’s easy to say, and I understand it right away.",
+     "find": "She acted while she was still scared."
+    }
+   ],
+   "end": "Now it’s your turn. Read your whole essay out loud, slowly.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you listen for first?",
+    "opts": [
+     {
+      "t": "Places where I trip",
+      "reply": "Put a mark there and keep reading. Fix it when you’re done."
+     },
+     {
+      "t": "Words I repeat",
+      "reply": "Good. Swap one, or cut one."
+     },
+     {
+      "t": "Flat sentences",
+      "reply": "Look at the verb. Is there a stronger one?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it to a person or a pet. You’ll hear the bumps."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise was slow but he was slow and he kept going. Which fix is best?",
+    "opts": [
+     {
+      "t": "The tortoise was slow, but he kept going.",
+      "ok": true,
+      "why": "Yes! It says slow once, and nothing important is gone."
+     },
+     {
+      "t": "The tortoise was slow and slow but he was slow and kept going.",
+      "ok": false,
+      "why": "That says slow even more times. Read it out loud and you’ll hear it."
+     },
+     {
+      "t": "The tortoise.",
+      "ok": false,
+      "why": "That’s short, but it isn’t a whole sentence."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My revisions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My revisions",
+   "items": [
+    "I read my essay out loud.",
+    "I listed 2 or 3 changes.",
+    "I told why I made each change."
+   ],
+   "next": "Next time, you’ll check your spelling, apostrophes and capitals.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }

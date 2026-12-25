@@ -310,10 +310,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Write your reflection.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 3-sentence reflection in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -329,5 +331,134 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam compares his essay to history",
+   "doc": "My claim was: Annemarie shows real courage because she stays calm under fear.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my claim. Now I’ll put it next to what Lois Lowry says in the Afterword."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Lowry writes about the courage and integrity of the Danish people.",
+     "find": "under fear.",
+     "text": "\nThe real history says: Lowry writes about “the courage and integrity of the Danish people.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s more than one girl. What does that do to your claim?",
+     "find": "the Danish people"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My claim is still true. But Annemarie’s story is one piece of a bigger truth.",
+     "find": "Danish people.”",
+     "text": "\nThe comparison teaches me: Annemarie’s story is one piece of a bigger truth."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You didn’t throw your claim away. You made it bigger. I was a girl there, and I think you’re right.",
+     "find": "one piece of a bigger truth"
+    }
+   ],
+   "end": "Now it’s your turn. Publish your essay. Then write your three sentences.",
+   "ask": {
+    "who": "writer",
+    "q": "What surprised you in the Afterword?",
+    "opts": [
+     {
+      "t": "How much of it really happened",
+      "reply": "Same here. Put one real thing in your second sentence."
+     },
+     {
+      "t": "Who the real people were",
+      "reply": "Good. Tell what they did."
+     },
+     {
+      "t": "Something was different from the story",
+      "reply": "That’s worth writing about. Tell what was different."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go back to the Afterword. Find one sentence that fits your claim."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "My claim: The tortoise wins because he keeps going. Real life: Marathon runners train a little every week. Which sentence compares them?",
+    "opts": [
+     {
+      "t": "Both show that small steps add up.",
+      "ok": true,
+      "why": "Yes! It puts the story and real life together and tells what they teach."
+     },
+     {
+      "t": "Marathons are 26.2 miles long.",
+      "ok": false,
+      "why": "That’s a fact about marathons. It doesn’t put the two together."
+     },
+     {
+      "t": "The tortoise wins because he keeps going.",
+      "ok": false,
+      "why": "That’s the claim again. What does real life add to it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My Novel + History reflection",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My Novel + History reflection",
+   "items": [
+    "I told what my claim was.",
+    "I told what the real history says.",
+    "I told what comparing them taught me."
+   ],
+   "next": "Next week, you’ll start a research essay.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far"
  }
 }
