@@ -1,279 +1,418 @@
 {
-  "dol": {
-    "a": {
-      "raw": "i never feel lonely when i imagine said anne",
-      "fixed": "<strong>“I</strong> never feel lonely when <strong>I</strong> <strong>imagine,”</strong> said <strong>Anne.</strong>",
-      "why": "Opening quotation mark, a capital I every time the pronoun appears, a comma inside the closing quotation mark, a capital on the name Anne, and a period at the end."
-    },
-    "b": {
-      "raw": "i think i will imagine something nicer said anne",
-      "fixed": "<strong>“I</strong> think <strong>I</strong> will imagine something <strong>nicer,”</strong> said <strong>Anne.</strong>",
-      "why": "The same pattern as the model: quotation marks around her words, a capital I both times, the comma tucked inside the closing quotation mark, a capital on Anne, and a period to finish."
-    }
+ "dol": {
+  "a": {
+   "raw": "i never feel lonely when i imagine said anne",
+   "fixed": "<strong>“I</strong> never feel lonely when <strong>I</strong> <strong>imagine,”</strong> said <strong>Anne.</strong>",
+   "why": "Opening quotation mark, a capital I every time the pronoun appears, a comma inside the closing quotation mark, a capital on the name Anne, and a period at the end."
   },
-  "scholar": {
-    "journal-q1": "… and for one of them, say what Anne learned there that she still carries with her.",
-    "journal-q2": "… quote her exact words, then say why that worked for her when nothing else did.",
-    "journal-q3": "… then explain how that moment fits what Anne told Marilla about her past today."
+  "b": {
+   "raw": "i think i will imagine something nicer said anne",
+   "fixed": "<strong>“I</strong> think <strong>I</strong> will imagine something <strong>nicer,”</strong> said <strong>Anne.</strong>",
+   "why": "The same pattern as the model: quotation marks around her words, a capital I both times, the comma tucked inside the closing quotation mark, a capital on Anne, and a period to finish."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and for one of them, say what Anne learned there that she still carries with her.",
+  "journal-q2": "… quote her exact words, then say why that worked for her when nothing else did.",
+  "journal-q3": "… then explain how that moment fits what Anne told Marilla about her past today."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
   },
-  "flags": {
-    "journal-q1": {
-      "quote": false,
-      "count": 2
-    },
-    "journal-q2": {
-      "quote": true,
-      "count": 0
-    },
-    "journal-q3": {
-      "quote": false,
-      "count": 0
-    }
+  "journal-q2": {
+   "quote": true,
+   "count": 0
   },
-  "writingFocus": "Voice",
-  "connector": "Oh, I do hope you don’t mind me guiding you. Marilla is taking me to see Mrs. Spencer, and I’ve decided not to think about what that means just yet. I’m Anne Shirley, Anne spelled with an e. My history isn’t very long, and it isn’t very romantic, but you may come along and hear it.",
-  "transcripts": {
-    "welcome": "Hello! I’m Anne Shirley, Anne spelled with an e, and I’m guiding your lesson today, which is the most thrilling thing that’s happened to me in ages. Today’s question is how a person’s past shapes who they are. By the end, you’ll be able to explain how mine shaped me. We’ll finish off our plurals, too, and I promise to talk a little less than usual.",
-    "wgrd": "Here’s a test I think is perfectly delicious. Choose a moment you know well from these chapters, and imagine someone else telling it. Marilla would tell my story very plainly, I expect, with hardly an adjective in it. Today you’ll hear me tell it myself, so you can decide which parts are what happened and which parts are how I chose to say it.",
-    "dol": "The model sentence is mine, and I’m rather proud of it. Notice how my words are split in two, with my name tucked in the middle. The sentence you fix is simpler, but it uses the same pieces. A little word that should always stand tall appears twice. And the pause belongs inside the quotation marks, where it can keep the speaker company.",
-    "guide1": "Word study! I do love words, especially long, grand ones. It’s the last day of the week, so you’ve met all of these words before. It’s rather like meeting old friends again, which I haven’t had much chance to do. Go quickly, but carefully. Marilla says carefully matters more, and I suppose she’s right, though I’d never tell her so.",
-    "morphology": "One more look at the word parts that mean with, or together. You’ve matched them and built with them all week, so this should go quickly. I’ve always liked words about being together. Notice how much faster you are now than at the start of the week. That’s the whole point. Knowing a word part by heart saves you time on every long word you ever meet.",
-    "vocabulary": "You get to choose how to show what you know, which is exactly the sort of thing I like. If a word still feels slippery, try explaining it to someone younger. That’s the quickest way to find out whether you really own it. Placid is the hardest one for me. I don’t believe I’ve been placid for a single minute of my life.",
-    "grammar": "You’re the editor today, and nobody will point to the mistakes for you. Some plurals simply refuse to follow the ordinary rule. One man, two men. One tooth, a whole mouthful of teeth. Read each sentence slowly and listen for the ones that sound almost right. Almost right is the most dangerous kind of wrong. I found that out about spelling ages ago.",
-    "spelling": "A proofreader trusts nothing, and today that’s you. Some of these words are spelled perfectly, and some only pretend to be. For each one, say the word it came from, look closely at how it ends, and decide what the plural ought to be. If it’s already right, leave it alone. Tapping a word that was fine is its own sort of mistake, and a very humbling one.",
-    "guide2": "Marilla is driving me to White Sands to see Mrs. Spencer, to sort out the mistake about the boy. I’m trying very hard not to think about what happens after that. So instead, listen to how I tell things in this chapter. Notice when I stop saying what happened and start saying what I imagined. I do that rather a lot, I’m afraid.",
-    "read": "This chapter is mostly me talking, which I know won’t surprise you in the least. As you read, keep a list in your head of every home I mention, and who I lived with there. There are more than you’d think. When you reach the stopping point, you’ll be asked what kept me hopeful. Your list will help you answer truthfully. Don’t rush. It’s a long drive.",
-    "guide3": "Well, now you know all about me. Bolingbroke, and Mrs. Thomas, and Mrs. Hammond with her three pairs of twins, and the asylum. It isn’t a very romantic history, is it? But I’d rather you didn’t feel too sorry for me. Now it’s your turn to write. Point to my words in the book when you answer. I said a great many of them, so you have plenty to choose from.",
-    "chapter": "The last question reaches across all five chapters, so think about the whole of me, not just this drive. Before you write, remember the moment that surprised you most. Then ask yourself whether I was ever really talking about a road, or a tree, or a pond. Perhaps I was talking about what I needed. Choose one moment, and let my exact words show it.",
-    "wordconn": "Your vocabulary answer is saved, so here’s how the words connect. Placid, imagine, companion, delight. When I look at them together, they’re almost a map of me. I imagine all the time, I find delight nearly everywhere, and I’ve wanted a real companion for as long as I can remember. Placid is the one word that isn’t me at all.",
-    "workshop": "Disappointment! I’m quite an expert. Marilla was driving me away from the one place I ever wanted, and did I say I was sad? I did not. I said I’d made up my mind to enjoy the drive. I talked about the shore, which is what a person does when she can’t bear the other thing. What I said, what I did. Give your kid those, and what their body does too."
-  },
-  "media": {
-    "welcome": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-welcome",
-      "label": "Anne’s welcome"
-    },
-    "wgrd": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-wgrd",
-      "label": "Anne · about today’s reading move"
-    },
-    "dol": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-dol",
-      "label": "Anne · about today’s sentence"
-    },
-    "guide1": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-guide1",
-      "label": "Anne · before the word work"
-    },
-    "morphology": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-morphology",
-      "label": "Anne · about the word parts"
-    },
-    "vocabulary": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-vocabulary",
-      "label": "Anne · about today’s words"
-    },
-    "grammar": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-grammar",
-      "label": "Anne · about today’s grammar"
-    },
-    "spelling": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-spelling",
-      "label": "Anne · about today’s spelling"
-    },
-    "guide2": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-guide2",
-      "label": "Anne · before you open the book"
-    },
-    "read": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-read",
-      "label": "Anne · before you read"
-    },
-    "guide3": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-guide3",
-      "label": "Anne · before you write"
-    },
-    "chapter": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-chapter",
-      "label": "Anne · about the questions"
-    },
-    "wordconn": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-wordconn",
-      "label": "Anne · how it connects"
-    },
-    "workshop": {
-      "kind": "audio",
-      "path": "guide/anne/g4ela-7-4-workshop",
-      "label": "Anne · about today’s writing"
-    }
-  },
-  "notes": {
-    "wgrd": "Retell a scene from another character’s point of view. Same events, a different teller, and different things start to matter.",
-    "vocab": [
-      [
-        "placid",
-        "calm and peaceful, without strong feeling or movement"
-      ],
-      [
-        "imagine",
-        "to make a picture in your mind of something that isn't in front of you"
-      ],
-      [
-        "companion",
-        "someone you spend time with, a friend or partner"
-      ],
-      [
-        "delight",
-        "a feeling of great pleasure or joy"
-      ]
-    ],
-    "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
-    "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
-    "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+  "journal-q3": {
+   "quote": false,
+   "count": 0
+  }
+ },
+ "writingFocus": "Voice",
+ "connector": "Oh, I do hope you don’t mind me guiding you. Marilla is taking me to see Mrs. Spencer, and I’ve decided not to think about what that means just yet. I’m Anne Shirley, Anne spelled with an e. My history isn’t very long, and it isn’t very romantic, but you may come along and hear it.",
+ "transcripts": {
+  "welcome": "Hello! I’m Anne Shirley, Anne spelled with an e, and I’m guiding your lesson today, which is the most thrilling thing that’s happened to me in ages. Today’s question is how a person’s past shapes who they are. By the end, you’ll be able to explain how mine shaped me. We’ll finish off our plurals, too, and I promise to talk a little less than usual.",
+  "wgrd": "Here’s a test I think is perfectly delicious. Choose a moment you know well from these chapters, and imagine someone else telling it. Marilla would tell my story very plainly, I expect, with hardly an adjective in it. Today you’ll hear me tell it myself, so you can decide which parts are what happened and which parts are how I chose to say it.",
+  "dol": "The model sentence is mine, and I’m rather proud of it. Notice how my words are split in two, with my name tucked in the middle. The sentence you fix is simpler, but it uses the same pieces. A little word that should always stand tall appears twice. And the pause belongs inside the quotation marks, where it can keep the speaker company.",
+  "guide1": "Word study! I do love words, especially long, grand ones. It’s the last day of the week, so you’ve met all of these words before. It’s rather like meeting old friends again, which I haven’t had much chance to do. Go quickly, but carefully. Marilla says carefully matters more, and I suppose she’s right, though I’d never tell her so.",
+  "morphology": "One more look at the word parts that mean with, or together. You’ve matched them and built with them all week, so this should go quickly. I’ve always liked words about being together. Notice how much faster you are now than at the start of the week. That’s the whole point. Knowing a word part by heart saves you time on every long word you ever meet.",
+  "vocabulary": "You get to choose how to show what you know, which is exactly the sort of thing I like. If a word still feels slippery, try explaining it to someone younger. That’s the quickest way to find out whether you really own it. Placid is the hardest one for me. I don’t believe I’ve been placid for a single minute of my life.",
+  "grammar": "You’re the editor today, and nobody will point to the mistakes for you. Some plurals simply refuse to follow the ordinary rule. One man, two men. One tooth, a whole mouthful of teeth. Read each sentence slowly and listen for the ones that sound almost right. Almost right is the most dangerous kind of wrong. I found that out about spelling ages ago.",
+  "spelling": "A proofreader trusts nothing, and today that’s you. Some of these words are spelled perfectly, and some only pretend to be. For each one, say the word it came from, look closely at how it ends, and decide what the plural ought to be. If it’s already right, leave it alone. Tapping a word that was fine is its own sort of mistake, and a very humbling one.",
+  "guide2": "Marilla is driving me to White Sands to see Mrs. Spencer, to sort out the mistake about the boy. I’m trying very hard not to think about what happens after that. So instead, listen to how I tell things in this chapter. Notice when I stop saying what happened and start saying what I imagined. I do that rather a lot, I’m afraid.",
+  "read": "This chapter is mostly me talking, which I know won’t surprise you in the least. As you read, keep a list in your head of every home I mention, and who I lived with there. There are more than you’d think. When you reach the stopping point, you’ll be asked what kept me hopeful. Your list will help you answer truthfully. Don’t rush. It’s a long drive.",
+  "guide3": "Well, now you know all about me. Bolingbroke, and Mrs. Thomas, and Mrs. Hammond with her three pairs of twins, and the asylum. It isn’t a very romantic history, is it? But I’d rather you didn’t feel too sorry for me. Now it’s your turn to write. Point to my words in the book when you answer. I said a great many of them, so you have plenty to choose from.",
+  "chapter": "The last question reaches across all five chapters, so think about the whole of me, not just this drive. Before you write, remember the moment that surprised you most. Then ask yourself whether I was ever really talking about a road, or a tree, or a pond. Perhaps I was talking about what I needed. Choose one moment, and let my exact words show it.",
+  "wordconn": "Your vocabulary answer is saved, so here’s how the words connect. Placid, imagine, companion, delight. When I look at them together, they’re almost a map of me. I imagine all the time, I find delight nearly everywhere, and I’ve wanted a real companion for as long as I can remember. Placid is the one word that isn’t me at all.",
+  "workshop": "Disappointment! I’m quite an expert. Marilla was driving me away from the one place I ever wanted, and did I say I was sad? I did not. I said I’d made up my mind to enjoy the drive. I talked about the shore, which is what a person does when she can’t bear the other thing. What I said, what I did. Give your kid those, and what their body does too."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-welcome",
+   "label": "Anne’s welcome"
   },
   "wgrd": {
-    "catcher": {
-      "title": "Move the chair",
-      "intro": "Pick one moment from Ch. 5 and imagine someone else telling it.",
-      "fields": [
-        {
-          "label": "The moment I picked",
-          "hint": "Anne tells Marilla about…",
-          "rows": 2
-        },
-        {
-          "label": "Who tells it now",
-          "hint": "Marilla / Matthew / Mrs. Thomas…",
-          "rows": 1
-        },
-        {
-          "label": "What my new teller leaves out or makes bigger",
-          "hint": "",
-          "rows": 2
-        }
-      ],
-      "end": {
-        "label": "What this shows about the narrator we really have",
-        "hint": "Our narrator lets us…"
-      }
-    },
-    "useAt": [
-      "journal-q2"
-    ]
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-wgrd",
+   "label": "Anne · about today’s reading move"
   },
-  "counters": {
-    "journal-q1": 10,
-    "journal-q2": 16,
-    "journal-q3": 16
+  "dol": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-dol",
+   "label": "Anne · about today’s sentence"
   },
-  "navFixes": true,
-  "todo": [
-    {
-      "find": "Daily Oral",
-      "steps": [
-        "Tap each yellow part of the first sentence to see why it is correct.",
-        "Pick Sentence A or Sentence B.",
-        "Type it the right way in the box, then tap Check My Work."
-      ]
-    },
-    {
-      "find": "Poetry",
-      "steps": [
-        "Read the poem out loud.",
-        "Read the Think About It question.",
-        "Think of your answer. Nothing to write here."
-      ]
-    },
-    {
-      "find": "Morphology",
-      "steps": [
-        "Read what con- and com- mean.",
-        "Tap a word part, then tap its meaning.",
-        "Match them all."
-      ]
-    },
-    {
-      "find": "Vocabulary",
-      "steps": [
-        "Pick ONE activity from the menu.",
-        "Write your answer in the Show What You Know box."
-      ]
-    },
-    {
-      "find": "Grammar",
-      "steps": [
-        "Read the short draft.",
-        "Tap only the sentences with a plural mistake.",
-        "In the box, fix one and say why the -s rule does not work."
-      ]
-    },
-    {
-      "find": "Spelling",
-      "steps": [
-        "Tap only the words that are spelled wrong.",
-        "In the box, fix one and name the rule it broke."
-      ]
-    },
-    {
-      "find": "What Good Readers",
-      "steps": [
-        "Read the tip and the three lenses.",
-        "Tap the lens you will use today.",
-        "Keep it in mind as you read Chapter 5. You will use it at the end."
-      ]
-    },
-    {
-      "find": "^\\s*\\S*\\s*Read:",
-      "steps": [
-        "Read the Pause & Think questions first.",
-        "Open your book and read Chapter 5.",
-        "Stop at each question and think of your answer.",
-        "As you read, fill in the Move the chair boxes.",
-        "After you read, do the Growing-Up Watch at the end of this tab."
-      ]
-    },
-    {
-      "find": "Chapter Thinking",
-      "steps": [
-        "Pick Explorer or Scholar.",
-        "Answer all three questions in full sentences.",
-        "Use a detail from the book in every answer. The hint under each question helps.",
-        "Last, write one or two sentences about your reading lens."
-      ]
-    },
-    {
-      "find": "Writer.s Workshop",
-      "steps": [
-        "Read Today's focus. Then read how Sam showed Mateo's reaction.",
-        "Climb the reaction ladder: what your kid says, what your kid does, and what your kid's body does.",
-        "Type it in the box.",
-        "Tap Copy today's writing and paste it into your own document."
-      ]
-    }
-  ],
-  "lens": true,
-  "virtue": {
-    "kind": "meter",
-    "title": "The imagination meter",
-    "intro": "Think about one moment from Chapter 5.",
-    "moment": "Anne tells Marilla about the lonely clearing where she lived with the Hammonds. Marilla wants only “bald facts.” Anne says she could never have lived there without her imagination.",
-    "ask": "How much did imagination help Anne in hard places? Slide to show.",
-    "line": "Tell why in one sentence.",
-    "placeholder": "Imagination helped Anne because…",
-    "take": "One way to see it: a lot. Anne says, “I’m sure I could never have lived there if I hadn’t had an imagination.”",
-    "name": "imagination"
+  "guide1": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-guide1",
+   "label": "Anne · before the word work"
+  },
+  "morphology": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-morphology",
+   "label": "Anne · about the word parts"
+  },
+  "vocabulary": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-vocabulary",
+   "label": "Anne · about today’s words"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-grammar",
+   "label": "Anne · about today’s grammar"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-spelling",
+   "label": "Anne · about today’s spelling"
+  },
+  "guide2": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-guide2",
+   "label": "Anne · before you open the book"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-read",
+   "label": "Anne · before you read"
+  },
+  "guide3": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-guide3",
+   "label": "Anne · before you write"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-chapter",
+   "label": "Anne · about the questions"
+  },
+  "wordconn": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-wordconn",
+   "label": "Anne · how it connects"
+  },
+  "workshop": {
+   "kind": "audio",
+   "path": "guide/anne/g4ela-7-4-workshop",
+   "label": "Anne · about today’s writing"
   }
+ },
+ "notes": {
+  "wgrd": "Retell a scene from another character’s point of view. Same events, a different teller, and different things start to matter.",
+  "vocab": [
+   [
+    "placid",
+    "calm and peaceful, without strong feeling or movement"
+   ],
+   [
+    "imagine",
+    "to make a picture in your mind of something that isn't in front of you"
+   ],
+   [
+    "companion",
+    "someone you spend time with, a friend or partner"
+   ],
+   [
+    "delight",
+    "a feeling of great pleasure or joy"
+   ]
+  ],
+  "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
+  "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
+  "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Move the chair",
+   "intro": "Pick one moment from Ch. 5 and imagine someone else telling it.",
+   "fields": [
+    {
+     "label": "The moment I picked",
+     "hint": "Anne tells Marilla about…",
+     "rows": 2
+    },
+    {
+     "label": "Who tells it now",
+     "hint": "Marilla / Matthew / Mrs. Thomas…",
+     "rows": 1
+    },
+    {
+     "label": "What my new teller leaves out or makes bigger",
+     "hint": "",
+     "rows": 2
+    }
+   ],
+   "end": {
+    "label": "What this shows about the narrator we really have",
+    "hint": "Our narrator lets us…"
+   }
+  },
+  "useAt": [
+   "journal-q2"
+  ]
+ },
+ "counters": {
+  "journal-q1": 10,
+  "journal-q2": 16,
+  "journal-q3": 16
+ },
+ "navFixes": true,
+ "todo": [
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Poetry",
+   "steps": [
+    "Read the poem out loud.",
+    "Read the Think About It question.",
+    "Think of your answer. Nothing to write here."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what con- and com- mean.",
+    "Tap a word part, then tap its meaning.",
+    "Match them all."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Pick ONE activity from the menu.",
+    "Write your answer in the Show What You Know box."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the short draft.",
+    "Tap only the sentences with a plural mistake.",
+    "In the box, fix one and say why the -s rule does not work."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Tap only the words that are spelled wrong.",
+    "In the box, fix one and name the rule it broke."
+   ]
+  },
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the three lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read Chapter 5. You will use it at the end."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 5.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Move the chair boxes.",
+    "After you read, do the Growing-Up Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Show your kid’s reaction in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
+   ]
+  }
+ ],
+ "lens": true,
+ "virtue": {
+  "kind": "meter",
+  "title": "The imagination meter",
+  "intro": "Think about one moment from Chapter 5.",
+  "moment": "Anne tells Marilla about the lonely clearing where she lived with the Hammonds. Marilla wants only “bald facts.” Anne says she could never have lived there without her imagination.",
+  "ask": "How much did imagination help Anne in hard places? Slide to show.",
+  "line": "Tell why in one sentence.",
+  "placeholder": "Imagination helped Anne because…",
+  "take": "One way to see it: a lot. Anne says, “I’m sure I could never have lived there if I hadn’t had an imagination.”",
+  "name": "imagination"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam gives Mateo bad news",
+   "doc": "Mateo was upset when he found out Diego was trying out, too.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Diego is Mateo’s best friend. This is how Mateo takes the news."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Upset is such a small word for such an enormous feeling! What does he say?",
+     "find": "upset"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He says, cool. But he doesn’t mean it.",
+     "find": "Mateo was upset when he found out Diego was trying out, too.",
+     "text": "“Cool,” Mateo said."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What does he do? The thing with his cleats.",
+     "find": "Mateo said.",
+     "text": " He tied his cleat. He untied it."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And his body. He pulls so tight that his foot hurts.",
+     "find": "untied it.",
+     "text": " He tied it again, tighter, until his foot hurt."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One little word, and it isn’t even true! I know just how his heart feels, and you never told me.",
+     "find": "“Cool,”"
+    }
+   ],
+   "end": "Now it’s your turn. Give your kid some bad news.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your kid say?",
+    "opts": [
+     {
+      "t": "Something that isn’t true",
+      "reply": "That’s what Mateo does. Then show me the truth with your kid’s hands or face."
+     },
+     {
+      "t": "Something loud",
+      "reply": "Okay! What does everybody else do when they hear it?"
+     },
+     {
+      "t": "Nothing at all",
+      "reply": "That can be the saddest one. Show what your kid does instead of talking."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "What do you do when you’re disappointed? Let your kid try that."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Nora didn’t get a part in the play. Which one shows how she feels?",
+    "opts": [
+     {
+      "t": "Nora read the list twice. She pulled her hood up and walked the long way home.",
+      "ok": true,
+      "why": "Yes! There’s no feeling word, but you know."
+     },
+     {
+      "t": "Nora was very disappointed.",
+      "ok": false,
+      "why": "Disappointed is a feeling word. What does Nora do?"
+     },
+     {
+      "t": "Nora felt sad and mad.",
+      "ok": false,
+      "why": "Those are two feeling words. Show it with what she says or does."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "How my kid reacts",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "How my kid reacts",
+   "items": [
+    "I showed what my kid says.",
+    "I showed what my kid and my kid’s body do.",
+    "I didn’t use any feeling words."
+   ],
+   "next": "Next week, you’ll get to know your kid even better.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "7.3",
+    "title": "My kid’s voice"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
+ }
 }

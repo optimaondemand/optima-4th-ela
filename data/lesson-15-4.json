@@ -224,5 +224,141 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam chooses a claim",
+   "doc": "Claim A: Summer is the best season.\nClaim B: Our class should get a class pet.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like both of these. I think I like summer more."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then tell me why summer is best. How many reasons do you have?",
+     "find": "Summer is the best season."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s warm. That’s all I’ve got. One.",
+     "find": "Summer is the best season.",
+     "text": "Summer is the best season. (1 reason)"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "For the pet: we’d learn to take care of it, we could study it, and it’d cheer people up. Three!",
+     "find": "Our class should get a class pet.",
+     "text": "Our class should get a class pet. (3 reasons)"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So I pick Claim B.",
+     "find": "(3 reasons)",
+     "text": "\nMy pick: Claim B, because I have three reasons."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You liked summer more, but you have more to say about the pet. Choose the one you can talk about.",
+     "find": "(3 reasons)"
+    }
+   ],
+   "end": "Now it’s your turn. Write two, and count.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you count your reasons?",
+    "opts": [
+     {
+      "t": "On my fingers",
+      "reply": "Good. Say each one out loud."
+     },
+     {
+      "t": "Write them down",
+      "reply": "Smart. You can use them later."
+     },
+     {
+      "t": "Tell somebody",
+      "reply": "Nice. Ask them to count for you."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Write because after your claim. Finish it. Then write because again."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which claim would be easier to write about?",
+    "opts": [
+     {
+      "t": "Kids should help cook: they learn math, they try new foods, and they help their family.",
+      "ok": true,
+      "why": "Yes! It has three reasons already."
+     },
+     {
+      "t": "Blue is the best color, because it’s nice.",
+      "ok": false,
+      "why": "That’s one reason, and nice doesn’t say much."
+     },
+     {
+      "t": "Pizza is good.",
+      "ok": false,
+      "why": "There aren’t any reasons yet. Why is it good?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My two claims and my choice",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My two claims and my choice",
+   "items": [
+    "I wrote two claims on different topics.",
+    "I counted my reasons.",
+    "I told which one I picked and why."
+   ],
+   "next": "Next week, you’ll start Number the Stars and make a claim about it.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "15.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "15.3",
+    "title": "A claim people can argue with"
+   }
+  ],
+  "carryTitle": "Your writing from this week"
  }
 }

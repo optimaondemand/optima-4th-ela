@@ -178,5 +178,142 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam cuts one and moves one",
+   "doc": "Coach yelled, “FASTER!” Mateo’s dad came to watch. Mateo went down in front of everyone. He lay there with grass in his mouth and thought about the gate. It was only twenty steps away. Somebody laughed.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Scene 3 again, a little shorter so it fits."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What’s his father doing here? He turns up, and we never hear of him again.",
+     "find": "Mateo’s dad came to watch."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I like his dad, but he doesn’t belong in this part. I’ll cut it.",
+     "find": " Mateo’s dad came to watch."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And when would a person laugh? Not after he’s been lying there all that time.",
+     "find": "Somebody laughed."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "You’re right. They’d laugh right when he falls. I’ll take it out here.",
+     "find": " Somebody laughed."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I’ll put it right after the fall.",
+     "find": "in front of everyone.",
+     "text": " Somebody laughed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now the last thing I see is that gate. That’s a tidy piece of work.",
+     "find": "It was only twenty steps away."
+    }
+   ],
+   "end": "Now it’s your turn. Cut one. Then move one.",
+   "ask": {
+    "who": "writer",
+    "q": "Which one is harder for you?",
+    "opts": [
+     {
+      "t": "Cutting",
+      "reply": "Me too. Copy the sentence somewhere safe first. Then it isn’t really gone."
+     },
+     {
+      "t": "Moving",
+      "reply": "Try it in two places. Read both out loud."
+     },
+     {
+      "t": "Neither one",
+      "reply": "Great! Then look for a second sentence to cut."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read Scene 3. Is there a sentence nobody would miss? Start with that one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The wolf climbed onto the roof. The pig lit the fire. Bricks are red. The wolf came down the chimney. Which sentence should go?",
+    "opts": [
+     {
+      "t": "Bricks are red.",
+      "ok": true,
+      "why": "Yes! It stops the story right at the exciting part."
+     },
+     {
+      "t": "The pig lit the fire.",
+      "ok": false,
+      "why": "We need that one, or the wolf won’t be surprised."
+     },
+     {
+      "t": "The wolf came down the chimney.",
+      "ok": false,
+      "why": "That’s the big moment. Keep it!"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What I cut and what I moved",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What I cut and what I moved",
+   "items": [
+    "I cut one sentence, and I told why.",
+    "I moved one sentence.",
+    "I told where it is now."
+   ],
+   "next": "Next time, you’ll swap weak words for strong ones.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.1",
+    "title": "What I added"
+   }
+  ],
+  "carryTitle": "Your changes so far"
  }
 }

@@ -2357,6 +2357,139 @@ body {
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam checks Scene 1",
+   "doc": "Mateo froze with one cleat on. today was tryouts he had wanted to make the team since he was seven.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I typed this fast. Now I’m reading it slowly, one line at a time."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This is the start of a sentence. It needs a capital T.",
+     "find": "today was",
+     "text": "Today was"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read that out loud. Where does your voice stop?",
+     "find": "tryouts he"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After tryouts! So that needs a period, and he needs a capital.",
+     "find": "tryouts he",
+     "text": "tryouts. He"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll write down what I fixed.",
+     "find": "since he was seven.",
+     "text": "\nFix 1: capital T on Today.\nFix 2: period after tryouts.\nFix 3: capital H on He."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three fixes in two lines, because you went slowly. I approve.",
+     "find": "Fix 3"
+    }
+   ],
+   "end": "Now it’s your turn. Put your finger under each line.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you slow yourself down?",
+    "opts": [
+     {
+      "t": "Use my finger",
+      "reply": "Good. Stop at every period."
+     },
+     {
+      "t": "Read it out loud",
+      "reply": "Nice. Your voice will tell you where the end marks go."
+     },
+     {
+      "t": "Read it backwards",
+      "reply": "Smart. Start with the last sentence. You’ll see each one by itself."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Do only Scene 1 first. Then take a break and do Scene 2."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The troll was asleep the goat tiptoed over the bridge. What does it need?",
+    "opts": [
+     {
+      "t": "A period after asleep and a capital on the",
+      "ok": true,
+      "why": "Yes! It’s two sentences, and your voice stops between them."
+     },
+     {
+      "t": "A question mark at the end",
+      "ok": false,
+      "why": "Nobody’s asking anything. Listen for where your voice stops."
+     },
+     {
+      "t": "A capital on bridge",
+      "ok": false,
+      "why": "It’s just a bridge, not the name of one. Look in the middle."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Three things I fixed",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Three things I fixed",
+   "items": [
+    "I read every line slowly.",
+    "Every sentence starts with a capital and has an end mark.",
+    "I listed three fixes."
+   ],
+   "next": "Next time, you’ll check the talking parts.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   }
+  ],
+  "carryTitle": "Your notes so far"
  }
 }
 </script>
@@ -3116,58 +3249,43 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Editing is the small stuff, and it’s slow work: you read line by line. This week you use CUPS — Capitals, Usage, Punctuation, Spelling. Today you check two things: every sentence starts with a capital and ends with . ? or !</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 31, “Where the Brook and River Meet.” Anne is careful now in a way she never used to be. Editing is being careful on purpose.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam typed his draft fast, so it has small mistakes. Every draft does. Today he reads Scene 1 line by line and finds two.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo froze with one cleat on. today was tryouts he had wanted to make the team since he was seven.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo froze with one cleat on. Today was tryouts. He had wanted to make the team since he was seven.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> A missing capital on Today, and two sentences that ran together with no period. Small. But a reader trips on them, and a tripping reader stops feeling the story.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: CUPS: C + P (ends)</div>
-        <p style="font-size:15px;">Read line by line. Check two things per line.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;"><b>C</b>apitals — start of every sentence; names; places; days; “I”</li><li style="margin-bottom:4px;"><b>P</b>unctuation (ends) — every sentence ends with . ? or !</li><li style="margin-bottom:4px;"><b>U</b>sage — Day 3</li><li style="margin-bottom:4px;"><b>S</b>pelling — Day 3</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Fix 1: ____ · Fix 2: ____ · Fix 3: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">I found a missing capital in ___.</li>
-<li style="margin-bottom:4px;">I added a period after ___.</li>
-<li style="margin-bottom:4px;">___ and ___ were one sentence; now they’re two.</li>
-<li style="margin-bottom:4px;">I capitalized ___ because it’s a name.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>fix every missing capital and end mark</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Go one line at a time. For example: the hens got out marilla was not pleased. That needs two capitals to start, a capital for my name, and two periods. It takes a minute, and it looks a good deal better.</p></div>
+        <p class="g4w-arc-k">This week: edit your story</p><ol class="g4w-arc"><li class="now">Capitals and end marks</li><li>Dialogue</li><li>Words and spelling</li><li>Read aloud</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam checks Scene 1</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the missing mark</h3>
+      <p class="g4w-ww-say">Read the sentences. Then tap what’s wrong.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Fix My Story</h3>
+      <p class="g4w-ww-say">Read every line. Fix the capitals and the end marks.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 13, Day 1.</strong> Today: read every line of your draft and fix capitals and end marks right in the box.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: list three fixes</h3>
+      <p class="g4w-ww-say">Fix My Story first. Then write three things you fixed.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">EDIT pass. Read your whole draft slowly, line by line. Fix every missing capital and every missing end mark in My Story. Then list three fixes you made here.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Three fixes: 1) ___ 2) ___ 3) ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">I found a missing capital in ___.</li>
+<li style="margin-bottom:4px;">I added a period after ___.</li>
+<li style="margin-bottom:4px;">___ and ___ were one sentence; now they’re two.</li>
+<li style="margin-bottom:4px;">I capitalized ___ because it’s a name.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

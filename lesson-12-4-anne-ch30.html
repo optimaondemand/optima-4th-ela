@@ -2298,6 +2298,145 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Stacy"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam rereads his story",
+   "doc": "The strongest part is the middle. The ending is bad.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read all five scenes, and I didn’t fix anything. This is what I think."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "The middle is a big place. Which scene? Which sentence?",
+     "find": "the middle"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Scene 3, when he’s lying there with grass in his mouth.",
+     "find": "the middle",
+     "text": "Scene 3, when he’s lying there with grass in his mouth, because you can feel it"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now this one. Bad doesn’t tell you what to do next.",
+     "find": "The ending is bad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Scene 5 needs work. It just says he was happy. It doesn’t show how he changed.",
+     "find": "The ending is bad.",
+     "text": "Scene 5 still needs work, because it says he was happy and doesn’t show how he changed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And you didn’t fix it. You wrote down what it needs. That’s how a writer plans.",
+     "find": "doesn’t show how he changed"
+    }
+   ],
+   "end": "Now it’s your turn. Read it all, and keep your hands still.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think of your story right now?",
+    "opts": [
+     {
+      "t": "I’m proud of it",
+      "reply": "Good! Find the exact sentence that makes you proud."
+     },
+     {
+      "t": "It needs a lot of work",
+      "reply": "Pick only one thing. You have two more weeks."
+     },
+     {
+      "t": "Some parts are good",
+      "reply": "Same here. Which scene would you read to a friend first?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it to somebody. Watch their face. When do they smile or lean in?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note would help a writer most?",
+    "opts": [
+     {
+      "t": "Scene 2 needs work, because I can’t tell where we are.",
+      "ok": true,
+      "why": "Yes! Now the writer knows to add the place."
+     },
+     {
+      "t": "I don’t like it.",
+      "ok": false,
+      "why": "That doesn’t say what to fix."
+     },
+     {
+      "t": "It’s good.",
+      "ok": false,
+      "why": "That’s kind, but which part is good, and why?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What’s strong and what’s next",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What’s strong and what’s next",
+   "items": [
+    "I named my strongest scene and sentence.",
+    "I named a scene that needs work.",
+    "I told why it needs work."
+   ],
+   "next": "Next week, you’ll hunt for small mistakes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.1",
+    "title": "What I added"
+   },
+   {
+    "lid": "12.2",
+    "title": "What I cut and what I moved"
+   },
+   {
+    "lid": "12.3",
+    "title": "My three swaps"
+   }
+  ],
+  "carryTitle": "Your changes so far"
  }
 }
 </script>
@@ -2990,58 +3129,43 @@ Of a day I had rued.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Your draft has been through Add, Remove, Move and Substitute. Today, read it start to finish without stopping to fix anything. Then answer two questions: what’s the strongest part, and what still needs work.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 30: the Queen’s class. Anne stops and thinks about where she is and where she’s going. Do that with your story.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam reads his five scenes top to bottom.</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;"><b>Strongest:</b> Scene 3. The fall, the grass, the gate twenty steps away.</p><p style="margin:0 0 6px 0;"><b>Still needs work:</b> Scene 5. “Mateo made the team. He was happy. The end.” It’s still the placeholder.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Sam doesn’t fix Scene 5 today. He names it. Week 14 is for endings. Knowing what’s weak is the work today.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Two-question reread</div>
-        <p style="font-size:15px;">Read it all. Then only two answers.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;"><b>Strongest part</b> — name the scene and the sentence</li><li style="margin-bottom:4px;"><b>Still needs work</b> — name the scene and what’s wrong with it</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Strongest: Scene ____, “____” · Needs work: Scene ____, because ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">The strongest part is Scene ___, where ___.</li>
-<li style="margin-bottom:4px;">The sentence I’d keep no matter what is ___.</li>
-<li style="margin-bottom:4px;">Scene ___ still needs work because ___.</li>
-<li style="margin-bottom:4px;">Next week I want to fix ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>find the strongest part and the part that still needs work</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Name the sentence, and say why. For example: “My strongest part is when the lamp goes out, because you can hear her breathing.” Then do the same for the part that needs work.</p></div>
+        <p class="g4w-arc-k">This week: revise your story</p><ol class="g4w-arc"><li class="done">Add</li><li class="done">Cut and move</li><li class="done">Swap</li><li class="now">Reread</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam rereads his story</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the helpful note</h3>
+      <p class="g4w-ww-say">A helpful note tells what to do next. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Read My Story, top to bottom</h3>
+      <p class="g4w-ww-say">Read it the way a stranger would. Don’t fix anything yet.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 12, Day 4.</strong> Today, just read your story. Don’t fix. Just notice.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: write your two answers</h3>
+      <p class="g4w-ww-say">Read your whole story first. Then name the strongest part and the part that needs work.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Read your whole draft. Write 2–3 sentences: what is the strongest part (name the scene and a sentence), and what still needs work (name the scene and why)?</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Strongest part: Scene ___, &quot;___&quot;. Still needs work: Scene ___ because ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">The strongest part is Scene ___, where ___.</li>
+<li style="margin-bottom:4px;">The sentence I’d keep no matter what is ___.</li>
+<li style="margin-bottom:4px;">Scene ___ still needs work because ___.</li>
+<li style="margin-bottom:4px;">Next week I want to fix ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

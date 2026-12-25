@@ -2308,6 +2308,139 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam uses his ears",
+   "doc": "He went down in front of everyone and somebody laughed and he lay there with grass in his mouth.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my whole story out loud. I ran out of breath on this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So did I! There isn’t one place to breathe. Where would you pause if you were reciting it?",
+     "find": "and somebody laughed and he lay there"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After everyone. And again after laughed.",
+     "find": "and somebody laughed and he lay there",
+     "text": "Somebody laughed. He lay there"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I need a period after everyone, too.",
+     "find": "everyone Somebody",
+     "text": "everyone. Somebody"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now what I’m proud of. I’m proud of this part, because you never see the word scared.",
+     "find": "in his mouth.",
+     "text": "\nI’m proud of this part, because it never says scared and you still know. With more time, I’d write more about Mateo’s dad."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Somebody laughed. Oh, it stings now, all alone like that! Your ears found it when your eyes didn’t.",
+     "find": "Somebody laughed."
+    }
+   ],
+   "end": "Now it’s your turn. Read slowly, with your whole heart.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will hear your story?",
+    "opts": [
+     {
+      "t": "Just me",
+      "reply": "That’s fine. Read it out loud, though, not in your head."
+     },
+     {
+      "t": "Someone at home",
+      "reply": "Great. Ask them where they got lost."
+     },
+     {
+      "t": "A pet or a stuffed animal",
+      "reply": "I do that. They never interrupt."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tap Hear your writing, and listen. Stop when something sounds wrong."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The giant roared and Jack ran and the harp sang and the beanstalk shook. Which fix is best?",
+    "opts": [
+     {
+      "t": "The giant roared. Jack ran. The harp sang, and the beanstalk shook.",
+      "ok": true,
+      "why": "Yes! Now you can breathe, and each part hits harder."
+     },
+     {
+      "t": "The giant roared and Jack ran and the harp sang and it shook.",
+      "ok": false,
+      "why": "It’s a little shorter, but there’s still no place to breathe."
+     },
+     {
+      "t": "The giant.",
+      "ok": false,
+      "why": "Now most of the story is missing."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What I’m proud of",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What I’m proud of",
+   "items": [
+    "I read my whole story out loud.",
+    "I told what I’m proud of.",
+    "I told what I’d change with more time."
+   ],
+   "next": "Next week, you’ll publish your story!",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   }
+  ],
+  "carryTitle": "Your notes so far"
  }
 }
 </script>
@@ -3004,58 +3137,43 @@ For fear to be a king.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> The last edit is your ears. Read your whole story out loud, slowly, to yourself. Anywhere you stumble, something is wrong with the sentence. Fix it. Then say what you’re proud of and what you’d change with more time.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 34: a Queen’s girl. Anne reads her own life back to herself — the good parts and the parts she’d change. Do that with your story.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam reads his story out loud and catches one more, in Scene 3: a sentence he ran out of breath on.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Halfway down the field his left cleat caught his right one and he went down in front of everyone and somebody laughed and he lay there with grass in his mouth.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Halfway down the field his left cleat caught his right one and he went down in front of everyone. Somebody laughed. Mateo lay there with grass in his mouth.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> He didn’t see it. He heard it — one breath wasn’t enough. That’s what reading aloud is for.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Read-aloud checklist</div>
-        <p style="font-size:15px;">Read the whole thing out loud. Slowly.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">☐ Anywhere I stumbled — fixed</li><li style="margin-bottom:4px;">☐ Anywhere I ran out of breath — split the sentence</li><li style="margin-bottom:4px;">☐ Anywhere I said a word that isn’t on the page — decide which is right</li><li style="margin-bottom:4px;">☐ The dialogue sounds like people</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Most proud of: ____ · Would change with more time: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">I’m most proud of ___ because ___.</li>
-<li style="margin-bottom:4px;">If I had more time, I would ___.</li>
-<li style="margin-bottom:4px;">The sentence I stumbled on was ___.</li>
-<li style="margin-bottom:4px;">Reading it aloud, I noticed ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>read your story aloud, then tell what you’re proud of</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell exactly what you love, and why! For example: “I’m proud of the part where the boat drifts away, because it’s so quiet.” That’s ever so much better than “I’m proud of all of it.”</p></div>
+        <p class="g4w-arc-k">This week: edit your story</p><ol class="g4w-arc"><li class="done">Capitals and end marks</li><li class="done">Dialogue</li><li class="done">Words and spelling</li><li class="now">Read aloud</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam uses his ears</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the breathing place</h3>
+      <p class="g4w-ww-say">Read it out loud. Then tap the best fix.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Read My Story out loud</h3>
+      <p class="g4w-ww-say">Read slowly. When you stumble, stop and fix that sentence.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 13, Day 4.</strong> Today: read the whole story aloud. Fix what you hear. Next week you publish it.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: tell what you’re proud of</h3>
+      <p class="g4w-ww-say">Read My Story out loud and fix it first. Then write 2 or 3 sentences here.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">FINAL POLISH. Read your story aloud one more time and fix what you hear. Then write 2–3 sentences: what you are most proud of in this story, and what you would change if you had more time.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Most proud of: ___. Would change: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">I’m most proud of ___ because ___.</li>
+<li style="margin-bottom:4px;">If I had more time, I would ___.</li>
+<li style="margin-bottom:4px;">The sentence I stumbled on was ___.</li>
+<li style="margin-bottom:4px;">Reading it aloud, I noticed ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

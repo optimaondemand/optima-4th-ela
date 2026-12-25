@@ -13,6 +13,9 @@ def D(title, today, example, demoH, doc, moves, end, ask, guessH, guessSay, gues
                 guess=guess, turnH=turnH, turnSay=turnSay, carry=carry, carryTitle=carryTitle, items=items, next=next, todo=todo, **kw)
 GRETE = dict(guide=dict(name='Grete'), writer=dict(name='Sam'))
 MARCUS = dict(guide=dict(name='Marcus', male=True, pitch=0.85), writer=dict(name='Sam'))
+def _g(name, **k): return dict(guide=dict(name=name, **k), writer=dict(name='Sam'))
+RACHEL = _g('Mrs. Lynde'); MARILLA = _g('Marilla', pitch=0.9); ANNE = _g('Anne', pitch=1.15); DIANA = _g('Diana', pitch=1.1); JOSEPHINE = _g('Miss Barry', pitch=0.85)
+MATTHEW = _g('Matthew', male=True, pitch=0.8); GILBERT = _g('Gilbert', male=True, pitch=1.05); STACY = _g('Miss Stacy')
 NELL = dict(guide=dict(name='Nell'), writer=dict(name='Sam'))
 OPTI = dict(guide=dict(name='Opti', male=True, pitch=1.05), writer=dict(name='Sam'))
 GLASSES = ['capital', 'endmark', 'i', 'andthen']

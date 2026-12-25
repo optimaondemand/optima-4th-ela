@@ -2378,6 +2378,136 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Barry",
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 2",
+   "doc": "At the field, twenty boys were kicking balls around. Mateo stopped at the edge of the grass. He was nervous.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the first thing that gets in Mateo’s way. Everybody looks better than he does."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nervous. A dull word, and it tells me nothing. What is the boy thinking?",
+     "find": "He was nervous."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, Diego sees him. You came, he says.",
+     "find": "He was nervous.",
+     "text": "Diego jogged over. “You came,” he said. Mateo nodded."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now the inside part. Don’t throw up. Don’t throw up. Don’t throw up.",
+     "find": "Mateo nodded.",
+     "text": " Inside, he thought: Don’t throw up. Don’t throw up. Don’t throw up."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Not elegant. But it’s true, and I’d sooner have true.",
+     "find": "Don’t throw up."
+    }
+   ],
+   "end": "Now it’s your turn. Let your kid try, and make it harder.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your kid think?",
+    "opts": [
+     {
+      "t": "One short thing, over and over",
+      "reply": "That’s what Mateo does. Use only a few words."
+     },
+     {
+      "t": "A question",
+      "reply": "Good. Make it one your kid would never ask out loud."
+     },
+     {
+      "t": "A wish",
+      "reply": "Nice. Start with please, or I wish."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your kid’s fear. Turn it into words inside your kid’s head."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a thought inside the character’s head?",
+    "opts": [
+     {
+      "t": "Please let the bridge hold, thought the smallest goat.",
+      "ok": true,
+      "why": "Yes! Only the goat knows it."
+     },
+     {
+      "t": "“Who’s on my bridge?” roared the troll.",
+      "ok": false,
+      "why": "He roared it, so everybody heard."
+     },
+     {
+      "t": "The goat walked across the bridge.",
+      "ok": false,
+      "why": "That’s what he did. What was he thinking?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What my kid thinks in Scene 2",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What my kid thinks in Scene 2",
+   "items": [
+    "Scene 2 is in My Story.",
+    "I copied the line my kid thinks.",
+    "I told what that line shows a reader."
+   ],
+   "next": "Next time, you’ll read your story from the top.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "8.2",
+    "title": "My kid’s secret thoughts"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }
 </script>
@@ -3049,58 +3179,43 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Scene 2 is the first thing that gets in the way. Your kid tries, or almost tries, and something makes it harder. Put one line of thinking inside their head — the words they’d never say out loud.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 19: the concert, the spare-room bed, and a very surprised Aunt Josephine. One race to the bed, and the whole night turns. What Anne thinks while it’s happening is what makes us feel it.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam’s Scene 2:</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;">At the field, twenty boys were already kicking balls around like it was nothing. Mateo stopped at the edge of the grass. Diego jogged over. “You came,” he said. Mateo nodded. Inside, he thought: Don’t throw up. Don’t throw up. Don’t throw up.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The wall isn’t a person being mean. It’s twenty kids who look like they belong, and one friend who noticed him. The inner line is three words, repeated. You know exactly what he’s feeling and Sam never said “scared.”</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Scene 2 recipe</div>
-        <p style="font-size:15px;">The kid tries → the wall shows up → one line of inner thought.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">Sam’s: arrives at the field · everyone looks better than him · “Don’t throw up.”</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Kid tries: ____ · Wall shows up: ____ · Inner line: “____”</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">[Kid] [tried to] ___.</li>
-<li style="margin-bottom:4px;">That was when ___.</li>
-<li style="margin-bottom:4px;">Inside, [kid] thought: ___.</li>
-<li style="margin-bottom:4px;">“___,” [other person] said. [Kid] just ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write Scene 2, with one thought inside your kid’s head</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A thought is what nobody hears. For example: “What a lovely gift,” said Edith. She held up the green hat. Please, she thought, do not make me wear it. I have had that very thought.</p></div>
+        <p class="g4w-arc-k">This week: start writing your story</p><ol class="g4w-arc"><li class="done">First sentence</li><li class="done">Scene 1</li><li class="now">Scene 2</li><li>Read and count</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam writes Scene 2</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the thought</h3>
+      <p class="g4w-ww-say">Tap the words that nobody else can hear.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Write Scene 2 in My Story</h3>
+      <p class="g4w-ww-say">Add it under Scene 1. Put in one thought that nobody hears.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 10, Day 3.</strong> Today: add Scene 2 under Scene 1. You should have two scenes when you close this page.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: tell about the thought</h3>
+      <p class="g4w-ww-say">Write Scene 2 in My Story first. Then copy the thought here and tell what it shows.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Copy the one line of inner thought you gave your kid in Scene 2. Then one sentence: what does that line tell a reader that “he was nervous” wouldn’t?</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My kid&#x27;s inner line: &quot;___&quot; / It shows ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">[Kid] [tried to] ___.</li>
+<li style="margin-bottom:4px;">That was when ___.</li>
+<li style="margin-bottom:4px;">Inside, [kid] thought: ___.</li>
+<li style="margin-bottom:4px;">“___,” [other person] said. [Kid] just ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

@@ -222,5 +222,143 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his real ending",
+   "doc": "Mateo made the team. He was happy. The end.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the ending I wrote in Week 11. I said I’d fix it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Happy how? He was so scared of that field. How does it look to him now?",
+     "find": "He was happy."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It looks small. I’ll go back to the field.",
+     "find": "Mateo made the team. He was happy.",
+     "text": "Mateo walked off the field with the team list in his pocket. The same field that looked huge an hour ago now felt small."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I want Diego in it. Next year, Mateo says, I won’t be scared at all. Diego laughs. Yes you will.",
+     "find": "The end.",
+     "text": "“Next year,” he told Diego, “I won’t be scared at all.” Diego laughed. “Yes you will.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Mateo grins. He probably would be. He’d come anyway.",
+     "find": "“Yes you will.”",
+     "text": " Mateo grinned. He probably would. He’d come anyway."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the part I believe. He’s still scared, and it doesn’t stop him.",
+     "find": "He’d come anyway."
+    }
+   ],
+   "end": "Now it’s your turn. Pick one kind of ending.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind of ending will you try?",
+    "opts": [
+     {
+      "t": "Go back to the beginning",
+      "reply": "That’s what I did. Reread your first sentence. Use something from it."
+     },
+     {
+      "t": "Tell the feeling",
+      "reply": "Good. Show it, too. What does your kid’s body do?"
+     },
+     {
+      "t": "Tell the lesson",
+      "reply": "Okay. Let your kid say it in a real kid’s words."
+     },
+     {
+      "t": "Share a hope",
+      "reply": "Nice. Start with next time or next year."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The story starts: “The tortoise was tired of being called slow.” Which ending remembers that?",
+    "opts": [
+     {
+      "t": "“Slow,” said the tortoise at the finish line, “is a fine thing to be.”",
+      "ok": true,
+      "why": "Yes! Slow is in the first line and the last one, and now it means something new."
+     },
+     {
+      "t": "The end.",
+      "ok": false,
+      "why": "That stops the story. It doesn’t finish it."
+     },
+     {
+      "t": "Then everyone went to lunch.",
+      "ok": false,
+      "why": "That could end any story. What was this one about?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My new ending",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My new ending",
+   "items": [
+    "My new ending is in My Story.",
+    "I told which kind of ending I picked.",
+    "I copied my new last sentence."
+   ],
+   "next": "Next time, you’ll score your own story.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My two first sentences"
+   },
+   {
+    "lid": "8.4",
+    "title": "How my kid changes"
+   }
+  ],
+  "carryTitle": "Your writing so far"
  }
 }

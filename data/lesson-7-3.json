@@ -319,10 +319,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam swapped plain words for specific ones.",
-    "Use the word-choice planner to pick specific words for your kid.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write 2 or 3 sentences in your kid’s voice.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -348,5 +350,142 @@
   "line": "Finish the sentence: This moment shows Anne's imagination because…",
   "placeholder": "This moment shows Anne's imagination because…",
   "name": "imagination"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds Mateo’s voice",
+   "doc": "Mateo was nervous. He looked at the field. He felt bad.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Mateo at the soccer field. I used plain words."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nervous. Anybody might be nervous. What would I see if I stood beside him?",
+     "find": "Mateo was nervous."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "His hands feel cold.",
+     "find": "Mateo was nervous.",
+     "text": "Mateo’s hands felt cold."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And he doesn’t just look. He stares, and he kicks the dirt.",
+     "find": "He looked at the field.",
+     "text": "He stared at the field, kicking dirt with his toe."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll take out felt bad, and let him talk. Don’t throw up, he whispers to himself.",
+     "find": "He felt bad.",
+     "text": "“Don’t throw up,” he whispered to himself."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a boy talking, and no mistake. You never had to tell me he was nervous.",
+     "find": "“Don’t throw up,”"
+    }
+   ],
+   "end": "Now it’s your turn. Let your kid say or do something.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you show your kid’s voice?",
+    "opts": [
+     {
+      "t": "My kid says something",
+      "reply": "Good. Say it out loud first. Would a real kid say that?"
+     },
+     {
+      "t": "My kid does something",
+      "reply": "Nice. Pick a strong verb, like stomped or tiptoed."
+     },
+     {
+      "t": "My kid thinks something",
+      "reply": "I like that. Use the words your kid would think, not the words a grown-up would use."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your kid’s fear. What would your kid say if it was about to happen?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one lets you hear the kid?",
+    "opts": [
+     {
+      "t": "“I am not eating anything with eyes,” said Ben, pushing his plate away.",
+      "ok": true,
+      "why": "Yes! You can hear him, and you can see the plate move."
+     },
+     {
+      "t": "Ben did not like the fish.",
+      "ok": false,
+      "why": "That tells you about Ben. What would he say?"
+     },
+     {
+      "t": "Ben was a nice boy.",
+      "ok": false,
+      "why": "Nice could be anyone. What does he say or do?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s voice",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s voice",
+   "items": [
+    "My kid says or does something.",
+    "I used words my kid would really use.",
+    "I traded a plain word for a stronger one."
+   ],
+   "next": "Next time, you’ll give your kid some bad news.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "My story idea"
+   },
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

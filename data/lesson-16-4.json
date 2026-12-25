@@ -232,5 +232,134 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam adds evidence",
+   "doc": "Reason 1: She stayed polite.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first reason. I need to prove it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How do you know she was polite? What does she say to him?",
+     "find": "She stayed polite."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She tells him, I was racing with my friend. That’s in Chapter 1.",
+     "find": "She stayed polite.",
+     "text": "\nEvidence: She tells the soldier, “I was racing with my friend,” and she answers politely, even though she is trembling. (Ch. 1)"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now reason three. She protected Kirsti.",
+     "find": "(Ch. 1)",
+     "text": "\nReason 3: She protected Kirsti.\nEvidence: She grabs Kirsti’s hand and hurries her around the corner. (Ch. 1)"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You wrote down the chapter. When you write your essay, you won’t have to hunt for it.",
+     "find": "(Ch. 1)"
+    }
+   ],
+   "end": "Now it’s your turn. Find one moment for each reason.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your evidence?",
+    "opts": [
+     {
+      "t": "Look for a quote",
+      "reply": "Good. Copy it exactly, with quotation marks."
+     },
+     {
+      "t": "Look for an action",
+      "reply": "Nice. Tell what the character does, and where."
+     },
+     {
+      "t": "Use my reading notes",
+      "reply": "Smart. You may have found it already."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Take Reason 1. Go to that part of the chapter, and read it again."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Reason: Goldilocks doesn’t think about other people. Which one is evidence?",
+    "opts": [
+     {
+      "t": "She eats all of Baby Bear’s porridge.",
+      "ok": true,
+      "why": "Yes! It happens in the story, and it proves the reason."
+     },
+     {
+      "t": "She’s rude.",
+      "ok": false,
+      "why": "That’s another opinion. What does she do?"
+     },
+     {
+      "t": "I would never do that.",
+      "ok": false,
+      "why": "That’s about you. What happens in the story?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My evidence plan",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My evidence plan",
+   "items": [
+    "Each reason has evidence.",
+    "My evidence comes from Chapters 1 to 4.",
+    "I wrote the chapter or page."
+   ],
+   "next": "Next week, you’ll start writing your essay.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "16.3",
+    "title": "My three reasons"
+   }
+  ],
+  "carryTitle": "Your plan so far"
  }
 }

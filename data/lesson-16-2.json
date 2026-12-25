@@ -245,5 +245,136 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam sharpens his claim",
+   "doc": "Annemarie is brave when she meets the soldier.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my rough claim. It comes from the moment I picked."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You have who and when. Use the name of the virtue.",
+     "find": "is brave"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Shows real courage.",
+     "find": "is brave when she meets the soldier",
+     "text": "shows real courage in Ch. 1"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. But what makes it courage? Someone could say she was only being polite.",
+     "find": "real courage"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because she stays calm under fear instead of running or freezing.",
+     "find": "in Ch. 1",
+     "text": " because she stays calm under fear instead of running or freezing"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Because. That word makes you explain yourself. Now there’s something to prove.",
+     "find": "because she stays calm under fear"
+    }
+   ],
+   "end": "Now it’s your turn. Build it one part at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will you start with?",
+    "opts": [
+     {
+      "t": "The character",
+      "reply": "Good. Put the name first."
+     },
+     {
+      "t": "The virtue",
+      "reply": "Okay. Pick one, courage or loyalty, not both."
+     },
+     {
+      "t": "How they show it",
+      "reply": "Smart. That’s the hardest part. Look at your moment."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Say your moment out loud. Then say: that shows. Finish the sentence."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which claim has all three parts?",
+    "opts": [
+     {
+      "t": "Gretel shows loyalty because she stays to free her brother.",
+      "ok": true,
+      "why": "Yes! Gretel, loyalty, and how she shows it."
+     },
+     {
+      "t": "Gretel shows loyalty.",
+      "ok": false,
+      "why": "That has who and which virtue. How does she show it?"
+     },
+     {
+      "t": "Gretel stays with her brother.",
+      "ok": false,
+      "why": "That’s what she does. Which virtue does it show?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My claim",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim",
+   "items": [
+    "My claim names the character.",
+    "It names courage or loyalty.",
+    "It tells how the character shows it."
+   ],
+   "next": "Next time, you’ll add three reasons.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "16.1",
+    "title": "My moment"
+   }
+  ],
+  "carryTitle": "Your plan so far"
  }
 }

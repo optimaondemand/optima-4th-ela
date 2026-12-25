@@ -2325,6 +2325,146 @@ body {
   "journal-q1": 24,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 3",
+   "doc": "First came sprints. Mateo tripped. He got up and kept going.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the worst moment. I think it goes by too fast."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve told me already that he gets up! I wanted to be scared for him first.",
+     "find": "He got up and kept going."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take that out and save it for Scene 4.",
+     "find": " He got up and kept going."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Where does he trip? Halfway down the field, in front of everyone.",
+     "find": "Mateo tripped.",
+     "text": "Halfway down the field, Mateo’s left cleat caught his right one, and he went down in front of everyone."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What he fears is people laughing. And what he wants to do is leave.",
+     "find": "in front of everyone.",
+     "text": " He lay there and thought about the gate. It was only twenty steps away. Somebody laughed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh, will he go? Don’t tell me. No, do! That’s exactly how it should feel.",
+     "find": "It was only twenty steps away."
+    }
+   ],
+   "end": "Now it’s your turn. Make it hard, and then stop.",
+   "ask": {
+    "who": "writer",
+    "q": "What makes this moment so hard?",
+    "opts": [
+     {
+      "t": "Everyone’s watching",
+      "reply": "Good. Name one person who’s looking."
+     },
+     {
+      "t": "My kid could lose something",
+      "reply": "Tell what it is, so the reader worries, too."
+     },
+     {
+      "t": "It would be easy to quit",
+      "reply": "That’s Mateo’s. Show how close the way out is."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read about your kid’s gift and problem. This is where the gift causes trouble."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack hears the giant’s footsteps. Where should the scene stop?",
+    "opts": [
+     {
+      "t": "The golden harp was right there. So was the door.",
+      "ok": true,
+      "why": "Yes! He could grab it or run, and we don’t know which."
+     },
+     {
+      "t": "Jack grabbed the harp and got away safely.",
+      "ok": false,
+      "why": "That tells us how it turns out. Stop before that."
+     },
+     {
+      "t": "Jack lived with his mother.",
+      "ok": false,
+      "why": "That doesn’t belong in the worst moment."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s hardest moment",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s hardest moment",
+   "items": [
+    "Scene 3 is in My Story.",
+    "I stopped before my kid decides.",
+    "I told what my kid wants and fears."
+   ],
+   "next": "Next time, your kid does something about it.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "10.4",
+    "title": "My kid’s gift and problem"
+   },
+   {
+    "lid": "11.1",
+    "title": "My when words"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }
 </script>
@@ -3034,58 +3174,43 @@ And the grass rise.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Scene 3 is the worst moment. Your kid faces a choice under pressure: what they want against what they fear. This is where last week’s gift turns into the problem. Write it so the reader can feel both. Stop the scene right before your kid decides.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 23: the ridgepole. Josie dares her, everyone is watching, and Anne has to choose between risking a fall and backing down. Montgomery makes us wait.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam’s Scene 3, first draft (he’ll fix it in Week 12):</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;">First came sprints. Coach yelled “FASTER!” like he meant it. Mateo’s dad came to watch. Halfway down the field Mateo’s left cleat caught his right one and he went down in front of everyone. He lay there and thought about the gate. It was only twenty steps away. Somebody laughed.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The pressure is everyone watching. The want is the team. The fear is right there in the gate, twenty steps away — and Mateo’s gift, caring more than anyone, is exactly why the gate looks so good. Sam stops before Mateo decides. The reader has to turn the page.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Pressure scene</div>
-        <p style="font-size:15px;">Want on one side, fear on the other. End before the choice.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;"><b>What they want:</b> to finish, to belong, to make the team</li><li style="margin-bottom:4px;"><b>What they fear:</b> everyone laughing — and the gate is right there</li><li style="margin-bottom:4px;"><b>Stop here:</b> before he gets up or walks off</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Want: ____ · Fear: ____ · The moment I stop: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">[Kid] knew they could ___ or ___.</li>
-<li style="margin-bottom:4px;">Everyone was watching when ___.</li>
-<li style="margin-bottom:4px;">[Kid] looked at ___. It was only ___ away.</li>
-<li style="margin-bottom:4px;">Part of [kid] wanted to ___. The other part ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write Scene 3, and stop before your kid decides</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Stop right before the choice! For example: Alice stood at the top of the hill. Everyone was watching. The sled was fast, and the pond was not quite frozen. And that’s where I’d stop.</p></div>
+        <p class="g4w-arc-k">This week: finish your first draft</p><ol class="g4w-arc"><li class="done">Put it in order</li><li class="now">Scene 3</li><li>Scene 4</li><li>Scene 5</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam writes Scene 3</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the stopping place</h3>
+      <p class="g4w-ww-say">Stop right before the choice. Tap the best last line.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Write Scene 3 in My Story</h3>
+      <p class="g4w-ww-say">Write 3 to 5 sentences under Scene 2. Start with a when word.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 11, Day 2.</strong> Today: add Scene 3 under Scene 2. Start it with a transition word from the last lesson.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: tell what your kid wants and fears</h3>
+      <p class="g4w-ww-say">Write Scene 3 in My Story first. Then write one sentence here.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Write Scene 3 in My Story (3–5 sentences): a choice under pressure. Then, here, one sentence: what does your kid want in that moment, and what do they fear?</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="In Scene 3 my kid wants ___ but fears ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">[Kid] knew they could ___ or ___.</li>
+<li style="margin-bottom:4px;">Everyone was watching when ___.</li>
+<li style="margin-bottom:4px;">[Kid] looked at ___. It was only ___ away.</li>
+<li style="margin-bottom:4px;">Part of [kid] wanted to ___. The other part ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

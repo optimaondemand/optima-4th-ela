@@ -225,5 +225,148 @@
   "journal-q1": 24,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Barry",
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes his swaps",
+   "doc": "“Are you okay?” Diego said. Mateo got up. He kicked the ball.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is part of Scene 4. It works, but it’s a little plain."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Are you okay. Everybody says that. What would this boy do?",
+     "find": "“Are you okay?” Diego said."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Diego wouldn’t say anything. He’d just grab Mateo’s hand and pull.",
+     "find": "“Are you okay?” Diego said.",
+     "text": "Diego didn’t say anything. He just grabbed Mateo’s hand and pulled."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Better. And this verb is asleep. Wake it up.",
+     "find": "kicked"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He slammed the ball.",
+     "find": "kicked",
+     "text": "slammed"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And one thing only Mateo would do. He bends down and ties his cleat, twice.",
+     "find": "Mateo got up.",
+     "text": " He tied his cleat, twice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A boy who ties his shoe twice. I should know him anywhere.",
+     "find": "He tied his cleat, twice."
+    }
+   ],
+   "end": "Now it’s your turn. Find the weakest verb first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which swap will you do first?",
+    "opts": [
+     {
+      "t": "The verb",
+      "reply": "Look for went, got, said or looked."
+     },
+     {
+      "t": "What somebody says",
+      "reply": "Read it out loud in that person’s voice. Does it sound fake? Swap it."
+     },
+     {
+      "t": "The small action",
+      "reply": "Look at your character card. Use the odd detail."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read Scene 4. Circle every verb. Swap the most boring one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "“The giant ___ down the stairs.” Which verb is strongest?",
+    "opts": [
+     {
+      "t": "thundered",
+      "ok": true,
+      "why": "Yes! You can see him and hear him."
+     },
+     {
+      "t": "went",
+      "ok": false,
+      "why": "Went could be anybody. How would a giant do it?"
+     },
+     {
+      "t": "was",
+      "ok": false,
+      "why": "Was doesn’t show him moving at all."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My three swaps",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My three swaps",
+   "items": [
+    "I swapped one weak verb.",
+    "I swapped one line of talking.",
+    "I added an action only my kid would do."
+   ],
+   "next": "Next time, you’ll read your whole story without fixing anything.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "12.1",
+    "title": "What I added"
+   }
+  ],
+  "carryTitle": "Your writing so far"
  }
 }

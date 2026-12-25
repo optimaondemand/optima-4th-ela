@@ -225,5 +225,136 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam sorts what he knows",
+   "doc": "Fact: Our school has the best recess.\nOpinion: Our school should have three recesses a day.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I wrote one fact and one opinion about recess."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How would I check this one? Could I count it, or look it up?",
+     "find": "Our school has the best recess."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. Best is just what I think. You can count recesses, though. We have two a day.",
+     "find": "Our school has the best recess.",
+     "text": "Our school has two recesses a day."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And this one? Would everyone agree?",
+     "find": "should have three recesses"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My principal wouldn’t! So that one’s an opinion.",
+     "find": "three recesses a day.",
+     "text": "\nI can count two recesses. My principal might not want three."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You can count one, and you can argue with the other. You know which is which.",
+     "find": "two recesses a day"
+    }
+   ],
+   "end": "Now it’s your turn. Pick something from your own life.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you write about?",
+    "opts": [
+     {
+      "t": "A food",
+      "reply": "Yum. What could you look up about it? What do you just think?"
+     },
+     {
+      "t": "A game",
+      "reply": "Good. How many players? That’s a fact. Is it fun? That’s an opinion."
+     },
+     {
+      "t": "A pet",
+      "reply": "Nice. How many legs? Fact. Is it the cutest? Opinion."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look around the room. Pick one thing. What can you count about it?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is an opinion?",
+    "opts": [
+     {
+      "t": "Winter is the best season.",
+      "ok": true,
+      "why": "Yes! Someone who loves summer would disagree."
+     },
+     {
+      "t": "January has 31 days.",
+      "ok": false,
+      "why": "You can check that on a calendar, so it’s a fact."
+     },
+     {
+      "t": "Snow is frozen water.",
+      "ok": false,
+      "why": "You can look that up, so it’s a fact."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "One fact and one opinion",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "One fact and one opinion",
+   "items": [
+    "Someone could check my fact.",
+    "Someone could disagree with my opinion.",
+    "I labeled each one."
+   ],
+   "next": "Next time, you’ll turn an opinion into a claim.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "14.4",
+    "title": "How Anne and I both grew"
+   }
+  ],
+  "carryTitle": "The last thing you wrote"
  }
 }

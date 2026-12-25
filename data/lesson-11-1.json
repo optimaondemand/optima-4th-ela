@@ -224,5 +224,142 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam puts his scenes in order",
+   "doc": "Scene 2: Mateo got to the field.\nScene 3: They did sprints, and he tripped.\nScene 4: Diego helped him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "These are the three scenes in the middle of my story."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Did he trip before the sprints, or after? I shouldn’t have to work it out.",
+     "find": "They did sprints, and he tripped."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "At the field, twenty boys were already kicking balls around.",
+     "find": "Mateo got to the field.",
+     "text": "At the field, twenty boys were already kicking balls around."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First came sprints, and Mateo tripped on his own foot.",
+     "find": "They did sprints, and he tripped.",
+     "text": "First came sprints, and Mateo tripped on his own foot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then a hand came down in front of his face.",
+     "find": "Diego helped him.",
+     "text": "Then a hand came down in front of his face."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "At the field. First. Then. They’re plain words, and they do their work.",
+     "find": "First came sprints"
+    }
+   ],
+   "end": "Now it’s your turn. Give each scene a when word.",
+   "ask": {
+    "who": "writer",
+    "q": "Which scene needs a when word most?",
+    "opts": [
+     {
+      "t": "Scene 2",
+      "reply": "Look in My Story. If it doesn’t have one, add one today."
+     },
+     {
+      "t": "Scene 3",
+      "reply": "Try suddenly or just then. It’s the worst moment, after all."
+     },
+     {
+      "t": "Scene 4",
+      "reply": "Try then or after that. It comes right after the bad part."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your list out loud and say and then between the lines. Now trade each one for a better word."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The first pig’s house blew down. Which sentence should come next?",
+    "opts": [
+     {
+      "t": "After that, he ran to his brother’s house of sticks.",
+      "ok": true,
+      "why": "Yes! After that tells you when it happened."
+     },
+     {
+      "t": "He had a brother.",
+      "ok": false,
+      "why": "That’s true, but it doesn’t tell when."
+     },
+     {
+      "t": "The wolf was gray.",
+      "ok": false,
+      "why": "That tells about the wolf. When did the pig run?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My when words",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My when words",
+   "items": [
+    "Scenes 2, 3 and 4 each have a line.",
+    "Each line starts with a when word.",
+    "A reader could follow the order."
+   ],
+   "next": "Next time, you’ll write the worst moment.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "9.3",
+    "title": "My story map"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

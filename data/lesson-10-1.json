@@ -228,5 +228,134 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his first sentence",
+   "doc": "It was a sunny day. Mateo woke up. He was nervous about soccer tryouts.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the first thing that came into my head."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a very nice day, but nothing’s happened yet. Where does the trouble start?",
+     "find": "It was a sunny day. Mateo woke up."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll cross out the weather. He doesn’t need to wake up, either.",
+     "find": "It was a sunny day. Mateo woke up. "
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll start with his mom yelling. You’re going to be late! And he freezes with one cleat on.",
+     "find": "He was nervous about soccer tryouts.",
+     "text": "“You’re going to be late!” Mom shouted up the stairs. Mateo froze with one cleat on."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Late for what? See, now I have to read the next one. I can’t help it.",
+     "find": "“You’re going to be late!”"
+    }
+   ],
+   "end": "Now it’s your turn. Write two, and star the one you like best.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind will you try first?",
+    "opts": [
+     {
+      "t": "Somebody talking",
+      "reply": "That’s the one I picked. Start with the quotation marks."
+     },
+     {
+      "t": "A sound",
+      "reply": "Fun! Write it in capital letters if it’s loud."
+     },
+     {
+      "t": "A question",
+      "reply": "Good. Ask something the reader can’t answer yet."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Try action. What are your kid’s hands doing when the story starts?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would start a story about a lost cat?",
+    "opts": [
+     {
+      "t": "The cat door was still swinging, but the cat was gone.",
+      "ok": true,
+      "why": "Yes! Something just happened, and you want to know what."
+     },
+     {
+      "t": "This is a story about a cat.",
+      "ok": false,
+      "why": "That tells the topic. It doesn’t make anyone wonder."
+     },
+     {
+      "t": "It was a nice day outside.",
+      "ok": false,
+      "why": "That’s only the weather. What’s happening?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My two first sentences",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My two first sentences",
+   "items": [
+    "I wrote two first sentences.",
+    "I labeled each one with its kind.",
+    "I put a star by the best one."
+   ],
+   "next": "Next time, you’ll write Scene 1.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

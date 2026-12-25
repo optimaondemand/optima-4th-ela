@@ -173,5 +173,141 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds Mateo’s gift",
+   "doc": "Gift: Mateo is nice.\nProblem: He is scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my two scenes. They’re 94 words. Now I’m thinking about Mateo."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nice is what people say when they can’t think of anything. What’s he truly good at?",
+     "find": "Mateo is nice."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He cares. He cares more than anybody else on that field.",
+     "find": "Mateo is nice.",
+     "text": "Mateo cares more than anyone else on that field."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And how does caring make trouble for him?",
+     "find": "He is scared."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It matters so much to him that quitting feels safer than failing.",
+     "find": "He is scared.",
+     "text": "Caring that much makes quitting feel safer than failing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So it’s one thing, with two sides. I know a child like that. I live with her.",
+     "find": "Caring that much"
+    }
+   ],
+   "end": "Now it’s your turn. Name the gift first.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your kid’s gift?",
+    "opts": [
+     {
+      "t": "Being brave",
+      "reply": "Good. When would being brave be a bad idea?"
+     },
+     {
+      "t": "Being funny",
+      "reply": "Nice. When would a joke make things worse?"
+     },
+     {
+      "t": "Being kind",
+      "reply": "I like that. When could your kid be too kind?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "What would your kid’s best friend say? That’s the gift."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack is curious. How could that become a problem?",
+    "opts": [
+     {
+      "t": "He climbs the beanstalk without asking who lives at the top.",
+      "ok": true,
+      "why": "Yes! Being curious is what gets him into trouble."
+     },
+     {
+      "t": "He likes to learn new things.",
+      "ok": false,
+      "why": "That’s the good side. When does it cause trouble?"
+     },
+     {
+      "t": "The beanstalk is tall.",
+      "ok": false,
+      "why": "That’s about the beanstalk. What does Jack do because he’s curious?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s gift and problem",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s gift and problem",
+   "items": [
+    "I named my kid’s gift.",
+    "I told how it could become a problem.",
+    "I wrote my word count."
+   ],
+   "next": "Next week, you’ll write the middle of your story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "9.2",
+    "title": "My two walls"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

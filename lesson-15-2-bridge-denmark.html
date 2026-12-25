@@ -2351,6 +2351,142 @@ body {
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes a claim",
+   "doc": "Dogs are kind of nice, I guess.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my opinion about pets."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You guess? If you aren’t sure, how can I be?",
+     "find": ", I guess"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take out I guess.",
+     "find": ", I guess"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "And kind of. I’m sure about dogs.",
+     "find": "kind of "
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Dogs are nice. Most people would say yes. Which side are you on?",
+     "find": "nice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Dogs make better pets than cats.",
+     "find": "Dogs are nice.",
+     "text": "Dogs make better pets than cats."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know exactly what you think. My cat won’t like it, but I know.",
+     "find": "better pets than cats"
+    }
+   ],
+   "end": "Now it’s your turn. Take a side.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you have a strong opinion about?",
+    "opts": [
+     {
+      "t": "A food or a game",
+      "reply": "Good. Say it’s better than something else."
+     },
+     {
+      "t": "A school rule",
+      "reply": "Okay. Use the word should."
+     },
+     {
+      "t": "A season or a place",
+      "reply": "Nice. Pick one side, and stay there."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "What do you argue about with your family? There’s your topic."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a claim?",
+    "opts": [
+     {
+      "t": "Soup is a better lunch than sandwiches.",
+      "ok": true,
+      "why": "Yes! It takes one side in one sentence."
+     },
+     {
+      "t": "Soup is maybe okay sometimes.",
+      "ok": false,
+      "why": "Maybe and sometimes make it wobble. Which side is it on?"
+     },
+     {
+      "t": "What’s the best lunch?",
+      "ok": false,
+      "why": "That’s a question. A claim answers it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My claim",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim",
+   "items": [
+    "My claim takes a side.",
+    "It’s one sentence.",
+    "I didn’t use maybe, kind of or I guess."
+   ],
+   "next": "Next time, you’ll test your claim.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "One fact and one opinion"
+   }
+  ],
+  "carryTitle": "Your writing from this week"
  }
 }
 </script>
@@ -3143,57 +3279,34 @@ And wild plum-trees in tremulous white;</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Evidence</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> An opinion becomes a CLAIM when it takes a clear side in one sentence. A claim tells your reader exactly what you think, with no &ldquo;maybe&rdquo; about it.</p></div>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has an opinion about pets. Today he turns it into a claim.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Dogs are kind of nice, I guess.</div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Dogs make better pets than cats.</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s claim picks a side, fits in one sentence, and drops the wobbly words <em>kind of</em> and <em>I guess</em>. Now a reader knows exactly what he thinks.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>turn an opinion into a claim</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A claim takes one side and doesn’t wobble. For example, “Maybe rain is sort of nice” is a wobbly one. “Rainy days are better than sunny days” takes a side. Now I want to hear why.</p></div>
+        <p class="g4w-arc-k">This week: get ready to write opinions</p><ol class="g4w-arc"><li class="done">Fact or opinion</li><li class="now">Make a claim</li><li>Test a claim</li><li>Choose a claim</li></ol>
       </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Claim Check</div>
-        <p style="font-size:14px;">A claim passes three checks: <strong>it takes a side</strong>, <strong>it is one sentence</strong>, and <strong>it skips the wobbly words</strong> (maybe, kind of, I guess).</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s Claim Check (filled):</strong></p>
-        <div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin-top:8px;font-size:13px;"><div><strong>Topic</strong></div><div>Pets</div><div><strong>My side</strong></div><div>Dogs</div><div><strong>My claim</strong></div><div>Dogs make better pets than cats.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; try it in your journal:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><table style="width:100%;border-collapse:collapse;"><tr><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>Topic and my side:</strong> ____________</td><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>My claim:</strong> ____________</td></tr><tr><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>Topic and my side:</strong> ____________</td><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>My claim:</strong> ____________</td></tr></table></div>
-      </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam makes a claim</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the claim</h3>
+      <p class="g4w-ww-say">A claim takes a clear side. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your claim</h3>
+      <p class="g4w-ww-say">Write your opinion. Then make it one clear sentence that takes a side.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Pick a kid topic (best season, best pet, best lunch, best game). Write ONE claim that takes a clear side.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;___ is better than ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Every kid should ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The best ___ is ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Pick a kid topic (best season, best pet, best lunch, best game). Write ONE claim that takes a clear side.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

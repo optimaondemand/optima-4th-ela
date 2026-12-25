@@ -173,5 +173,140 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes a rough ending",
+   "doc": "Scene 5: I can’t think of a good ending.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m stuck. I want it to be really good."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. Does it have to be good today?",
+     "find": "good ending"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I guess not. Mateo made the team. He was happy. The end.",
+     "find": "I can’t think of a good ending.",
+     "text": "Mateo made the team. He was happy. The end."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I’ll look back. At the start he wanted the team. In Scene 3 he was scared of everyone laughing. Tripping made it worse.",
+     "find": "The end.",
+     "text": "\nLooking back: At the start, Mateo wanted to make the team. In Scene 3, he was scared everyone would laugh. Tripping made it worse."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s rough, and it’s done. You can mend a thing once you have it. You did fine.",
+     "find": "The end."
+    }
+   ],
+   "end": "Now it’s your turn. Get to the end. That’s all.",
+   "ask": {
+    "who": "writer",
+    "q": "How do you feel about your ending?",
+    "opts": [
+     {
+      "t": "It’s pretty rough",
+      "reply": "So is mine! We’ll both fix it in Week 14."
+     },
+     {
+      "t": "I like it",
+      "reply": "Great. Read it again next week and see if you still do."
+     },
+     {
+      "t": "It’s too short",
+      "reply": "Two sentences is enough today. Really."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Answer two questions: What happened? How does my kid feel? That’s your ending."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The wolf blew down the straw house. What made things worse?",
+    "opts": [
+     {
+      "t": "He blew down the stick house, too, and now two pigs were running.",
+      "ok": true,
+      "why": "Yes! The trouble got bigger."
+     },
+     {
+      "t": "The pigs built houses.",
+      "ok": false,
+      "why": "That’s how it started. When did it get worse?"
+     },
+     {
+      "t": "The wolf gave up and went home.",
+      "ok": false,
+      "why": "That’s when the trouble ends."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "How the trouble grew",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "How the trouble grew",
+   "items": [
+    "My story has an ending.",
+    "I told what my kid wanted and feared.",
+    "I told one thing that made it worse."
+   ],
+   "next": "Next week, you’ll make your story better, one change at a time.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "11.2",
+    "title": "My kid’s hardest moment"
+   },
+   {
+    "lid": "11.3",
+    "title": "Three things my kid does"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

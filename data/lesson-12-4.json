@@ -162,5 +162,144 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Stacy"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam rereads his story",
+   "doc": "The strongest part is the middle. The ending is bad.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read all five scenes, and I didn’t fix anything. This is what I think."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "The middle is a big place. Which scene? Which sentence?",
+     "find": "the middle"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Scene 3, when he’s lying there with grass in his mouth.",
+     "find": "the middle",
+     "text": "Scene 3, when he’s lying there with grass in his mouth, because you can feel it"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now this one. Bad doesn’t tell you what to do next.",
+     "find": "The ending is bad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Scene 5 needs work. It just says he was happy. It doesn’t show how he changed.",
+     "find": "The ending is bad.",
+     "text": "Scene 5 still needs work, because it says he was happy and doesn’t show how he changed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And you didn’t fix it. You wrote down what it needs. That’s how a writer plans.",
+     "find": "doesn’t show how he changed"
+    }
+   ],
+   "end": "Now it’s your turn. Read it all, and keep your hands still.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think of your story right now?",
+    "opts": [
+     {
+      "t": "I’m proud of it",
+      "reply": "Good! Find the exact sentence that makes you proud."
+     },
+     {
+      "t": "It needs a lot of work",
+      "reply": "Pick only one thing. You have two more weeks."
+     },
+     {
+      "t": "Some parts are good",
+      "reply": "Same here. Which scene would you read to a friend first?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it to somebody. Watch their face. When do they smile or lean in?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note would help a writer most?",
+    "opts": [
+     {
+      "t": "Scene 2 needs work, because I can’t tell where we are.",
+      "ok": true,
+      "why": "Yes! Now the writer knows to add the place."
+     },
+     {
+      "t": "I don’t like it.",
+      "ok": false,
+      "why": "That doesn’t say what to fix."
+     },
+     {
+      "t": "It’s good.",
+      "ok": false,
+      "why": "That’s kind, but which part is good, and why?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What’s strong and what’s next",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What’s strong and what’s next",
+   "items": [
+    "I named my strongest scene and sentence.",
+    "I named a scene that needs work.",
+    "I told why it needs work."
+   ],
+   "next": "Next week, you’ll hunt for small mistakes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.1",
+    "title": "What I added"
+   },
+   {
+    "lid": "12.2",
+    "title": "What I cut and what I moved"
+   },
+   {
+    "lid": "12.3",
+    "title": "My three swaps"
+   }
+  ],
+  "carryTitle": "Your changes so far"
  }
 }

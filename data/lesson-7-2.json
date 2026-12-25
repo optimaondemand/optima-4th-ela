@@ -1,308 +1,444 @@
 {
-  "dol": {
-    "a": {
-      "raw": "oh im so happy to be here she cried",
-      "fixed": "<strong>“Oh,</strong> <strong>I’m</strong> so happy to be <strong>here!”</strong> she <strong>cried.</strong>",
-      "why": "Opening quotation mark, a capital on Oh with a comma after it, a capital I and an apostrophe in I’m, the exclamation point inside the closing quotation mark, and a period after the dialogue tag."
-    },
-    "b": {
-      "raw": "oh im going to love it here anne whispered",
-      "fixed": "<strong>“Oh,</strong> <strong>I’m</strong> going to love it <strong>here!”</strong> <strong>Anne</strong> <strong>whispered.</strong>",
-      "why": "Same pattern as the model: quotation marks around her words, Oh followed by a comma, a capital I and an apostrophe in I’m, the exclamation point inside the quotation marks. One thing more: Anne is a name, so it takes a capital even in the middle of the sentence."
-    }
+ "dol": {
+  "a": {
+   "raw": "oh im so happy to be here she cried",
+   "fixed": "<strong>“Oh,</strong> <strong>I’m</strong> so happy to be <strong>here!”</strong> she <strong>cried.</strong>",
+   "why": "Opening quotation mark, a capital on Oh with a comma after it, a capital I and an apostrophe in I’m, the exclamation point inside the closing quotation mark, and a period after the dialogue tag."
   },
-  "scholar": {
-    "journal-q1": "… and say what Matthew decides to do about it, and what that choice tells you about him.",
-    "journal-q2": "… then pick the one detail that tells you the most about who Anne is, and explain why.",
-    "journal-q3": "… quote her new name exactly, and say what the plain name, the Avenue, leaves out."
+  "b": {
+   "raw": "oh im going to love it here anne whispered",
+   "fixed": "<strong>“Oh,</strong> <strong>I’m</strong> going to love it <strong>here!”</strong> <strong>Anne</strong> <strong>whispered.</strong>",
+   "why": "Same pattern as the model: quotation marks around her words, Oh followed by a comma, a capital I and an apostrophe in I’m, the exclamation point inside the quotation marks. One thing more: Anne is a name, so it takes a capital even in the middle of the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and say what Matthew decides to do about it, and what that choice tells you about him.",
+  "journal-q2": "… then pick the one detail that tells you the most about who Anne is, and explain why.",
+  "journal-q3": "… quote her new name exactly, and say what the plain name, the Avenue, leaves out."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
   },
-  "flags": {
-    "journal-q1": {
-      "quote": false,
-      "count": 2
-    },
-    "journal-q2": {
-      "quote": false,
-      "count": 3
-    },
-    "journal-q3": {
-      "quote": true,
-      "count": 0
-    }
+  "journal-q2": {
+   "quote": false,
+   "count": 3
   },
-  "miss": {
-    "match": {
-      "placid": "Placid is not a person or a happy feeling. Think of a pond with no ripples on it at all.",
-      "imagine": "Imagine is something you do, so its meaning should start with “to.”",
-      "companion": "Hidden inside companion is an old word for bread: the person who shares your bread. Look for a person.",
-      "delight": "Delight is a feeling, and a big one. Look for the meaning about joy."
-    }
-  },
-  "writingFocus": "Voice",
-  "connector": "It’s Matthew here. Yesterday Mrs. Rachel sat at her window wondering where I was off to in my good suit. Well, now you’ll find out. I drove to Bright River to fetch a boy. I’ll let the chapter tell you the rest. Listen closely to who does the talking on the way home. It wasn’t me.",
-  "media": {
-    "welcome": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-welcome",
-      "label": "Matthew’s welcome"
-    },
-    "wgrd": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-wgrd",
-      "label": "Matthew · about today’s reading move"
-    },
-    "dol": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-dol",
-      "label": "Matthew · about today’s sentence"
-    },
-    "guide1": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-guide1",
-      "label": "Matthew · before the word work"
-    },
-    "morphology": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-morphology",
-      "label": "Matthew · about the word parts"
-    },
-    "vocabulary": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-vocabulary",
-      "label": "Matthew · about today’s words"
-    },
-    "grammar": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-grammar",
-      "label": "Matthew · about today’s grammar"
-    },
-    "spelling": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-spelling",
-      "label": "Matthew · about today’s spelling"
-    },
-    "guide2": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-guide2",
-      "label": "Matthew · before you open the book"
-    },
-    "read": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-read",
-      "label": "Matthew · before you read"
-    },
-    "guide3": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-guide3",
-      "label": "Matthew · before you write"
-    },
-    "chapter": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-chapter",
-      "label": "Matthew · about the questions"
-    },
-    "wordconn": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-wordconn",
-      "label": "Matthew · how it connects"
-    },
-    "workshop": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-workshop",
-      "label": "Matthew · about today’s writing"
-    },
-    "rwm": {
-      "kind": "audio",
-      "path": "guide/matthew/g4ela-7-2-rwm",
-      "label": "Matthew · about Read like a Writer"
-    }
-  },
-  "transcripts": {
-    "welcome": "Hello, it’s Matthew Cuthbert. Today I’ll be guiding you through your lesson. I’m not much of a talker, so I’ll keep it short. Today’s question is about voice, what makes a person sound like themselves and nobody else. I met someone once who sounded like nobody I’d ever heard. By the end of this lesson, you’ll be able to say what made her voice her own.",
-    "wgrd": "Now, here’s a thing I’ve noticed. When a story gets told about me, the teller knows things I never said out loud. That’s the narrator. Then there’s what I’m thinking, sitting on that buggy seat. That’s me. Keep the two apart today. When a plain old road starts sounding beautiful, ask yourself who’s doing the seeing. The narrator, or somebody else?",
-    "dol": "Marilla’s the one for rules, but I’ll do my best. The sentence you’re fixing is somebody talking, and excited about it. There’s a little word at the front that wants a pause after it. There’s a word squeezed short that’s lost its mark. And the talking itself wants something around it, both ends. Look at the one that’s done right first. It shows you every piece.",
-    "guide1": "Well now, words. I’m a farmer, not a scholar, but I know a good tool when I see one, and these word parts are tools. Two of them mean with, or together. I’ve been thinking about that word, together, more than usual lately. You’ll see why when you read. For now, work through these the way you’d work a field. One row at a time.",
-    "morphology": "Here’s something I didn’t know till lately. That word, companion. It comes from an old word for bread. A companion was somebody you shared your bread with. I like that. Sitting beside someone on a long drive is a bit like sharing bread, I suppose. Match up the parts, and notice how each one carries its own little piece of the meaning.",
-    "vocabulary": "Four words today, and you met every one of them yesterday. Placid. That was me, mostly, before this week. Imagine. That was never me, not much. Companion, and delight. Well, I’ll let you work out who those belong to. Match each one to its meaning. If one gives you trouble, don’t fret. Say it out loud, slowly, and it often comes back.",
-    "grammar": "Some words don’t do what you’d expect. You’d think one child, two childs. But no. They change on the inside instead. We had a bit of that at Green Gables this week, if I’m honest. Somebody arrived who wasn’t what we’d planned for. Look through the sentence and find every word that won’t follow the ordinary rule. There’s more than one.",
-    "spelling": "Marilla’s a great one for doing things properly, and she’d want these spelled right. Here’s how I’d go about it. Say the word as more than one, and listen. If your mouth needs an extra bit at the end, or a y at the end has to change its ways, that’s one to tap. The plain ones just add their letter and carry on.",
-    "guide2": "I’ll not tell you what happened at the station. That’s yours to read. But I’ll say this much. I drove eight miles there expecting one thing, and eight miles home with something quite different beside me. Listen to what she does with every plain thing we passed, the road, the pond, the trees. I’ve never looked at that road the same way since.",
-    "read": "Take your time with this chapter. It’s a long drive, and most of it is talk. As you go, keep a count of how many things get given a brand new name. I lost count myself, somewhere past the pond. And when you reach the end, sit still a moment before you go on. Ask yourself what somebody who names everything might be hoping for.",
-    "guide3": "Well, now you’ve read it. I went for a boy and came home with Anne, and I’d not change it. I didn’t say much on that drive. But I think you know me a little now anyway, just from what I did. That’s worth thinking on as you answer. You can know a person by what they do, not only by what they say.",
-    "chapter": "These questions look simple enough. But here’s the one underneath them. Was Anne as happy as she sounded? She talked and talked, and named everything she saw. But think back to what she told me first, at the station, about that cherry tree. When you describe her, don’t stop at her hair and her hat. Think on what she was afraid of.",
-    "wordconn": "Your grammar answer’s saved already, so here’s how I’d join it up. All week you’ve been looking at words that don’t follow the ordinary rule. Well, the ordinary plan at Green Gables was a boy. A boy to help me with the farm. And what was waiting for me at the station was Anne. Some things are worth the rule being broken.",
-    "workshop": "Well now. A name, a want, and a fear. I never got the name out of that child, she had too much else to say. The want I had before we passed the pond: Green Gables. The fear she didn’t say. I reckon it was being sent back. I didn’t say mine either, and mine was the same one from the other side. Give your kid all three, and make the fear a real one."
-  },
-  "notes": {
-    "wgrd": "Follow one character and notice what they can’t see. A character can be sure about something that the narrator shows is not true.",
-    "vocab": [
-      [
-        "placid",
-        "calm and peaceful, without strong feeling or movement"
-      ],
-      [
-        "imagine",
-        "to make a picture in your mind of something that isn't in front of you"
-      ],
-      [
-        "companion",
-        "someone you spend time with, a friend or partner"
-      ],
-      [
-        "delight",
-        "a feeling of great pleasure or joy"
-      ]
-    ],
-    "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
-    "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
-    "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+  "journal-q3": {
+   "quote": true,
+   "count": 0
+  }
+ },
+ "miss": {
+  "match": {
+   "placid": "Placid is not a person or a happy feeling. Think of a pond with no ripples on it at all.",
+   "imagine": "Imagine is something you do, so its meaning should start with “to.”",
+   "companion": "Hidden inside companion is an old word for bread: the person who shares your bread. Look for a person.",
+   "delight": "Delight is a feeling, and a big one. Look for the meaning about joy."
+  }
+ },
+ "writingFocus": "Voice",
+ "connector": "It’s Matthew here. Yesterday Mrs. Rachel sat at her window wondering where I was off to in my good suit. Well, now you’ll find out. I drove to Bright River to fetch a boy. I’ll let the chapter tell you the rest. Listen closely to who does the talking on the way home. It wasn’t me.",
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-welcome",
+   "label": "Matthew’s welcome"
   },
   "wgrd": {
-    "catcher": {
-      "title": "Riding along with Matthew",
-      "intro": "Sort what you read: is it Matthew thinking and worrying, or the narrator telling you what happened?",
-      "layout": "row",
-      "fields": [
-        {
-          "label": "Matthew thinks or worries…",
-          "hint": "He is afraid of…",
-          "rows": 3
-        },
-        {
-          "label": "The narrator tells us straight…",
-          "hint": "At the station there was…",
-          "rows": 3
-        }
-      ],
-      "end": {
-        "label": "The gap: Matthew is sure of one thing, but the story shows another",
-        "hint": "Matthew is sure ___, but the story shows ___"
-      }
-    },
-    "useAt": [
-      "journal-q1"
-    ]
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-wgrd",
+   "label": "Matthew · about today’s reading move"
   },
-  "counters": {
-    "journal-q1": 16,
-    "journal-q2": 24,
-    "journal-q3": 16
+  "dol": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-dol",
+   "label": "Matthew · about today’s sentence"
   },
-  "navFixes": true,
-  "todo": [
-    {
-      "find": "What Good Readers",
-      "steps": [
-        "Read the tip and the three lenses.",
-        "Tap the lens you will use today.",
-        "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
-      ]
-    },
-    {
-      "find": "Daily Oral",
-      "steps": [
-        "Tap each yellow part of the first sentence to see why it is correct.",
-        "Pick Sentence A or Sentence B.",
-        "Type it the right way in the box, then tap Check My Work."
-      ]
-    },
-    {
-      "find": "Poetry",
-      "steps": [
-        "Read the poem out loud.",
-        "Read the Think About It question.",
-        "Think of your answer. Nothing to write here."
-      ]
-    },
-    {
-      "find": "Morphology",
-      "steps": [
-        "Read what con- and com- mean.",
-        "Tap a word part, then tap its meaning.",
-        "Match them all."
-      ]
-    },
-    {
-      "find": "Vocabulary",
-      "steps": [
-        "Tap a word, then tap its meaning.",
-        "Match all four words."
-      ]
-    },
-    {
-      "find": "Grammar",
-      "steps": [
-        "Read the sentence about Chapter 2.",
-        "Tap every irregular plural. There is more than one.",
-        "In the box, write one you tapped and its singular form."
-      ]
-    },
-    {
-      "find": "Spelling",
-      "steps": [
-        "Read the sentence about Chapter 2.",
-        "Tap every plural that needed more than a plain -s.",
-        "In the box, explain the rule for one you tapped."
-      ]
-    },
-    {
-      "find": "^\\s*\\S*\\s*Read:",
-      "steps": [
-        "Read the Pause & Think questions first.",
-        "Open your book and read Chapter 2.",
-        "Stop at each question and think of your answer.",
-        "As you read, fill in the Riding along with Matthew boxes.",
-        "After you read, do the Growing-Up Watch at the end of this tab."
-      ]
-    },
-    {
-      "find": "Chapter Thinking",
-      "steps": [
-        "Pick Explorer or Scholar.",
-        "Answer all three questions in full sentences.",
-        "Use a detail from the book in every answer. The hint under each question helps.",
-        "Last, write one or two sentences about your reading lens."
-      ]
-    },
-    {
-      "find": "Writer.s Workshop",
-      "steps": [
-        "Read Today's focus. Then read how Sam made a character card.",
-        "Make your own character card: a name, one thing your kid wants, and one thing your kid is afraid of.",
-        "Type it in the box.",
-        "Tap Copy today's writing and paste it into your own document."
-      ]
-    }
-  ],
-  "lens": true,
-  "virtue": {
-    "kind": "sort",
-    "title": "Imagination or not?",
-    "yes": "Imagination",
-    "no": "Not this time",
-    "intro": "Imagination is the gift of making the world bigger with your words and your eyes. Read each moment from Chapter 2. Tap Imagination or Not this time.",
-    "items": [
-      {
-        "t": "Anne decides the Avenue should be called the White Way of Delight.",
-        "ok": true,
-        "why": "She gives a plain road a name that makes it magical."
-      },
-      {
-        "t": "Matthew is too shy to tell the girl at the station that there has been a mistake.",
-        "ok": false,
-        "why": "That is Matthew being shy, not imagination."
-      },
-      {
-        "t": "Anne says that if no one had come, she would have climbed the big wild cherry tree and stayed there all night.",
-        "ok": true,
-        "why": "She turned a scary night into an adventure in her head."
-      },
-      {
-        "t": "The stationmaster tells Matthew that a girl is waiting outside.",
-        "ok": false,
-        "why": "That is just news. Nobody is imagining anything."
-      }
-    ],
-    "name": "imagination"
+  "guide1": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-guide1",
+   "label": "Matthew · before the word work"
+  },
+  "morphology": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-morphology",
+   "label": "Matthew · about the word parts"
+  },
+  "vocabulary": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-vocabulary",
+   "label": "Matthew · about today’s words"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-grammar",
+   "label": "Matthew · about today’s grammar"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-spelling",
+   "label": "Matthew · about today’s spelling"
+  },
+  "guide2": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-guide2",
+   "label": "Matthew · before you open the book"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-read",
+   "label": "Matthew · before you read"
+  },
+  "guide3": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-guide3",
+   "label": "Matthew · before you write"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-chapter",
+   "label": "Matthew · about the questions"
+  },
+  "wordconn": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-wordconn",
+   "label": "Matthew · how it connects"
+  },
+  "workshop": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-workshop",
+   "label": "Matthew · about today’s writing"
+  },
+  "rwm": {
+   "kind": "audio",
+   "path": "guide/matthew/g4ela-7-2-rwm",
+   "label": "Matthew · about Read like a Writer"
   }
+ },
+ "transcripts": {
+  "welcome": "Hello, it’s Matthew Cuthbert. Today I’ll be guiding you through your lesson. I’m not much of a talker, so I’ll keep it short. Today’s question is about voice, what makes a person sound like themselves and nobody else. I met someone once who sounded like nobody I’d ever heard. By the end of this lesson, you’ll be able to say what made her voice her own.",
+  "wgrd": "Now, here’s a thing I’ve noticed. When a story gets told about me, the teller knows things I never said out loud. That’s the narrator. Then there’s what I’m thinking, sitting on that buggy seat. That’s me. Keep the two apart today. When a plain old road starts sounding beautiful, ask yourself who’s doing the seeing. The narrator, or somebody else?",
+  "dol": "Marilla’s the one for rules, but I’ll do my best. The sentence you’re fixing is somebody talking, and excited about it. There’s a little word at the front that wants a pause after it. There’s a word squeezed short that’s lost its mark. And the talking itself wants something around it, both ends. Look at the one that’s done right first. It shows you every piece.",
+  "guide1": "Well now, words. I’m a farmer, not a scholar, but I know a good tool when I see one, and these word parts are tools. Two of them mean with, or together. I’ve been thinking about that word, together, more than usual lately. You’ll see why when you read. For now, work through these the way you’d work a field. One row at a time.",
+  "morphology": "Here’s something I didn’t know till lately. That word, companion. It comes from an old word for bread. A companion was somebody you shared your bread with. I like that. Sitting beside someone on a long drive is a bit like sharing bread, I suppose. Match up the parts, and notice how each one carries its own little piece of the meaning.",
+  "vocabulary": "Four words today, and you met every one of them yesterday. Placid. That was me, mostly, before this week. Imagine. That was never me, not much. Companion, and delight. Well, I’ll let you work out who those belong to. Match each one to its meaning. If one gives you trouble, don’t fret. Say it out loud, slowly, and it often comes back.",
+  "grammar": "Some words don’t do what you’d expect. You’d think one child, two childs. But no. They change on the inside instead. We had a bit of that at Green Gables this week, if I’m honest. Somebody arrived who wasn’t what we’d planned for. Look through the sentence and find every word that won’t follow the ordinary rule. There’s more than one.",
+  "spelling": "Marilla’s a great one for doing things properly, and she’d want these spelled right. Here’s how I’d go about it. Say the word as more than one, and listen. If your mouth needs an extra bit at the end, or a y at the end has to change its ways, that’s one to tap. The plain ones just add their letter and carry on.",
+  "guide2": "I’ll not tell you what happened at the station. That’s yours to read. But I’ll say this much. I drove eight miles there expecting one thing, and eight miles home with something quite different beside me. Listen to what she does with every plain thing we passed, the road, the pond, the trees. I’ve never looked at that road the same way since.",
+  "read": "Take your time with this chapter. It’s a long drive, and most of it is talk. As you go, keep a count of how many things get given a brand new name. I lost count myself, somewhere past the pond. And when you reach the end, sit still a moment before you go on. Ask yourself what somebody who names everything might be hoping for.",
+  "guide3": "Well, now you’ve read it. I went for a boy and came home with Anne, and I’d not change it. I didn’t say much on that drive. But I think you know me a little now anyway, just from what I did. That’s worth thinking on as you answer. You can know a person by what they do, not only by what they say.",
+  "chapter": "These questions look simple enough. But here’s the one underneath them. Was Anne as happy as she sounded? She talked and talked, and named everything she saw. But think back to what she told me first, at the station, about that cherry tree. When you describe her, don’t stop at her hair and her hat. Think on what she was afraid of.",
+  "wordconn": "Your grammar answer’s saved already, so here’s how I’d join it up. All week you’ve been looking at words that don’t follow the ordinary rule. Well, the ordinary plan at Green Gables was a boy. A boy to help me with the farm. And what was waiting for me at the station was Anne. Some things are worth the rule being broken.",
+  "workshop": "Well now. A name, a want, and a fear. I never got the name out of that child, she had too much else to say. The want I had before we passed the pond: Green Gables. The fear she didn’t say. I reckon it was being sent back. I didn’t say mine either, and mine was the same one from the other side. Give your kid all three, and make the fear a real one."
+ },
+ "notes": {
+  "wgrd": "Follow one character and notice what they can’t see. A character can be sure about something that the narrator shows is not true.",
+  "vocab": [
+   [
+    "placid",
+    "calm and peaceful, without strong feeling or movement"
+   ],
+   [
+    "imagine",
+    "to make a picture in your mind of something that isn't in front of you"
+   ],
+   [
+    "companion",
+    "someone you spend time with, a friend or partner"
+   ],
+   [
+    "delight",
+    "a feeling of great pleasure or joy"
+   ]
+  ],
+  "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
+  "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
+  "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Riding along with Matthew",
+   "intro": "Sort what you read: is it Matthew thinking and worrying, or the narrator telling you what happened?",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "Matthew thinks or worries…",
+     "hint": "He is afraid of…",
+     "rows": 3
+    },
+    {
+     "label": "The narrator tells us straight…",
+     "hint": "At the station there was…",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "The gap: Matthew is sure of one thing, but the story shows another",
+    "hint": "Matthew is sure ___, but the story shows ___"
+   }
+  },
+  "useAt": [
+   "journal-q1"
+  ]
+ },
+ "counters": {
+  "journal-q1": 16,
+  "journal-q2": 24,
+  "journal-q3": 16
+ },
+ "navFixes": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the three lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Poetry",
+   "steps": [
+    "Read the poem out loud.",
+    "Read the Think About It question.",
+    "Think of your answer. Nothing to write here."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what con- and com- mean.",
+    "Tap a word part, then tap its meaning.",
+    "Match them all."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning.",
+    "Match all four words."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the sentence about Chapter 2.",
+    "Tap every irregular plural. There is more than one.",
+    "In the box, write one you tapped and its singular form."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence about Chapter 2.",
+    "Tap every plural that needed more than a plain -s.",
+    "In the box, explain the rule for one you tapped."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 2.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Riding along with Matthew boxes.",
+    "After you read, do the Growing-Up Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write about your kid in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
+   ]
+  }
+ ],
+ "lens": true,
+ "virtue": {
+  "kind": "sort",
+  "title": "Imagination or not?",
+  "yes": "Imagination",
+  "no": "Not this time",
+  "intro": "Imagination is the gift of making the world bigger with your words and your eyes. Read each moment from Chapter 2. Tap Imagination or Not this time.",
+  "items": [
+   {
+    "t": "Anne decides the Avenue should be called the White Way of Delight.",
+    "ok": true,
+    "why": "She gives a plain road a name that makes it magical."
+   },
+   {
+    "t": "Matthew is too shy to tell the girl at the station that there has been a mistake.",
+    "ok": false,
+    "why": "That is Matthew being shy, not imagination."
+   },
+   {
+    "t": "Anne says that if no one had come, she would have climbed the big wild cherry tree and stayed there all night.",
+    "ok": true,
+    "why": "She turned a scary night into an adventure in her head."
+   },
+   {
+    "t": "The stationmaster tells Matthew that a girl is waiting outside.",
+    "ok": false,
+    "why": "That is just news. Nobody is imagining anything."
+   }
+  ],
+  "name": "imagination"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes a character card",
+   "doc": "Name: Mateo Hernandez, 10\nWants: to be happy\nAfraid of: failing",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Mateo. He’s the kid in my story."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. Most folks want to be happy. What does he want this week?",
+     "find": "to be happy"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He wants to make the soccer team.",
+     "find": "to be happy",
+     "text": "to make the soccer team"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I’ll fix his fear, too. He’s afraid of looking silly in front of Diego, his best friend.",
+     "find": "failing",
+     "text": "looking silly in front of Diego, his best friend"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I want him to have a habit. He ties and unties his cleats when he’s nervous.",
+     "find": "his best friend",
+     "text": "\nOdd detail: ties and unties his cleats when he’s nervous"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’d know that boy if I saw him now. A small thing like that tells you a good deal.",
+     "find": "ties and unties his cleats"
+    }
+   ],
+   "end": "Now it’s your turn. Start with a name.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you decide first?",
+    "opts": [
+     {
+      "t": "The name",
+      "reply": "Say it out loud. Does it sound like your kid?"
+     },
+     {
+      "t": "The want",
+      "reply": "Good. Pick something you could take a picture of."
+     },
+     {
+      "t": "The fear",
+      "reply": "Smart. Who’s watching when it happens? Put that person in."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think about yesterday. What did you want? Give your kid something like that."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which want is the clearest?",
+    "opts": [
+     {
+      "t": "Lila wants the red bike in the shop window.",
+      "ok": true,
+      "why": "Yes! You could walk up to that window and point at it."
+     },
+     {
+      "t": "Lila wants to have fun.",
+      "ok": false,
+      "why": "Fun could be anything. What does she want to do or have?"
+     },
+     {
+      "t": "Lila wants things to be better.",
+      "ok": false,
+      "why": "Which things? That one’s hard to picture."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My character card",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My character card",
+   "items": [
+    "My kid has a name.",
+    "I named one thing my kid wants.",
+    "I named one thing my kid is afraid of."
+   ],
+   "next": "Next time, you’ll find the words your kid would use.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "My story idea"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
+ }
 }

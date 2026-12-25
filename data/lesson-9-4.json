@@ -173,5 +173,139 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam lists his scenes",
+   "doc": "Scene 1: Mateo gets ready and goes to the field and sees everyone and trips.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m turning my map into scenes. I put a lot in this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve used up your whole story, and it’s only Scene 1. Where are we when it starts?",
+     "find": "goes to the field and sees everyone and trips"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "At home. Mom yells, and Mateo can’t get his cleat on.",
+     "find": "Mateo gets ready and goes to the field and sees everyone and trips.",
+     "text": "At home. Mom yells, and Mateo can’t get his cleat on."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Scenes 2 and 3 come from the middle of my map.",
+     "find": "his cleat on.",
+     "text": "\nScene 2: At the field. Twenty boys. Diego says, “You came.”\nScene 3: Sprints. Mateo trips and thinks about leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Scene 4 is what he does about it. Scene 5 is the end.",
+     "find": "thinks about leaving.",
+     "text": "\nScene 4: Penalty kicks. Mateo gets up and lines up first.\nScene 5: Walking off the field with the list."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One place, one thing. I could draw a picture of every line. That’s a good test.",
+     "find": "Mateo gets up and lines up first"
+    }
+   ],
+   "end": "Now it’s your turn. Write one line for each scene.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you make your list?",
+    "opts": [
+     {
+      "t": "Follow my map",
+      "reply": "Good. The beginning is Scene 1, and the end is Scene 5."
+     },
+     {
+      "t": "Draw it first",
+      "reply": "I do that. Make five little boxes, with one picture in each."
+     },
+     {
+      "t": "Start with the worst moment",
+      "reply": "Smart. That’s Scene 3. Then work out both ways."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Get out your map from last time. Copy the beginning, and call it Scene 1."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a single scene?",
+    "opts": [
+     {
+      "t": "In the kitchen, the wolf knocks and the third pig stays quiet.",
+      "ok": true,
+      "why": "Yes! We’re in one place, and one thing happens."
+     },
+     {
+      "t": "The pigs leave home, build houses and beat the wolf.",
+      "ok": false,
+      "why": "That’s the whole story in one line. Pick one part."
+     },
+     {
+      "t": "The pig is smart.",
+      "ok": false,
+      "why": "That tells about the pig. Where is he, and what happens?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My five scenes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My five scenes",
+   "items": [
+    "I have five scenes.",
+    "Each scene is one place and one thing that happens.",
+    "My scenes match my map."
+   ],
+   "next": "Next week, you’ll write your first sentence!",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "9.3",
+    "title": "My story map"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

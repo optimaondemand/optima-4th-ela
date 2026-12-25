@@ -223,5 +223,149 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes Scene 4",
+   "doc": "His knee was bleeding a litle he walked back to the line. He was the first one their.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from Scene 4. I know there are mistakes in here."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Little has two t’s in the middle. I looked it up.",
+     "find": "litle",
+     "text": "little"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I ran right past the end of a sentence there. Where should I have stopped?",
+     "find": "little he"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After little. So that’s two sentences.",
+     "find": "little he",
+     "text": "little. He"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And this last one. Does the line belong to them, or is it a place?",
+     "find": "their"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s a place. So it’s there, like here with a t.",
+     "find": "one their",
+     "text": "one there"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three in two lines. My first drafts look just like that, if it helps.",
+     "find": "the first one there"
+    }
+   ],
+   "end": "Now it’s your turn. Go slowly.",
+   "ask": {
+    "who": "writer",
+    "q": "Which one trips you up?",
+    "opts": [
+     {
+      "t": "Words that sound alike",
+      "reply": "Me too. Say what the word means. Then pick."
+     },
+     {
+      "t": "Spelling",
+      "reply": "Good to know. Underline any word you aren’t sure of, and look it up."
+     },
+     {
+      "t": "Run-ons",
+      "reply": "Read it out loud. If you run out of air, it’s probably two sentences."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Search your story for to, there and your. Check each one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The hare fell asleep the tortoise kept walking. How would you fix it?",
+    "opts": [
+     {
+      "t": "The hare fell asleep. The tortoise kept walking.",
+      "ok": true,
+      "why": "Yes! It’s two complete sentences now."
+     },
+     {
+      "t": "The hare fell asleep, the tortoise kept walking.",
+      "ok": false,
+      "why": "A comma isn’t strong enough to hold two sentences by itself."
+     },
+     {
+      "t": "The hare. Fell asleep the tortoise kept walking.",
+      "ok": false,
+      "why": "The stop is in the wrong place. Who fell asleep?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My run-on and my word fix",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My run-on and my word fix",
+   "items": [
+    "I split one run-on into two sentences.",
+    "I fixed one word.",
+    "I looked up a word I wasn’t sure of."
+   ],
+   "next": "Next time, you’ll use your ears.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "13.1",
+    "title": "Three things I fixed"
+   },
+   {
+    "lid": "13.2",
+    "title": "One line of talking I fixed"
+   }
+  ],
+  "carryTitle": "Your fixes so far"
  }
 }

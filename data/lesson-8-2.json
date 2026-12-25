@@ -189,5 +189,142 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes what Mateo thinks at night",
+   "doc": "Mateo was in bed. He was worried about tryouts.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s the night before tryouts, and Mateo’s by himself."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Worried how? People don’t think the word worried. What goes through his head?",
+     "find": "worried about tryouts"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’s doing math. Twenty kids. Fifteen spots. Five kids going home.",
+     "find": "He was worried about tryouts.",
+     "text": "Twenty kids trying out. Fifteen spots. Five kids going home."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Here’s what he told Diego. It’s no big deal.",
+     "find": "going home.",
+     "text": " Outside, he’d told Diego, “It’s no big deal.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And here’s what he really thinks.",
+     "find": "no big deal.”",
+     "text": " Inside, he was already one of the five."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He says one thing and thinks another. Most people do, if you ask me, and few will admit it.",
+     "find": "Inside, he was already one of the five."
+    }
+   ],
+   "end": "Now it’s your turn. Put your kid somewhere quiet.",
+   "ask": {
+    "who": "writer",
+    "q": "Where is your kid all alone?",
+    "opts": [
+     {
+      "t": "In bed",
+      "reply": "Good. It’s dark, and there’s nothing to do but think."
+     },
+     {
+      "t": "On the way home",
+      "reply": "Nice. Let your kid look out a window or kick a rock."
+     },
+     {
+      "t": "In a hiding place",
+      "reply": "Ooh. What made your kid go there?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Where do you go when you want to think? Put your kid there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Goldilocks tells her mother, “I went for a walk.” Which one is her inside thought?",
+    "opts": [
+     {
+      "t": "Please don’t ask about the chair.",
+      "ok": true,
+      "why": "Yes! She’d never say it, but she’s thinking it."
+     },
+     {
+      "t": "“I went for a walk.”",
+      "ok": false,
+      "why": "That’s what she says out loud. What’s she hiding?"
+     },
+     {
+      "t": "Her mother was making soup.",
+      "ok": false,
+      "why": "That tells what her mother is doing. What’s in Goldilocks’s head?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s secret thoughts",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s secret thoughts",
+   "items": [
+    "My kid is alone.",
+    "I told a wish or a worry.",
+    "I used words my kid would think."
+   ],
+   "next": "Next time, you’ll decide what happened to your kid before the story starts.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "8.1",
+    "title": "A feeling I can see"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

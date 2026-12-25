@@ -2329,6 +2329,136 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam sorts his walls",
+   "doc": "Main wall: Mateo is scared of looking silly.\nSmaller wall: Mateo is nervous.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I need two walls. This is what I have."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those sound like the same wall twice. Could the small one be a rule or a person?",
+     "find": "Mateo is nervous."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A rule! Tryouts are one day only. Coach doesn’t give second chances.",
+     "find": "Mateo is nervous.",
+     "text": "Tryouts are one day only, and Coach doesn’t give second chances."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll say what kind each one is. The main wall is a fear, and the smaller wall is a rule.",
+     "find": "second chances.",
+     "text": "\nMy main wall is a fear, and my smaller wall is a rule."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh dear. Now if he walks away, that’s the end of it for a whole year.",
+     "find": "one day only"
+    }
+   ],
+   "end": "Now it’s your turn. Pick your main wall first.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind is your main wall?",
+    "opts": [
+     {
+      "t": "A person",
+      "reply": "Check it. Is it really the person, or is your kid afraid of something?"
+     },
+     {
+      "t": "A rule",
+      "reply": "Good. Then try a fear for your smaller wall."
+     },
+     {
+      "t": "A fear",
+      "reply": "Same as mine. Then try a rule or a person for the smaller one."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at what you wrote last time. Did a person stop your kid, or did your kid stop?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack wants to climb the beanstalk, but his mother won’t let him. What kind of wall is his mother?",
+    "opts": [
+     {
+      "t": "A person",
+      "ok": true,
+      "why": "Yes! She’s someone who tries to stop him."
+     },
+     {
+      "t": "A fear",
+      "ok": false,
+      "why": "A fear would be inside Jack. This one is standing in the kitchen."
+     },
+     {
+      "t": "It isn’t a wall",
+      "ok": false,
+      "why": "It is, because it gets in the way of what he wants."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My two walls",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My two walls",
+   "items": [
+    "I named my main wall and its kind.",
+    "I named a smaller wall.",
+    "My two walls are different kinds."
+   ],
+   "next": "Next time, you’ll map your whole story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "9.1",
+    "title": "My kid’s want and wall"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }
 </script>
@@ -3051,58 +3181,49 @@ To an admiring bog!</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Conflict</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Walls come in three kinds: a person (someone who blocks them), a rule (something they aren’t allowed to do), or a fear (something inside them). Most good stories have one main wall and a second, smaller one.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> In Chapter 12, Anne wants Diana for a bosom friend, and the wall is her own fear that Diana won’t like her. A fear counts as a wall.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam sorts his walls.</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;"><b>Main wall — a fear:</b> Mateo is scared of looking stupid in front of Diego.</p><p style="margin:0 0 6px 0;"><b>Smaller wall — a rule:</b> Tryouts are one day only. Coach doesn’t do second chances.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The rule makes the fear worse. If Mateo walks off, that’s it for the year. Two walls, and one presses on the other.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>name the main wall and one smaller wall</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Use two different kinds. For example: Nell is afraid of the dark. That’s a fear. And the lamp has to be out by eight. That’s a rule. The rule makes the fear so much worse!</p></div>
+        <p class="g4w-arc-k">This week: plan what happens</p><ol class="g4w-arc"><li class="done">Want and wall</li><li class="now">Kinds of walls</li><li>Story map</li><li>Five scenes</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam sorts his walls</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: name the kind of wall</h3>
+      <p class="g4w-ww-say">Is it a person, a rule or a fear? Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Look at the three kinds</h3>
+      <p class="g4w-ww-say">Read the chart. Which one sounds like your kid’s wall?</p>
       <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Wall sorter</div>
         <p style="font-size:15px;">Pick your main wall. Then find a smaller one of a different kind.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Kind</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">What it looks like</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Sam’s</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Person</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">someone who blocks, teases, or competes</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">(Diego is a friend, not a wall)</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Rule</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">something they can’t do, or must do</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">one day, no second chances</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Fear</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">something inside them</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">looking stupid in front of Diego</td></tr></table>
+        <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Kind</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">What it looks like</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Sam’s</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Person</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">someone who blocks, teases, or competes</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">(Diego is a friend, not a wall)</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Rule</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">something they can’t do, or must do</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">one day, no second chances</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Fear</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">something inside them</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">looking stupid in front of Diego</td></tr></table></div>
         <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Main wall (person / rule / fear): ____. Smaller wall: ____.</div>
         </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Your turn: name your two walls</h3>
+      <p class="g4w-ww-say">Tell what kind each wall is. Then say exactly what it is.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Name the kind of wall your kid faces — a person, a rule, or a fear — and say exactly what it is. Then add one smaller wall of a different kind. 2–3 sentences.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My kid&#x27;s main wall is a [person / rule / fear]: ___. A smaller wall is ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">[Kid]’s biggest problem is a [person / rule / fear]: ___.</li>
 <li style="margin-bottom:4px;">On top of that, ___.</li>
 <li style="margin-bottom:4px;">The rule was simple: ___.</li>
 <li style="margin-bottom:4px;">Nobody was stopping [kid] except ___.</li>
         </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      </details>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 9, Day 2.</strong> Still planning. Nothing to draft yet.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Name the kind of wall your kid faces — a person, a rule, or a fear — and say exactly what it is. Then add one smaller wall of a different kind. 2–3 sentences.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My kid&#x27;s main wall is a [person / rule / fear]: ___. A smaller wall is ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

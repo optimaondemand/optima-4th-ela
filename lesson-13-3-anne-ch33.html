@@ -2359,6 +2359,150 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes Scene 4",
+   "doc": "His knee was bleeding a litle he walked back to the line. He was the first one their.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from Scene 4. I know there are mistakes in here."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Little has two t’s in the middle. I looked it up.",
+     "find": "litle",
+     "text": "little"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I ran right past the end of a sentence there. Where should I have stopped?",
+     "find": "little he"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After little. So that’s two sentences.",
+     "find": "little he",
+     "text": "little. He"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And this last one. Does the line belong to them, or is it a place?",
+     "find": "their"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s a place. So it’s there, like here with a t.",
+     "find": "one their",
+     "text": "one there"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three in two lines. My first drafts look just like that, if it helps.",
+     "find": "the first one there"
+    }
+   ],
+   "end": "Now it’s your turn. Go slowly.",
+   "ask": {
+    "who": "writer",
+    "q": "Which one trips you up?",
+    "opts": [
+     {
+      "t": "Words that sound alike",
+      "reply": "Me too. Say what the word means. Then pick."
+     },
+     {
+      "t": "Spelling",
+      "reply": "Good to know. Underline any word you aren’t sure of, and look it up."
+     },
+     {
+      "t": "Run-ons",
+      "reply": "Read it out loud. If you run out of air, it’s probably two sentences."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Search your story for to, there and your. Check each one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The hare fell asleep the tortoise kept walking. How would you fix it?",
+    "opts": [
+     {
+      "t": "The hare fell asleep. The tortoise kept walking.",
+      "ok": true,
+      "why": "Yes! It’s two complete sentences now."
+     },
+     {
+      "t": "The hare fell asleep, the tortoise kept walking.",
+      "ok": false,
+      "why": "A comma isn’t strong enough to hold two sentences by itself."
+     },
+     {
+      "t": "The hare. Fell asleep the tortoise kept walking.",
+      "ok": false,
+      "why": "The stop is in the wrong place. Who fell asleep?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My run-on and my word fix",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My run-on and my word fix",
+   "items": [
+    "I split one run-on into two sentences.",
+    "I fixed one word.",
+    "I looked up a word I wasn’t sure of."
+   ],
+   "next": "Next time, you’ll use your ears.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "13.1",
+    "title": "Three things I fixed"
+   },
+   {
+    "lid": "13.2",
+    "title": "One line of talking I fixed"
+   }
+  ],
+  "carryTitle": "Your fixes so far"
  }
 }
 </script>
@@ -3034,58 +3178,43 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Usage means the right word: their / there / they’re, two / too / to, your / you’re. Spelling means looking up any word you’re not sure of. And run-ons: a sentence that should be two, split it.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 33: the hotel concert. Anne’s recitation works because every single word is right. One wrong word and the spell breaks.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam finds three things in Scene 4.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">His knee was bleeding a litle he walked back to the line. When Coach called penalty kicks, he was the first one their.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">His knee was bleeding a little. He walked back to the line. When Coach called penalty kicks, he was the first one there.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Spelling (litle → little). A run-on split into two. Usage (their → there). Three fixes in two lines, and Sam only found them because he read slowly.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: CUPS: U + S + run-ons</div>
-        <p style="font-size:15px;">Three checks per line.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Check</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Ask</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Usage</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">their / there / they’re? two / too / to? your / you’re?</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Spelling</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Would I bet on this word? If not, look it up.</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Run-on</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Could this be two sentences? Then it should be.</td></tr></table>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Run-on fixed: ____ · Usage fixed: ____ · Spelling fixed: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">I fixed [their / there / they’re] in ___.</li>
-<li style="margin-bottom:4px;">I split “___” into two sentences.</li>
-<li style="margin-bottom:4px;">I looked up ___ and it’s spelled ___.</li>
-<li style="margin-bottom:4px;">I changed ___ to ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>split a run-on and fix one word</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Some words sound alike, so you have to look. For example: Their going to the race. Say it the long way: they are going. So it should be they’re, with an apostrophe.</p></div>
+        <p class="g4w-arc-k">This week: edit your story</p><ol class="g4w-arc"><li class="done">Capitals and end marks</li><li class="done">Dialogue</li><li class="now">Words and spelling</li><li>Read aloud</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam fixes Scene 4</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: split the run-on</h3>
+      <p class="g4w-ww-say">Tap the one that’s fixed.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Fix the words in My Story</h3>
+      <p class="g4w-ww-say">Look for run-ons, misspelled words and words that sound alike.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 13, Day 3.</strong> Today: fix usage, spelling and run-ons in the draft. Read slowly. Slower than feels normal.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: show your two fixes</h3>
+      <p class="g4w-ww-say">Fix My Story first. Then write one run-on you split and one word you fixed.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Grammar and spelling pass. Find ONE run-on in your draft and split it. Find ONE usage or spelling fix. Write the corrected versions here.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Run-on fixed: ___ / Other fix: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">I fixed [their / there / they’re] in ___.</li>
+<li style="margin-bottom:4px;">I split “___” into two sentences.</li>
+<li style="margin-bottom:4px;">I looked up ___ and it’s spelled ___.</li>
+<li style="margin-bottom:4px;">I changed ___ to ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

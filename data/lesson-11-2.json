@@ -189,5 +189,145 @@
   "journal-q1": 24,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 3",
+   "doc": "First came sprints. Mateo tripped. He got up and kept going.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the worst moment. I think it goes by too fast."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve told me already that he gets up! I wanted to be scared for him first.",
+     "find": "He got up and kept going."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take that out and save it for Scene 4.",
+     "find": " He got up and kept going."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Where does he trip? Halfway down the field, in front of everyone.",
+     "find": "Mateo tripped.",
+     "text": "Halfway down the field, Mateo’s left cleat caught his right one, and he went down in front of everyone."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What he fears is people laughing. And what he wants to do is leave.",
+     "find": "in front of everyone.",
+     "text": " He lay there and thought about the gate. It was only twenty steps away. Somebody laughed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh, will he go? Don’t tell me. No, do! That’s exactly how it should feel.",
+     "find": "It was only twenty steps away."
+    }
+   ],
+   "end": "Now it’s your turn. Make it hard, and then stop.",
+   "ask": {
+    "who": "writer",
+    "q": "What makes this moment so hard?",
+    "opts": [
+     {
+      "t": "Everyone’s watching",
+      "reply": "Good. Name one person who’s looking."
+     },
+     {
+      "t": "My kid could lose something",
+      "reply": "Tell what it is, so the reader worries, too."
+     },
+     {
+      "t": "It would be easy to quit",
+      "reply": "That’s Mateo’s. Show how close the way out is."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read about your kid’s gift and problem. This is where the gift causes trouble."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack hears the giant’s footsteps. Where should the scene stop?",
+    "opts": [
+     {
+      "t": "The golden harp was right there. So was the door.",
+      "ok": true,
+      "why": "Yes! He could grab it or run, and we don’t know which."
+     },
+     {
+      "t": "Jack grabbed the harp and got away safely.",
+      "ok": false,
+      "why": "That tells us how it turns out. Stop before that."
+     },
+     {
+      "t": "Jack lived with his mother.",
+      "ok": false,
+      "why": "That doesn’t belong in the worst moment."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s hardest moment",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s hardest moment",
+   "items": [
+    "Scene 3 is in My Story.",
+    "I stopped before my kid decides.",
+    "I told what my kid wants and fears."
+   ],
+   "next": "Next time, your kid does something about it.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "10.4",
+    "title": "My kid’s gift and problem"
+   },
+   {
+    "lid": "11.1",
+    "title": "My when words"
+   }
+  ],
+  "carryTitle": "Your story plan so far"
  }
 }

@@ -2389,6 +2389,140 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tests his sentence",
+   "doc": "Recess happens outside.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I want to write about recess. This is my sentence."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Could anyone say no to that?",
+     "find": "happens outside"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not really. It just happens outside. So it’s a fact."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "What do I want? I want a longer recess. Thirty minutes instead of fifteen.",
+     "find": "Recess happens outside.",
+     "text": "Recess should be thirty minutes long instead of fifteen."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Could someone disagree? Yes. A teacher might say we’d lose reading time.",
+     "find": "instead of fifteen.",
+     "text": "\nSomeone could disagree, because we’d lose reading time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Should is a good word for this. It tells me you want something to change.",
+     "find": "should be"
+    }
+   ],
+   "end": "Now it’s your turn. Test your sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "Who might disagree with you?",
+    "opts": [
+     {
+      "t": "A grown-up",
+      "reply": "Good. What would that person say?"
+     },
+     {
+      "t": "A friend",
+      "reply": "Nice. If your friend can argue with it, it’s a claim."
+     },
+     {
+      "t": "Nobody",
+      "reply": "Then it may be a fact. Try adding should or better than."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your sentence to somebody. Ask them: do you agree?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one passes the test?",
+    "opts": [
+     {
+      "t": "Libraries should be open every night.",
+      "ok": true,
+      "why": "Yes! Some people would say it costs too much, so you can argue about it."
+     },
+     {
+      "t": "Libraries have books.",
+      "ok": false,
+      "why": "Nobody could disagree. It’s a fact."
+     },
+     {
+      "t": "Our library is on Main Street.",
+      "ok": false,
+      "why": "You can check that on a map. It’s a fact."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "A claim people can argue with",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "A claim people can argue with",
+   "items": [
+    "Someone could disagree with my claim.",
+    "It’s one clear sentence.",
+    "I can think of who might say no."
+   ],
+   "next": "Next time, you’ll choose between two claims.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "One fact and one opinion"
+   },
+   {
+    "lid": "15.2",
+    "title": "My claim"
+   }
+  ],
+  "carryTitle": "Your writing from this week"
  }
 }
 </script>
@@ -3150,57 +3284,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Evidence</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> A claim has to be something people could argue about. &ldquo;Summer has warm weather&rdquo; is a fact, and no one can argue with it. &ldquo;Summer is the best season for kids&rdquo; is a claim, because someone could disagree.</p></div>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam wrote a sentence about recess. Then he noticed nobody could argue with it, so he fixed it.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Recess happens outside.</div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Recess should be thirty minutes long instead of fifteen.</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> The first sentence is just true. The second one is a claim: a principal or a teacher might disagree. Because people could disagree, Sam will need reasons, and reasons are next week&rsquo;s work.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>test a sentence to see if it’s a claim</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Ask if a smart, fair person could say no. For example: “Boats float.” Nobody can say no to that. “Every child should learn to row a boat.” Some would say no, so it’s a claim.</p></div>
+        <p class="g4w-arc-k">This week: get ready to write opinions</p><ol class="g4w-arc"><li class="done">Fact or opinion</li><li class="done">Make a claim</li><li class="now">Test a claim</li><li>Choose a claim</li></ol>
       </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Disagree Test</div>
-        <p style="font-size:14px;">Ask: <strong>Could a smart, fair person disagree?</strong> If the answer is no, it&rsquo;s a fact. Rewrite it so it takes a side.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s Disagree Test (filled):</strong></p>
-        <div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin-top:8px;font-size:13px;"><div><strong>Fourth graders have homework.</strong></div><div>No one can disagree. It&rsquo;s a fact.</div><div><strong>Rewrite</strong></div><div>Fourth graders should not have homework on Fridays.</div><div><strong>Could someone disagree?</strong></div><div>Yes, so it&rsquo;s a claim.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; try it in your journal:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><table style="width:100%;border-collapse:collapse;"><tr><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>My sentence:</strong> ____________</td><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>Could someone disagree? If not, my rewrite:</strong> ____________</td></tr><tr><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>My sentence:</strong> ____________</td><td style="padding:6px;border-bottom:1px dashed #BFC8E0;"><strong>Could someone disagree? If not, my rewrite:</strong> ____________</td></tr></table></div>
-      </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam tests his sentence</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: give it the test</h3>
+      <p class="g4w-ww-say">Could a smart, fair person disagree? Tap the claim.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write a claim that passes</h3>
+      <p class="g4w-ww-say">Write your sentence. Test it. Change it if nobody could disagree.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write a claim someone could disagree with. Then write the sentence a person who disagrees might say back.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ... Someone who disagrees might say: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;___ should ___ instead of ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Kids should be allowed to ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;It is better to ___ than to ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Write a claim someone could disagree with. Then write the sentence a person who disagrees might say back.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ... Someone who disagrees might say: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

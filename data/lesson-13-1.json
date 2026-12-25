@@ -221,5 +221,138 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam checks Scene 1",
+   "doc": "Mateo froze with one cleat on. today was tryouts he had wanted to make the team since he was seven.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I typed this fast. Now I’m reading it slowly, one line at a time."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This is the start of a sentence. It needs a capital T.",
+     "find": "today was",
+     "text": "Today was"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read that out loud. Where does your voice stop?",
+     "find": "tryouts he"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After tryouts! So that needs a period, and he needs a capital.",
+     "find": "tryouts he",
+     "text": "tryouts. He"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll write down what I fixed.",
+     "find": "since he was seven.",
+     "text": "\nFix 1: capital T on Today.\nFix 2: period after tryouts.\nFix 3: capital H on He."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three fixes in two lines, because you went slowly. I approve.",
+     "find": "Fix 3"
+    }
+   ],
+   "end": "Now it’s your turn. Put your finger under each line.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you slow yourself down?",
+    "opts": [
+     {
+      "t": "Use my finger",
+      "reply": "Good. Stop at every period."
+     },
+     {
+      "t": "Read it out loud",
+      "reply": "Nice. Your voice will tell you where the end marks go."
+     },
+     {
+      "t": "Read it backwards",
+      "reply": "Smart. Start with the last sentence. You’ll see each one by itself."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Do only Scene 1 first. Then take a break and do Scene 2."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The troll was asleep the goat tiptoed over the bridge. What does it need?",
+    "opts": [
+     {
+      "t": "A period after asleep and a capital on the",
+      "ok": true,
+      "why": "Yes! It’s two sentences, and your voice stops between them."
+     },
+     {
+      "t": "A question mark at the end",
+      "ok": false,
+      "why": "Nobody’s asking anything. Listen for where your voice stops."
+     },
+     {
+      "t": "A capital on bridge",
+      "ok": false,
+      "why": "It’s just a bridge, not the name of one. Look in the middle."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Three things I fixed",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Three things I fixed",
+   "items": [
+    "I read every line slowly.",
+    "Every sentence starts with a capital and has an end mark.",
+    "I listed three fixes."
+   ],
+   "next": "Next time, you’ll check the talking parts.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   }
+  ],
+  "carryTitle": "Your notes so far"
  }
 }

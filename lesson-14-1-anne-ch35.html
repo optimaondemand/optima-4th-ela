@@ -2358,6 +2358,144 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his real ending",
+   "doc": "Mateo made the team. He was happy. The end.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the ending I wrote in Week 11. I said I’d fix it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Happy how? He was so scared of that field. How does it look to him now?",
+     "find": "He was happy."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It looks small. I’ll go back to the field.",
+     "find": "Mateo made the team. He was happy.",
+     "text": "Mateo walked off the field with the team list in his pocket. The same field that looked huge an hour ago now felt small."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I want Diego in it. Next year, Mateo says, I won’t be scared at all. Diego laughs. Yes you will.",
+     "find": "The end.",
+     "text": "“Next year,” he told Diego, “I won’t be scared at all.” Diego laughed. “Yes you will.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Mateo grins. He probably would be. He’d come anyway.",
+     "find": "“Yes you will.”",
+     "text": " Mateo grinned. He probably would. He’d come anyway."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the part I believe. He’s still scared, and it doesn’t stop him.",
+     "find": "He’d come anyway."
+    }
+   ],
+   "end": "Now it’s your turn. Pick one kind of ending.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind of ending will you try?",
+    "opts": [
+     {
+      "t": "Go back to the beginning",
+      "reply": "That’s what I did. Reread your first sentence. Use something from it."
+     },
+     {
+      "t": "Tell the feeling",
+      "reply": "Good. Show it, too. What does your kid’s body do?"
+     },
+     {
+      "t": "Tell the lesson",
+      "reply": "Okay. Let your kid say it in a real kid’s words."
+     },
+     {
+      "t": "Share a hope",
+      "reply": "Nice. Start with next time or next year."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The story starts: “The tortoise was tired of being called slow.” Which ending remembers that?",
+    "opts": [
+     {
+      "t": "“Slow,” said the tortoise at the finish line, “is a fine thing to be.”",
+      "ok": true,
+      "why": "Yes! Slow is in the first line and the last one, and now it means something new."
+     },
+     {
+      "t": "The end.",
+      "ok": false,
+      "why": "That stops the story. It doesn’t finish it."
+     },
+     {
+      "t": "Then everyone went to lunch.",
+      "ok": false,
+      "why": "That could end any story. What was this one about?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My new ending",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My new ending",
+   "items": [
+    "My new ending is in My Story.",
+    "I told which kind of ending I picked.",
+    "I copied my new last sentence."
+   ],
+   "next": "Next time, you’ll score your own story.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My two first sentences"
+   },
+   {
+    "lid": "8.4",
+    "title": "How my kid changes"
+   }
+  ],
+  "carryTitle": "Your writing so far"
  }
 }
 </script>
@@ -3110,58 +3248,51 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Edit</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Publishing starts with the ending, because your rough Scene 5 from Week 11 is still sitting there. A strong ending does one of four things: circles back to your opening, tells the feeling, names the lesson, or shares a hope for the future. Pick one and rewrite Scene 5.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 35: winter at Queen’s. The end of the book is coming into view, and Montgomery starts pointing back at the beginning. Endings that remember the beginning feel finished.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam replaces the rough ending he wrote in Week 11.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo made the team. He was happy. The end.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo walked off the field with the team list in his pocket. The same field that looked huge an hour ago now felt small. “Next year,” he told Diego, “I won’t be scared at all.” Diego laughed. “Yes you will.” Mateo grinned. He probably would. He’d come anyway.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The new one circles back (the field that looked huge now feels small), shares a hope (next year), and lets Diego be Diego. And it doesn’t say “happy” anywhere.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write a strong ending for your story</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A good ending remembers the beginning. For example, a story starts with a boy who won’t get in the boat. It ends: “He pushed off from the dock without looking back.” Same boy, same boat, and he’s different.</p></div>
+        <p class="g4w-arc-k">This week: publish your story</p><ol class="g4w-arc"><li class="now">Ending</li><li>Score it</li><li>Title page</li><li>Share it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam writes his real ending</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the ending that looks back</h3>
+      <p class="g4w-ww-say">Tap the ending that remembers the beginning.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Four kinds of endings</h3>
+      <p class="g4w-ww-say">Read all four. Which one fits your kid?</p>
       <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Strong endings</div>
         <p style="font-size:15px;">Pick ONE move.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Move</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Sam’s version</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Circle back to your opening</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Start: the field looked huge. End: the field felt small.</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Tell the feeling</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Mateo felt steady for the first time all day.”</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Name the lesson</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Being scared and trying anyway is what brave is.”</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Share a hope</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Next year I won’t be scared at all.”</td></tr></table>
+        <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Move</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Sam’s version</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Circle back to your opening</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Start: the field looked huge. End: the field felt small.</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Tell the feeling</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Mateo felt steady for the first time all day.”</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Name the lesson</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Being scared and trying anyway is what brave is.”</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Share a hope</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“Next year I won’t be scared at all.”</td></tr></table></div>
         <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">☐ Circle back · ☐ Tell the feeling · ☐ Name the lesson · ☐ Share a hope</div>
         </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">In the end, [kid] knew ___.</li>
-<li style="margin-bottom:4px;">The same ___ that ___ now ___.</li>
-<li style="margin-bottom:4px;">“Next ___,” [kid] said, “___.”</li>
-<li style="margin-bottom:4px;">That was the day [kid] learned ___.</li>
-        </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Write your ending in My Story</h3>
+      <p class="g4w-ww-say">Take out your rough Scene 5. Write a new one, 3 to 5 sentences.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 14, Day 1.</strong> Today: delete your rough Scene 5 and write the real one, 3–5 sentences.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: tell about your ending</h3>
+      <p class="g4w-ww-say">Write the new Scene 5 in My Story first. Then answer here.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Pick ONE strong-ending move. Rewrite Scene 5 in My Story. Then, in the box below, tell which move you picked and copy your new last sentence.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My move: ___. My last sentence: &quot;___&quot;" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">In the end, [kid] knew ___.</li>
+<li style="margin-bottom:4px;">The same ___ that ___ now ___.</li>
+<li style="margin-bottom:4px;">“Next ___,” [kid] said, “___.”</li>
+<li style="margin-bottom:4px;">That was the day [kid] learned ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 

@@ -172,5 +172,138 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam uses his ears",
+   "doc": "He went down in front of everyone and somebody laughed and he lay there with grass in his mouth.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my whole story out loud. I ran out of breath on this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So did I! There isn’t one place to breathe. Where would you pause if you were reciting it?",
+     "find": "and somebody laughed and he lay there"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After everyone. And again after laughed.",
+     "find": "and somebody laughed and he lay there",
+     "text": "Somebody laughed. He lay there"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I need a period after everyone, too.",
+     "find": "everyone Somebody",
+     "text": "everyone. Somebody"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now what I’m proud of. I’m proud of this part, because you never see the word scared.",
+     "find": "in his mouth.",
+     "text": "\nI’m proud of this part, because it never says scared and you still know. With more time, I’d write more about Mateo’s dad."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Somebody laughed. Oh, it stings now, all alone like that! Your ears found it when your eyes didn’t.",
+     "find": "Somebody laughed."
+    }
+   ],
+   "end": "Now it’s your turn. Read slowly, with your whole heart.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will hear your story?",
+    "opts": [
+     {
+      "t": "Just me",
+      "reply": "That’s fine. Read it out loud, though, not in your head."
+     },
+     {
+      "t": "Someone at home",
+      "reply": "Great. Ask them where they got lost."
+     },
+     {
+      "t": "A pet or a stuffed animal",
+      "reply": "I do that. They never interrupt."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tap Hear your writing, and listen. Stop when something sounds wrong."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The giant roared and Jack ran and the harp sang and the beanstalk shook. Which fix is best?",
+    "opts": [
+     {
+      "t": "The giant roared. Jack ran. The harp sang, and the beanstalk shook.",
+      "ok": true,
+      "why": "Yes! Now you can breathe, and each part hits harder."
+     },
+     {
+      "t": "The giant roared and Jack ran and the harp sang and it shook.",
+      "ok": false,
+      "why": "It’s a little shorter, but there’s still no place to breathe."
+     },
+     {
+      "t": "The giant.",
+      "ok": false,
+      "why": "Now most of the story is missing."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What I’m proud of",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What I’m proud of",
+   "items": [
+    "I read my whole story out loud.",
+    "I told what I’m proud of.",
+    "I told what I’d change with more time."
+   ],
+   "next": "Next week, you’ll publish your story!",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   }
+  ],
+  "carryTitle": "Your notes so far"
  }
 }

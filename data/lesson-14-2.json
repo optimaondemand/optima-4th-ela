@@ -179,5 +179,149 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam scores his story",
+   "doc": "Ideas 3, Organization 3, Word Choice 3, Voice 3, Conventions 3. I will fix everything.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I gave myself a three for everything."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. Every row? Take another look at Scene 2.",
+     "find": "Word Choice 3"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. Scene 2 has some plain words. That’s a two.",
+     "find": "Word Choice 3",
+     "text": "Word Choice 2"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s honest. Now, you can’t fix everything in one day.",
+     "find": "I will fix everything."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix word choice. I changed kicking balls around to juggling balls off their knees.",
+     "find": "I will fix everything.",
+     "text": "I will fix Word Choice.\nChange 1: “kicking balls around” is now “juggling balls off their knees.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I changed stopped to froze.",
+     "find": "off their knees.”",
+     "text": "\nChange 2: “stopped at the edge” is now “froze at the edge.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One row, two changes. That’s a good day’s work.",
+     "find": "Word Choice 2"
+    }
+   ],
+   "end": "Now it’s your turn. Be honest, and pick one.",
+   "ask": {
+    "who": "writer",
+    "q": "Which row do you think is lowest?",
+    "opts": [
+     {
+      "t": "Ideas or Organization",
+      "reply": "Read your five scenes again. Is one of them hard to follow?"
+     },
+     {
+      "t": "Word Choice",
+      "reply": "Same as mine. Hunt for plain verbs."
+     },
+     {
+      "t": "Voice",
+      "reply": "Find a line your kid says. Make it sound more like your kid."
+     },
+     {
+      "t": "Conventions",
+      "reply": "Read it backwards, one sentence at a time."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Score the word choice: “The big giant went to the big door.”",
+    "opts": [
+     {
+      "t": "1 or 2, because big and went are plain words",
+      "ok": true,
+      "why": "Yes! Try: The giant stomped to the iron door."
+     },
+     {
+      "t": "3, because the sentence is correct",
+      "ok": false,
+      "why": "It is correct. But word choice asks if the words are strong."
+     },
+     {
+      "t": "3, because giants are exciting",
+      "ok": false,
+      "why": "Giants are exciting, but look at the words. Can you see him move?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My scores and my one fix",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My scores and my one fix",
+   "items": [
+    "I scored all five rows honestly.",
+    "I picked one row to fix.",
+    "I named two changes I made."
+   ],
+   "next": "Next time, you’ll make a title page.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   },
+   {
+    "lid": "14.1",
+    "title": "My new ending"
+   }
+  ],
+  "carryTitle": "Your writing so far"
  }
 }

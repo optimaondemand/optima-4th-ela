@@ -168,5 +168,142 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam looks back",
+   "doc": "I wrote a story. It was good. I learned a lot.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my story at dinner. Then I wrote this."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A lot! But I’m simply longing to know what. What did you use to think a story was?",
+     "find": "I learned a lot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I thought a story was just things that happen in a row.",
+     "find": "I wrote a story. It was good. I learned a lot.",
+     "text": "I used to think a story was just things that happen in a row."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I know it’s what a kid wants, what gets in the way and what the kid does about it.",
+     "find": "in a row.",
+     "text": " Now I know a story is what a kid wants, what gets in the way and what the kid does about it."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I have an example. In my story, Mateo wanted the team, he was scared, and he got up anyway.",
+     "find": "does about it.",
+     "text": " In mine, Mateo wanted the team, he was scared, and he got up anyway."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You used to think one thing, and now you know another. That’s how a person grows, too.",
+     "find": "Now I know"
+    }
+   ],
+   "end": "Now it’s your turn. Write about me, and then about you.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will hear your story first?",
+    "opts": [
+     {
+      "t": "Someone at home",
+      "reply": "Great. Slow down at the worst moment."
+     },
+     {
+      "t": "A friend",
+      "reply": "Nice. Ask them which part they liked best."
+     },
+     {
+      "t": "I’ll record it",
+      "reply": "Good idea. Then you can listen to it, too."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Practice by yourself one time. Then pick somebody who’s good at listening."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one tells how a writer grew?",
+    "opts": [
+     {
+      "t": "I used to write “he was sad.” Now I show what his hands do.",
+      "ok": true,
+      "why": "Yes! It tells before and after, and you can see the change."
+     },
+     {
+      "t": "I’m a better writer.",
+      "ok": false,
+      "why": "That’s good news, but better at what?"
+     },
+     {
+      "t": "I wrote five scenes.",
+      "ok": false,
+      "why": "That tells what you wrote. How did you change?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "How Anne and I both grew",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "How Anne and I both grew",
+   "items": [
+    "I read my story to someone.",
+    "I told one way Anne changed, with a detail.",
+    "I told one way my writing got stronger, with an example."
+   ],
+   "next": "You wrote a whole story! Next week, you’ll start a new kind of writing.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "13.4",
+    "title": "What I’m proud of"
+   },
+   {
+    "lid": "14.1",
+    "title": "My new ending"
+   }
+  ],
+  "carryTitle": "Your writing so far"
  }
 }
