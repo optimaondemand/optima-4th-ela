@@ -362,5 +362,10 @@
    }
   ],
   "carryTitle": "Your writing from last time"
+ },
+ "plate": {
+  "src": "plates/frisby-1-4.jpg",
+  "alt": "Black crows fly over a bright yellow wheat field under a dark blue sky.",
+  "credit": "Wheatfield with Crows, Vincent van Gogh, 1890. Public domain, via Wikimedia Commons."
  }
 }

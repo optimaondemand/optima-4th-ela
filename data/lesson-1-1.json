@@ -425,5 +425,10 @@
   },
   "carry": [],
   "carryTitle": ""
+ },
+ "plate": {
+  "src": "plates/frisby-1-1.jpg",
+  "alt": "A man with a bundle of sticks walks past plowed fields covered in white frost.",
+  "credit": "Hoarfrost, Camille Pissarro, 1873. Public domain, via Wikimedia Commons."
  }
 }

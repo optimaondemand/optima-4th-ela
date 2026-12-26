@@ -1,6 +1,7 @@
 """Shared builder for the Mrs. Frisby weeks (2-6). build_wkNN.py holds the words; this turns them into data/lesson-W-D.json.
 Guide: June, a made-up farm kid (Bethany, Dec 26 2026; no characters from a book under copyright). Voice B4wUDSZmHFnxqY60nxXm, eleven_v4."""
 import io, json, os
+from frisby_plates import PLATES
 hint = lambda h1, why: {"h1": h1, "why": why}
 def dol(*a): return {"a": dict(zip(("raw", "fixed", "why"), a[:3])), "b": dict(zip(("raw", "fixed", "why"), a[3:]))}
 fl = lambda q, n: {"quote": q, "count": n}
@@ -18,6 +19,7 @@ def build(week, L, T, V, NOTES, WATCH, WS, WORD, READ, WRITE, daily=True, budget
         t += [("Chapter Thinking", ["Pick Explorer or Scholar.", "Answer all three questions in full sentences.", "Use a detail from the book in every answer. The hint under each question helps.", "Last, write one or two sentences about your reading lens."]),
               ("Word Study Connection", ["Nothing to do here. Your Word Study answer shows up in your work below."]),
               ("Writer.s Workshop", ["Listen to today’s goal.", "Play Sam’s demo and answer his question.", "Try the practice question.", WRITE[d], "Tap the three check lines."])]
+        X["plate"] = PLATES['%d-%d' % (week, d)]
         X.update(media=m, transcripts=T[d], navFixes=True, lens=True, todo=[{"find": f, "steps": s} for f, s in t])
         p = 'data/lesson-%d-%d.json' % (week, d)
         if os.path.exists(p):                      # keep the Writer's Workshop block that tools/ww_g4/ww.py added

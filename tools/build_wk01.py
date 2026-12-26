@@ -4,6 +4,7 @@ Every story fact was checked against the book. The guide is June, a made-up twel
 Her facts: vegetable farm, field notebook, grandpa who fixes the tractor, dad, brother who is five, barn cat, goat. Her voice is B4wUDSZmHFnxqY60nxXm on eleven_v4 (Clara's voice in G3; Bethany, Dec 26): the scripts are in transcripts and the slots stay hidden until the clips exist."""
 import io, json, os
 from collections import OrderedDict as O
+from frisby_plates import PLATES
 V = [["delirious", "Confused and unable to think clearly, usually from a very high fever."], ["pneumonia", "A serious sickness in the lungs that makes breathing hard."],
      ["abandoned", "Left behind and not used anymore."], ["warily", "In a careful way, watching out for danger."]]
 WP = "Long words are made of parts. A prefix goes at the front, a base word carries the main meaning, and a suffix goes at the end: un- + help + -ful = unhelpful."
@@ -154,6 +155,7 @@ if __name__ == '__main__':
         m = {s: {"kind": "audio", "path": "guide/%s/g4ela-1-%d-%s" % (slug, d, s), "label": "%s %s" % (name + ("’s welcome" if s == 'welcome' else " ·"), "" if s == 'welcome' else {"read": "before you read"}.get(s, lab))} for s in T[d]}
         for s in m: m[s]["label"] = m[s]["label"].strip()
         for off in ("guide1", "guide2", "guide3", "rwm", "copia"): m[off] = {"kind": ""}
+        X["plate"] = PLATES['1-%d' % d]
         X.update(media=m, transcripts=T[d], navFixes=True, lens=True, todo=todo(d))
         p = 'data/lesson-1-%d.json' % d
         if os.path.exists(p):                      # keep the Writer's Workshop block that tools/ww_g4/ww.py added

@@ -402,5 +402,10 @@
    }
   ],
   "carryTitle": "Your writing from last time"
+ },
+ "plate": {
+  "src": "plates/frisby-2-3.jpg",
+  "alt": "A long hall with a curved ceiling. Light pours in through windows in the roof.",
+  "credit": "Project for the Grande Galerie of the Louvre (detail), Hubert Robert, 1796. Public domain, via Wikimedia Commons."
  }
 }

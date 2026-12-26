@@ -452,5 +452,10 @@
    }
   ],
   "carryTitle": "Your writing from last time"
+ },
+ "plate": {
+  "src": "plates/frisby-2-1.jpg",
+  "alt": "An owl sits on a bare, twisted tree against a cloudy evening sky.",
+  "credit": "Owl on a Bare Tree, Caspar David Friedrich, about 1834. Public domain, via Wikimedia Commons."
  }
 }
