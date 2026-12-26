@@ -1,0 +1,388 @@
+{
+ "connector": "June here. Mrs. Frisby has the medicine, and now she has to get home. It’s late. One way is long and dark. The other way goes right past the cat. We have a barn cat, and I love her, but I wouldn’t want to be small around her. Read on, and see what stops Mrs. Frisby.",
+ "writingFocus": "Seed Ideas",
+ "dol": {
+  "a": {
+   "raw": "you helped me too said the crow i know the cat would catch me",
+   "fixed": "<strong>“You</strong> helped me <strong>too,”</strong> said the <strong>crow.</strong> <strong>“I</strong> know the cat would catch <strong>me.”</strong>",
+   "why": "Quotation marks go around both parts of what the crow says. A comma goes before the first closing mark, the word I is always a capital, and the period goes inside the last quotation mark."
+  },
+  "b": {
+   "raw": "hold still said mrs frisby i can cut the string",
+   "fixed": "<strong>“Hold still,”</strong> said <strong>Mrs. Frisby.</strong> <strong>“I</strong> can cut the <strong>string.”</strong>",
+   "why": "Quotation marks go around both parts of what she says. Mrs. Frisby needs capitals and a period after Mrs., the word I is always a capital, and the last period goes inside the quotation mark."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell what Mrs. Frisby thinks of him.",
+  "journal-q2": "… and tell what she could have done instead.",
+  "journal-q3": "… and predict one way she might use that favor."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": true,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 16,
+  "journal-q3": 16
+ },
+ "miss": {
+  "match": {
+   "un-": "Unhappy means not happy. What does un- do to a word?",
+   "-ful": "A hopeful person has a lot of hope. What does -ful mean?",
+   "re-": "To retell a story is to tell it one more time.",
+   "-er": "A helper is a person. Look for the meaning about someone.",
+   "delirious": "Delirious is about a mind that is mixed up from a fever.",
+   "pneumonia": "Pneumonia is a sickness. Look for the meaning about breathing.",
+   "abandoned": "If nobody comes back for it, it is abandoned.",
+   "warily": "Think how a mouse walks when a cat is close by."
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "What kind of bird is he?",
+   "intro": "As you read, collect clues about the crow.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "Something he says",
+     "hint": "Copy a few of his words.",
+     "rows": 3
+    },
+    {
+     "label": "Something he does",
+     "hint": "What gets him into trouble? What does he do at the end?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "So I think he is…",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1"
+  ]
+ },
+ "notes": {
+  "wgrd": "Authors don’t always tell you what a new character is like. Watch what he says and what he does, and decide for yourself.",
+  "vocab": [
+   [
+    "delirious",
+    "Confused and unable to think clearly, usually from a very high fever."
+   ],
+   [
+    "pneumonia",
+    "A serious sickness in the lungs that makes breathing hard."
+   ],
+   [
+    "abandoned",
+    "Left behind and not used anymore."
+   ],
+   [
+    "warily",
+    "In a careful way, watching out for danger."
+   ]
+  ],
+  "wordParts": "Long words are made of parts. A prefix goes at the front, a base word carries the main meaning, and a suffix goes at the end: un- + help + -ful = unhelpful.",
+  "grammar": "A noun names a person, a place or a thing: mouse, garden, medicine. The subject is the who or what a sentence is about, and it isn’t always the first word.",
+  "spelling": "A closed syllable ends in a consonant, so its vowel is short: rab·bit. An open syllable ends in its vowel, so the vowel is long and says its own name: ti·ger."
+ },
+ "virtue": {
+  "kind": "sort",
+  "title": "Brave, or not this time?",
+  "yes": "Brave",
+  "no": "Not this time",
+  "intro": "Read each moment from Chapter 3. Tap Brave or Not this time.",
+  "items": [
+   {
+    "t": "Mrs. Frisby wants to get home, but she stops to help a crow she has never met.",
+    "ok": true,
+    "why": "She knows the cat could be near, and she stays."
+   },
+   {
+    "t": "The crow picks up a piece of string because it is shiny.",
+    "ok": false,
+    "why": "That is how he gets into trouble. He had even been told not to."
+   },
+   {
+    "t": "The crow sees the cat, and Mrs. Frisby starts on the last strand of string.",
+    "ok": true,
+    "why": "She is afraid for good reason, and she finishes the job."
+   },
+   {
+    "t": "The crow tells Mrs. Frisby to climb on his back before he flies away.",
+    "ok": true,
+    "why": "The cat is coming fast. He waits for her when he could have left."
+   }
+  ],
+  "kicker": "Courage Watch · after you read",
+  "icon": "🐭",
+  "name": "courage"
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-1-2-welcome",
+   "label": "June’s welcome"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-1-2-grammar",
+   "label": "June · what a noun does"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-1-2-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Today Mrs. Frisby meets somebody new, and he’s in big trouble. We have crows on our farm. They’re loud, and they’re nosy. See if this one is anything like ours. Then see what you think of him by the end of the chapter.",
+  "grammar": "I label everything I draw in my notebook. Fence. Crow. My brother. Every label is a noun, because it names a person, a place or a thing. So when you look at a word, ask if it names something. If it only tells what somebody did, leave it alone.",
+  "read": "When I can’t figure somebody out, I stop guessing and just watch. Do that with this bird. Look at what he says. Then look at what he does. Keep one eye out for the cat, too. And think about this. Would you have stopped to help?"
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read how each word breaks into parts.",
+    "Tap a word part, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the sentence.",
+    "Tap every noun.",
+    "In the box, tell about one noun you tapped."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every word that starts with an open syllable.",
+    "In the box, split one word you tapped."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 3.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the What kind of bird is he boxes.",
+    "After you read, do the Courage Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write where you were, who was there, and what went wrong.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes down what he remembers",
+   "doc": "I was at home. Someone was there. Bingo got out.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is about my starred moment, the day Bingo got out."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Home is a big place. Where were you standing?",
+     "find": "I was at home"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "At the front door. I was getting the mail.",
+     "find": "I was at home",
+     "text": "I was at the front door, getting the mail"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And the someone was my mom.",
+     "find": "Someone was there",
+     "text": "Mom was in the kitchen"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Got out how? Tell me what happened.",
+     "find": "Bingo got out"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He shot past my legs before I could shut the door.",
+     "find": "Bingo got out",
+     "text": "Bingo shot past my legs before I could shut the door"
+    }
+   ],
+   "end": "Now it’s your turn. Where, who, and what went wrong.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you remember first about your moment?",
+    "opts": [
+     {
+      "t": "Where I was",
+      "reply": "Good. Now stand there again in your head. What’s next to you?"
+     },
+     {
+      "t": "Who was there",
+      "reply": "What was that person doing? Write it down."
+     },
+     {
+      "t": "What went wrong",
+      "reply": "That’s the heart of it. Say just what happened."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Close your eyes and go back. What’s the first thing you see?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells you just where they were?",
+    "opts": [
+     {
+      "t": "We were in the back row of the bus.",
+      "ok": true,
+      "why": "Yes! I know exactly where to look."
+     },
+     {
+      "t": "We were somewhere.",
+      "ok": false,
+      "why": "Somewhere could be anywhere. Name the place."
+     },
+     {
+      "t": "We were having a bad day.",
+      "ok": false,
+      "why": "That tells how it felt. It doesn’t tell where."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What I remember",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What I remember",
+   "items": [
+    "I told where I was.",
+    "I told who was with me.",
+    "I told what went wrong."
+   ],
+   "next": "Next time, you’ll pick the part you remember best.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.1",
+    "title": "My list of moments"
+   }
+  ],
+  "carryTitle": "Your writing from last time"
+ }
+}

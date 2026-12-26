@@ -1839,10 +1839,31 @@ window.matchClick = function (item) {
   if (after > before) { owlCorrect(); return r; }
   if (sel && sel !== item) {
     var wordEl = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
-    if (wordEl) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[wordEl.textContent.trim()]);
+    if (wordEl) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(wordEl)]);
   }
   return r;
 };
+/* The 🔊 Hear the word button sits inside the word tile, so its icon was part of the text and the line was
+   never found. Weeks 1–6 (Dec 26 2026) read the word without it, and their word-part matches get lines too.
+   Later weeks are unchanged until Bethany says to turn this on for them. */
+function missWord(el) {
+  if (!(+LESSON.week <= 6)) return el.textContent.trim();
+  var c = el.cloneNode(true);
+  [].forEach.call(c.querySelectorAll('button, [role="button"]'), function (x) { x.parentNode.removeChild(x); });
+  return c.textContent.replace(/[\u{1F50A}\u{1F446}]/gu, '').trim();
+}
+if (+LESSON.week <= 6 && typeof window.rootMatchClick === 'function') {
+  var _origRootMatch = window.rootMatchClick;
+  window.rootMatchClick = function (item) {
+    var grid = item.closest('.root-match-grid'), sel = grid ? grid.querySelector('.root-match-item.selected') : null;
+    var r = _origRootMatch.apply(this, arguments);
+    if (sel && sel !== item && !item.classList.contains('matched')) {
+      var w = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
+      if (w) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(w)]);
+    }
+    return r;
+  };
+}
 
 var _origDrop = window.dropSortChip;
 window.dropSortChip = function (colDrop, colName) {
@@ -3096,6 +3117,168 @@ WORDGAME.quilt = function (cfg, act, game, W) {
     win.hidden = false;
     win.innerHTML = last ? (cfg.win || 'The quilt is finished, and the North Star is stitched across its middle.')
                          : (cfg.winDay || 'Four more patches are sewn in. The next lesson’s words add more.');
+    box.classList.add('done'); if (last) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Stock the pantry (Mrs. Frisby, week 1): in Ch. 1 she finds eight ears of corn
+   in a hollow stump and carries them home to a pantry lined with small stones. Each
+   right word part sets one ear on a shelf: four in lesson 1.1, four in lesson 1.3.
+   Same tap-or-drag mechanics as the quilt. ── */
+WORDGAME.pantry = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* two shelves of four; lesson 1.1 fills the top one and lesson 1.3 the bottom one */
+  var PER = 4, base = day >= 3 ? PER : 0, last = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var CX = [212, 284, 356, 428], pts = '', st = '';
+  for (var k = 0; k < 8; k++) {
+    var ker = '';
+    for (var r = 0; r < 7; r++) for (var c = 0; c < 3; c++) ker += '<ellipse class="kn' + ((r + c) % 3 ? '' : ' b') + '" cx="' + f(-6 + c * 6) + '" cy="' + f(-19 + r * 6.4) + '" rx="' + (r === 0 || r === 6 ? 2.4 : 3) + '" ry="3"/>';
+    pts += '<g transform="translate(' + CX[k % 4] + ' ' + (k < 4 ? 82 : 178) + ')"><path class="gh" d="M0 -29 C10 -22 12 6 7 25 H-7 C-12 6 -10 -22 0 -29 Z"/>' +
+      '<g class="pt" data-k="' + k + '"><path class="cob" d="M0 -29 C10 -22 12 6 7 25 H-7 C-12 6 -10 -22 0 -29 Z"/>' + ker +
+      '<path class="hk" d="M0 27 C-16 24 -19 6 -15 -9 C-9 2 -4 14 0 27 Z"/><path class="hk d" d="M0 27 C16 24 19 6 15 -9 C9 2 4 14 0 27 Z"/></g></g>';
+  }
+  /* the pantry walls: small stones set in the earth (Ch. 1) */
+  for (var y = 0; y < 8; y++) for (var x = 0; x < 15; x++) {
+    var h = (x * 37 + y * 53) % 17;
+    st += '<ellipse class="sn s' + (h % 4) + '" cx="' + f(x * 46 + (y % 2 ? 23 : 0) + h % 5) + '" cy="' + f(y * 32 + 14 + h % 4) + '" rx="' + f(20 + h % 4) + '" ry="' + f(12.5 + h % 3) + '"/>';
+  }
+  var svg =
+    '<svg class="spk-pn-svg" viewBox="0 0 640 250" role="img" aria-label="A small pantry dug into the earth and lined with stones. Two wooden shelves wait for eight ears of corn.">' +
+    '<defs><radialGradient id="spkPnGlow" cx="50%" cy="46%" r="62%"><stop offset="0" stop-color="#FFE2A0" stop-opacity=".5"/><stop offset=".6" stop-color="#FFE2A0" stop-opacity="0"/><stop offset="1" stop-color="#1A120B" stop-opacity=".5"/></radialGradient></defs>' +
+    '<rect width="640" height="250" fill="#4B3828"/><g>' + st + '</g>' +
+    '<path class="nook" d="M150 226 V88 Q150 26 212 26 H428 Q490 26 490 88 V226 Z"/>' +
+    '<rect class="sh" x="150" y="109" width="340" height="11" rx="3"/><rect class="sh" x="150" y="205" width="340" height="11" rx="3"/>' +
+    '<g class="pts">' + pts + '</g>' +
+    '<g class="nuts"><ellipse cx="80" cy="218" rx="12" ry="9"/><ellipse cx="100" cy="222" rx="11" ry="8"/><ellipse cx="90" cy="207" rx="11" ry="8"/><ellipse cx="556" cy="220" rx="12" ry="9"/><ellipse cx="576" cy="218" rx="11" ry="9"/></g>' +
+    '<rect class="floor" y="228" width="640" height="22"/><rect class="glow" width="640" height="250" fill="url(#spkPnGlow)"/>' +
+    '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-pantry';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'Stock the Pantry') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One ear at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-pn-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ears on ' + (last ? 'the second' : 'this') + ' shelf.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = last ? (cfg.win || 'Both shelves are full.')
+                         : (cfg.winDay || 'The first shelf is full.');
     box.classList.add('done'); if (last) box.classList.add('free');
     paint(false);
     if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
