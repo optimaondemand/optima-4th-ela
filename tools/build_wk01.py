@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes data/lesson-1-1..4.json (week 1, Mrs. Frisby and the Rats of NIMH, Ch. 1-6). Dec 26 2026.
 Every story fact was checked against the book. The guide is June, a made-up twelve-year-old farm kid (Bethany, Dec 26: no characters from a book under copyright).
-Her facts: vegetable farm, field notebook, grandpa who fixes the tractor, dad, brother who is five, barn cat, goat. Her voice is not chosen yet: the scripts are in transcripts and the slots stay hidden until the clips exist."""
+Her facts: vegetable farm, field notebook, grandpa who fixes the tractor, dad, brother who is five, barn cat, goat. Her voice is B4wUDSZmHFnxqY60nxXm on eleven_v4 (Clara's voice in G3; Bethany, Dec 26): the scripts are in transcripts and the slots stay hidden until the clips exist."""
 import io, json, os
 from collections import OrderedDict as O
 V = [["delirious", "Confused and unable to think clearly, usually from a very high fever."], ["pneumonia", "A serious sickness in the lungs that makes breathing hard."],
