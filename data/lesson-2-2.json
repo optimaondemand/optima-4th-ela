@@ -1,0 +1,366 @@
+{
+ "connector": "The owl told Mrs. Frisby to go to the rats. I looked up rats in my field notebook, and all I had was “Barn. Don’t like them.” That’s about what Mrs. Frisby knows, too. Today she goes into the rosebush, and she finds out there’s a lot more to it.",
+ "writingFocus": "Plan",
+ "dol": {
+  "a": {
+   "raw": "weve been waiting for a long time said martin",
+   "fixed": "<strong>“We’ve</strong> been waiting for a long <strong>time,”</strong> said <strong>Martin.</strong>",
+   "why": "Quotation marks go around the words Martin says. We’ve needs a capital W and an apostrophe, and a comma goes inside the last quotation mark. Martin needs a capital, and a period ends the sentence."
+  },
+  "b": {
+   "raw": "weve never been in the rosebush said teresa",
+   "fixed": "<strong>“We’ve</strong> never been in the <strong>rosebush,”</strong> said <strong>Teresa.</strong>",
+   "why": "Quotation marks go around the words Teresa says. We’ve needs a capital W and an apostrophe, and a comma goes inside the last quotation mark. Teresa needs a capital, and a period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and use one short quote from Chapter 9.",
+  "journal-q2": "… and tell why they would keep it a secret.",
+  "journal-q3": "… and tell how a rat would have described the same place."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 16,
+  "journal-q3": 24
+ },
+ "miss": {
+  "match": {
+   "un-": "Unfair means not fair. What does that prefix do to a word?",
+   "pre-": "You preheat an oven first, and bake after that.",
+   "re-": "To rebuild something is to build it one more time.",
+   "dis-": "Dislike is what you feel when you don’t like something. It flips the word.",
+   "eavesdrop": "Mrs. Frisby stops in the tunnel to listen to her children. Look for the meaning about listening.",
+   "muscular": "Look for the word muscle inside muscular.",
+   "recessed": "Think of a light that sits inside the wall, not on it.",
+   "deserted": "If everybody has gone home, a place is deserted."
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Count the unknowns",
+   "intro": "As you read, add to both lists.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "What makes her job harder",
+     "hint": "Add a line each time.",
+     "rows": 3
+    },
+    {
+     "label": "What she doesn’t understand yet",
+     "hint": "Write your questions here, too.",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "Did finding the rats solve her problem, or give her a bigger one?",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "Authors build a new place one detail at a time. Ask who made each thing you see, and why.",
+  "vocab": [
+   [
+    "eavesdrop",
+    "To secretly listen to a conversation you weren’t meant to hear."
+   ],
+   [
+    "muscular",
+    "Having strong, well-developed muscles."
+   ],
+   [
+    "recessed",
+    "Set back into a wall or surface so it doesn’t stick out."
+   ],
+   [
+    "deserted",
+    "Empty, with no people there."
+   ]
+  ],
+  "wordParts": "A prefix goes at the front of a word and changes its meaning: re- means again, pre- means before, un- means not, and dis- means not or the opposite of.",
+  "grammar": "An action verb tells what someone or something does. The predicate is everything the sentence says about its subject, and the action verb is the heart of it.",
+  "spelling": "When two consonants sit between two vowels, split between the consonants: gar·den, win·ter. Never split two letters that make one sound, like the ch in teacher."
+ },
+ "virtue": {
+  "kind": "line",
+  "title": "Help from a sickbed",
+  "intro": "In Chapter 9, Timothy is still weak. He has figured out that Moving Day is close, and he knows he may not be able to go. He tells his mother he isn’t scared, so she shouldn’t worry.",
+  "line": "Write one sentence: How is Timothy helping his mother?",
+  "placeholder": "Timothy helps his mother by…",
+  "kicker": "Service Watch · after you read",
+  "icon": "🐭",
+  "name": "service"
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-2-welcome",
+   "label": "June’s welcome"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-2-grammar",
+   "label": "June · what they did"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-2-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. We have wild roses along our back fence, so I know about thorns. Nobody goes in there. Today Mrs. Frisby does. Look closely at each thing she sees. Somebody made this place, and you can tell a lot about them from what they made.",
+  "grammar": "When I write in my notebook, I put down who it was and what they did. What they did is the action verb. Ran. Jumped. Yelled. One sentence can have more than one. So tap one, and then keep going until you’ve checked every word.",
+  "read": "Keep a list of questions today. I had nine by the end. What does Mrs. Frisby still not understand? Notice anything that’s been cut, or cleaned, or lined up. That doesn’t happen by itself. And be ready for the last line. She isn’t alone in there."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each prefix means.",
+    "Tap a prefix, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the sentence.",
+    "Tap every action verb.",
+    "In the box, write one whole predicate."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every word with two consonants to split between.",
+    "In the box, split one word you tapped."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 9.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Count the unknowns boxes.",
+    "After you read, do the Service Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write one or two sentences about the place.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam describes his street",
+   "doc": "My street was nice. It was raining.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is where it happened. I ran all the way down my street."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nice how? I’ve never been there.",
+     "find": "nice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s long, and there are puddles all over.",
+     "find": "My street was nice",
+     "text": "My street is long, with a puddle by every driveway"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Did you hear the rain? Did you feel it?",
+     "find": "It was raining"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I heard it on the mailboxes. And the sidewalk was freezing.",
+     "find": "It was raining",
+     "text": "Rain tapped on the mailboxes, and the sidewalk was cold under my feet"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m cold, too. That’s how I know it’s working.",
+     "find": "the sidewalk was cold under my feet"
+    }
+   ],
+   "end": "Now it’s your turn. Give us one thing to smell, hear or touch.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you remember best about your place?",
+    "opts": [
+     {
+      "t": "A sound",
+      "reply": "Good. What made the sound?"
+     },
+     {
+      "t": "A smell",
+      "reply": "Smells stick with you. What did it smell like?"
+     },
+     {
+      "t": "How something felt",
+      "reply": "Was it hot, cold, bumpy, wet? Pick the best word."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Shut your eyes and go back there. What do you hear first?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one could you hear?",
+    "opts": [
+     {
+      "t": "The screen door squeaked every time it opened.",
+      "ok": true,
+      "why": "Yes! I can hear that door."
+     },
+     {
+      "t": "The house was blue.",
+      "ok": false,
+      "why": "You can see that, but you can’t hear it."
+     },
+     {
+      "t": "It was a good place.",
+      "ok": false,
+      "why": "There’s nothing to hear, see or touch in that one. What made it good?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "The place in my story",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "The place in my story",
+   "items": [
+    "I described one place.",
+    "I used something you can smell, hear or touch.",
+    "It’s a place from my true story."
+   ],
+   "next": "Next time, you’ll plan the middle.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.1",
+    "title": "My beginning"
+   }
+  ],
+  "carryTitle": "Your writing from last time"
+ }
+}
