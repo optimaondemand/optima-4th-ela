@@ -297,18 +297,18 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     <div class="section-head"><div class="section-icon grammar">📝</div><div><div class="section-title">Grammar: Complete Sentences</div><div class="section-pts">3 points</div></div></div>
     <div class="question">
       <div class="q-label">Identification <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">1</span>Which of these is a run-on sentence?</div>
+      <div class="q-text"><span class="q-number">1</span>Which of these is a complete sentence?</div>
       <ul class="options" data-qid="mcq1">
-        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">A</span>Mrs. Frisby carried the sleeping powder carefully.</li>
-        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">B</span>She mixed it into the food it was the only way to save Timothy.</li>
-        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">C</span>The farmer did not know what was beneath his rosebush.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">A</span>Under the kitchen cabinet.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">B</span>Mrs. Frisby ran for the hole in the wall.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">C</span>Caught under the colander.</li>
       </ul>
     </div>
     <div class="question">
       <div class="q-label">Correction <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">2</span>Fix this run-on sentence by rewriting it as two complete sentences or connecting it correctly with a comma and conjunction:</div>
-      <div class="excerpt">"Nicodemus told his story Mrs. Frisby listened without speaking."</div>
-      <textarea oninput="gatherAnswers()" data-label="Q2: Fix the run-on sentence" id="resp1" class="response-box short" placeholder="Write your corrected sentence(s) here..."></textarea>
+      <div class="q-text"><span class="q-number">2</span>This is a fragment. Add what is missing so it is a complete sentence:</div>
+      <div class="excerpt">"Waited in the birdcage all evening."</div>
+      <textarea oninput="gatherAnswers()" data-label="Q2: Fix the fragment" id="resp1" class="response-box short" placeholder="Write your corrected sentence(s) here..."></textarea>
     </div>
     <div class="question">
       <div class="q-label">Application <span class="pts">1 pt</span></div>
@@ -327,18 +327,18 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     </div>
     <div class="question">
       <div class="q-label">Context Clues <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>reluctance</strong> most likely mean?</div>
-      <div class="excerpt">"She felt, for the first time, a reluctance to go on — a pulling back, like a rope straining against a post."</div>
+      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>assorted</strong> most likely mean?</div>
+      <div class="excerpt">“Up near the front we found several large cardboard boxes, and when we opened them we found that they were full of electric motors of assorted sizes…”<div class="excerpt-source">— <em>Mrs. Frisby and the Rats of NIMH</em>, Ch. 22</div></div>
       <ul class="options" data-qid="mcq2">
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>Excitement and eagerness to move forward</li>
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>Hesitation or unwillingness to continue</li>
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>Confusion and surprise about what to do next</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>All exactly the same</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>Too small to see</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>Of many different kinds</li>
       </ul>
     </div>
     <div class="question">
       <div class="q-label">Use It <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">6</span>Use the word <strong>desperate</strong> in a sentence that shows what it means.</div>
-      <textarea oninput="gatherAnswers()" data-label="Q6: Sentence using 'desperate'" id="resp4" class="response-box short" placeholder="Write your sentence here..."></textarea>
+      <div class="q-text"><span class="q-number">6</span>Use the word <strong>permanently</strong> in a sentence that shows what it means.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q6: Sentence using 'permanently'" id="resp4" class="response-box short" placeholder="Write your sentence here..."></textarea>
     </div>
   </div>
 
@@ -424,10 +424,10 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 <div class="footer"><p>Optima Academy Online · 4th Grade ELA · Week 4 Check-In</p></div>
 </div>
 <script>
-function gatherAnswers(){var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];var mcGroups=[{"id":"mcq1","label":"Q1: Which is a run-on sentence?"},{"id":"mcq2","label":"Q5: What does 'reluctance' mean?"}];var lines=['Week 4 Check-In — Mrs. Frisby and the Rats of NIMH (Ch. 19–24)','================================================',''];lines.push('WRITTEN RESPONSES');lines.push('--------------------------------');ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;lines.push('');lines.push(lbl+':');lines.push(el.value.trim()||'(no answer)');});lines.push('');lines.push('MULTIPLE CHOICE');lines.push('--------------------------------');mcGroups.forEach(function(q){var sel=document.querySelector('[data-qid="'+q.id+'"].selected');var letter=sel?sel.querySelector('.opt-letter').textContent.trim():'?';lines.push('');lines.push(q.label+': '+letter);});var el=document.getElementById('gatheredOutput');if(el)el.value=lines.join('\n');}
+function gatherAnswers(){var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];var mcGroups=[{"id":"mcq1","label":"Q1: Which is a complete sentence?"},{"id":"mcq2","label":"Q5: What does 'assorted' mean?"}];var lines=['Week 4 Check-In — Mrs. Frisby and the Rats of NIMH (Ch. 19–24)','================================================',''];lines.push('WRITTEN RESPONSES');lines.push('--------------------------------');ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;lines.push('');lines.push(lbl+':');lines.push(el.value.trim()||'(no answer)');});lines.push('');lines.push('MULTIPLE CHOICE');lines.push('--------------------------------');mcGroups.forEach(function(q){var sel=document.querySelector('[data-qid="'+q.id+'"].selected');var letter=sel?sel.querySelector('.opt-letter').textContent.trim():'?';lines.push('');lines.push(q.label+': '+letter);});var el=document.getElementById('gatheredOutput');if(el)el.value=lines.join('\n');}
 function selectOption(li){var ul=li.parentElement;ul.querySelectorAll('li').forEach(function(x){x.classList.remove('selected');});li.classList.add('selected');gatherAnswers();}
 function copyGathered(){var el=document.getElementById('gatheredOutput');if(!el)return;el.select();try{document.execCommand('copy');}catch(e){navigator.clipboard.writeText(el.value);}var note=document.getElementById('gatheredCopied');if(note){note.classList.add('show');setTimeout(function(){note.classList.remove('show');},2500);}}
-function downloadPDF(){gatherAnswers();var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];var mcGroups=[{"id":"mcq1","label":"Q1: Run-on sentence"},{"id":"mcq2","label":"Q5: 'reluctance' meaning"}];var css='body{font-family:Georgia,serif;max-width:680px;margin:36px auto;padding:0 24px;color:#111;line-height:1.75}h1{font-size:19px;border-bottom:3px solid #0E1C42;padding-bottom:7px;margin-bottom:4px}h2{font-size:12px;color:#888;margin-bottom:20px;font-weight:normal}.sec{margin-top:22px;padding-top:12px;border-top:2px solid #eee}.sec-title{font-size:13px;font-weight:800;color:#0E1C42;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}.item{margin-top:14px}.item-label{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}.item-ans{font-size:14px;padding:8px 12px;background:#f8f8f8;border-left:3px solid #0E1C42;white-space:pre-wrap;min-height:24px}.empty{color:#bbb;font-style:italic}@media print{@page{margin:1.2cm}body{margin:0}}';var body='<h1>📋 Week 4 Check-In — Mrs. Frisby and the Rats of NIMH</h1><h2>Student: __________________________ &nbsp;&nbsp; Date: __________</h2><div class="sec"><div class="sec-title">Written Responses</div>';ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;var val=el.value.trim();body+='<div class="item"><div class="item-label">'+lbl+'</div>';body+=val?'<div class="item-ans">'+val.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</div>':'<div class="item-ans empty">(no answer written)</div>';body+='</div>';});body+='</div><div class="sec"><div class="sec-title">Multiple Choice</div>';mcGroups.forEach(function(q){var sel=document.querySelector('[data-qid="'+q.id+'"].selected');var letter=sel?sel.querySelector('.opt-letter').textContent.trim():null;body+='<div class="item"><div class="item-label">'+q.label+'</div>';body+=letter?'<div class="item-ans">Selected: <strong>'+letter+'</strong></div>':'<div class="item-ans empty">(not selected)</div>';body+='</div>';});body+='</div>';var html='<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Week 4 Check-In</title><style>'+css+'</style></head><body>'+body+'</body></html>';var win=window.open('','_blank');if(!win){alert('Please allow pop-ups.');return;}win.document.write(html);win.document.close();setTimeout(function(){win.print();},500);}
+function downloadPDF(){gatherAnswers();var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];var mcGroups=[{"id":"mcq1","label":"Q1: Complete sentence"},{"id":"mcq2","label":"Q5: 'assorted' meaning"}];var css='body{font-family:Georgia,serif;max-width:680px;margin:36px auto;padding:0 24px;color:#111;line-height:1.75}h1{font-size:19px;border-bottom:3px solid #0E1C42;padding-bottom:7px;margin-bottom:4px}h2{font-size:12px;color:#888;margin-bottom:20px;font-weight:normal}.sec{margin-top:22px;padding-top:12px;border-top:2px solid #eee}.sec-title{font-size:13px;font-weight:800;color:#0E1C42;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}.item{margin-top:14px}.item-label{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}.item-ans{font-size:14px;padding:8px 12px;background:#f8f8f8;border-left:3px solid #0E1C42;white-space:pre-wrap;min-height:24px}.empty{color:#bbb;font-style:italic}@media print{@page{margin:1.2cm}body{margin:0}}';var body='<h1>📋 Week 4 Check-In — Mrs. Frisby and the Rats of NIMH</h1><h2>Student: __________________________ &nbsp;&nbsp; Date: __________</h2><div class="sec"><div class="sec-title">Written Responses</div>';ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;var val=el.value.trim();body+='<div class="item"><div class="item-label">'+lbl+'</div>';body+=val?'<div class="item-ans">'+val.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</div>':'<div class="item-ans empty">(no answer written)</div>';body+='</div>';});body+='</div><div class="sec"><div class="sec-title">Multiple Choice</div>';mcGroups.forEach(function(q){var sel=document.querySelector('[data-qid="'+q.id+'"].selected');var letter=sel?sel.querySelector('.opt-letter').textContent.trim():null;body+='<div class="item"><div class="item-label">'+q.label+'</div>';body+=letter?'<div class="item-ans">Selected: <strong>'+letter+'</strong></div>':'<div class="item-ans empty">(not selected)</div>';body+='</div>';});body+='</div>';var html='<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Week 4 Check-In</title><style>'+css+'</style></head><body>'+body+'</body></html>';var win=window.open('','_blank');if(!win){alert('Please allow pop-ups.');return;}win.document.write(html);win.document.close();setTimeout(function(){win.print();},500);}
 
 /* ── Append ungraded practice to gathered output ── */
 ;(function(){

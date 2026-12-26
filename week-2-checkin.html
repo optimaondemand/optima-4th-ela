@@ -359,18 +359,18 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     </div>
     <div class="question">
       <div class="q-label">Context Clues <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>transformed</strong> most likely mean?</div>
-      <div class="excerpt">"The rats had not simply moved in. They had transformed the rosebush into something remarkable — a civilization hidden beneath the roots."</div>
+      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>recessed</strong> most likely mean?</div>
+      <div class="excerpt">“…every foot or so on both sides a tiny light bulb had been recessed and the hole in which it stood, like a small window, had been covered with a square of colored glass…”<div class="excerpt-source">— <em>Mrs. Frisby and the Rats of NIMH</em>, Ch. 11</div></div>
       <ul class="options" data-qid="mcq2">
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>Left behind or abandoned</li>
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>Completely changed into something different</li>
-        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>Carefully studied and observed</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>Set back into the wall</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>Hung down from the ceiling</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>Broken and dark</li>
       </ul>
     </div>
     <div class="question">
       <div class="q-label">Use It <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">6</span>Use the word <strong>predator</strong> in a sentence that shows you understand its meaning.</div>
-      <textarea oninput="gatherAnswers()" data-label="Q6: Sentence using 'predator'" id="resp4" class="response-box short" placeholder="Write your sentence here..."></textarea>
+      <div class="q-text"><span class="q-number">6</span>Use the word <strong>eavesdrop</strong> in a sentence that shows you understand its meaning.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q6: Sentence using 'eavesdrop'" id="resp4" class="response-box short" placeholder="Write your sentence here..."></textarea>
     </div>
   </div>
 
@@ -398,7 +398,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
       <div class="q-text"><span class="q-number">9</span>One of these words is misspelled. Find it and write the correct spelling.</div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
         <span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:16px;font-weight:700;">escape</span>
-        <span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:16px;font-weight:700;">tunnle</span>
+        <span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:16px;font-weight:700;">hiden</span>
         <span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:16px;font-weight:700;">beneath</span>
       </div>
       <textarea oninput="gatherAnswers()" data-label="Q9: Misspelled word and correction" id="resp7" class="response-box short" placeholder="The misspelled word is ___ and the correct spelling is ___"></textarea>
@@ -482,7 +482,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 <script>
 function gatherAnswers(){
   var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];
-  var mcGroups=[{"id":"mcq1","label":"Q1: Which sentence has a strong, precise action verb?"},{"id":"mcq2","label":"Q5: What does 'transformed' mean?"}];
+  var mcGroups=[{"id":"mcq1","label":"Q1: Which sentence has a strong, precise action verb?"},{"id":"mcq2","label":"Q5: What does 'recessed' mean?"}];
   var lines=['Week 2 Check-In — Mrs. Frisby and the Rats of NIMH (Ch. 7–12)','================================================',''];
   lines.push('WRITTEN RESPONSES');lines.push('--------------------------------');
   ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;lines.push('');lines.push(lbl+':');lines.push(el.value.trim()||'(no answer)');});
@@ -495,7 +495,7 @@ function copyGathered(){var el=document.getElementById('gatheredOutput');if(!el)
 function downloadPDF(){
   gatherAnswers();
   var ids=["resp1","resp2","resp3","resp4","resp5","resp6","resp7","resp8","resp9","resp10","resp11"];
-  var mcGroups=[{"id":"mcq1","label":"Q1: Strong action verb"},{"id":"mcq2","label":"Q5: 'transformed' meaning"}];
+  var mcGroups=[{"id":"mcq1","label":"Q1: Strong action verb"},{"id":"mcq2","label":"Q5: 'recessed' meaning"}];
   var css='body{font-family:Georgia,serif;max-width:680px;margin:36px auto;padding:0 24px;color:#111;line-height:1.75}h1{font-size:19px;border-bottom:3px solid #0E1C42;padding-bottom:7px;margin-bottom:4px}h2{font-size:12px;color:#888;margin-bottom:20px;font-weight:normal}.sec{margin-top:22px;padding-top:12px;border-top:2px solid #eee}.sec-title{font-size:13px;font-weight:800;color:#0E1C42;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}.item{margin-top:14px}.item-label{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}.item-ans{font-size:14px;padding:8px 12px;background:#f8f8f8;border-left:3px solid #0E1C42;white-space:pre-wrap;min-height:24px}.empty{color:#bbb;font-style:italic}@media print{@page{margin:1.2cm}body{margin:0}}';
   var body='<h1>📋 Week 2 Check-In — Mrs. Frisby and the Rats of NIMH</h1><h2>Student: __________________________ &nbsp;&nbsp; Date: __________</h2><div class="sec"><div class="sec-title">Written Responses</div>';
   ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var lbl=el.getAttribute('data-label')||id;var val=el.value.trim();body+='<div class="item"><div class="item-label">'+lbl+'</div>';body+=val?'<div class="item-ans">'+val.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</div>':'<div class="item-ans empty">(no answer written)</div>';body+='</div>';});
