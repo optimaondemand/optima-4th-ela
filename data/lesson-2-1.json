@@ -355,9 +355,9 @@
     {
      "who": "writer",
      "act": "replace",
-     "say": "It was Saturday, and it was raining.",
+     "say": "It was Saturday, and it was sunny out.",
      "find": "It was a day",
-     "text": "It was a rainy Saturday"
+     "text": "It was a sunny Saturday"
     },
     {
      "who": "guide",

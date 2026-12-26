@@ -1,0 +1,440 @@
+{
+ "connector": "My brother is learning to read. First he sounded out the cereal box. Then he sounded out a stop sign, and now he can’t turn it off. In these chapters, the rats learn to read, and the scientists don’t know how well it’s going. I thought about my brother the whole time.",
+ "writingFocus": "Draft Beginning",
+ "dol": {
+  "a": {
+   "raw": "how did the rats learn to read mrs frisby wondered",
+   "fixed": "<strong>“How</strong> did the rats learn to <strong>read?” Mrs. Frisby</strong> <strong>wondered.</strong>",
+   "why": "Quotation marks go around her question, and How needs a capital H. The question mark goes inside the last quotation mark. Mrs. Frisby needs two capitals and a period after Mrs. A period ends the sentence."
+  },
+  "b": {
+   "raw": "what does that sign say justin asked",
+   "fixed": "<strong>“What</strong> does that sign <strong>say?” Justin</strong> <strong>asked.</strong>",
+   "why": "Quotation marks go around his question, and What needs a capital W. The question mark goes inside the last quotation mark. Justin needs a capital, and a period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell how the control group did.",
+  "journal-q2": "… and tell what the sign on the wall said.",
+  "journal-q3": "… and tell why he doesn’t let Nicodemus come along yet."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 24
+ },
+ "hints": {
+  "fill1": {
+   "h1": "You wrote the word, but one letter is off. Which prefix means wrongly?",
+   "why": "mis- means wrongly: mis + spell."
+  },
+  "fill2": {
+   "h1": "The bus goes all the way without a break. Try each prefix out loud with stop.",
+   "why": "non- means not: non + stop."
+  },
+  "fill3": {
+   "h1": "You can’t see it. Try each prefix out loud with visible.",
+   "why": "in- means not: in + visible."
+  },
+  "fill4": {
+   "h1": "Somebody forgot to say please. This prefix goes in front of words that start with p.",
+   "why": "im- means not, and it goes in front of p, b and m: im + polite."
+  },
+  "g4w3ff1": {
+   "h1": "Does this sentence tell, ask, or shout?",
+   "why": "It tells you something, so it ends with a period."
+  },
+  "g4w3ff2": {
+   "h1": "Look at the first word. What kind of sentence starts with How?",
+   "why": "It asks, so it ends with a question mark."
+  },
+  "g4w3ff3": {
+   "h1": "There’s a cat coming. Would you say this quietly?",
+   "why": "It’s a warning with strong feeling, so it ends with an exclamation point."
+  },
+  "g4w3ff4": {
+   "h1": "Does this sentence tell, ask, or shout?",
+   "why": "It tells you something, so it ends with a period."
+  }
+ },
+ "wordgame": {
+  "type": "plan",
+  "strand": "Morphology",
+  "voice": "Tap a prefix, then the word it finishes. Or drag the prefix onto the word. Say the whole word out loud to check it.",
+  "kicker": "Through the Maze",
+  "h": "Four gates",
+  "meanings": {
+   "mis": "wrongly",
+   "non": "not",
+   "in": "not",
+   "im": "not"
+  },
+  "why": {
+   "icon": "🚪",
+   "q": "Why a maze?",
+   "t": "In Chapter 16, the rats run through a maze. Some of the hallways are wrong turns, and they learn which ones. This week’s prefixes work like a sign at a wrong turn. They tell you not, or wrongly. Each right word opens one gate."
+  },
+  "win": "All four gates are open, and there’s the grass. You can read eight long words by checking the front for a no."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Facts and guesses",
+   "intro": "As you read, put each thing on the side where it belongs.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "What the story has told me",
+     "hint": "What do I know for sure?",
+     "rows": 3
+    },
+    {
+     "label": "What I’m still guessing",
+     "hint": "What do I think will happen?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "One guess I had to change, and why:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "Keep facts on one side and guesses on the other. When the story answers a guess, move it over.",
+  "vocab": [
+   [
+    "snared",
+    "Caught in a trap, especially one made of rope or netting."
+   ],
+   [
+    "experimenting",
+    "Trying out new ideas or methods to learn something."
+   ],
+   [
+    "recognition",
+    "Knowing something because you have seen it before."
+   ],
+   [
+    "futile",
+    "Useless; not able to do any good."
+   ]
+  ],
+  "wordParts": "Some prefixes say not or wrongly. mis- means wrongly, and non-, in- and im- all mean not: misread, nonfiction, incorrect, impossible.",
+  "grammar": "A declarative sentence tells and ends with a period. An interrogative sentence asks and ends with a question mark. An imperative sentence gives an order. An exclamatory sentence shows strong feeling and ends with an exclamation point.",
+  "spelling": "When a word has a double consonant in the middle, split between the two letters: rab·bit. The first syllable closes, so its vowel is short. With just one consonant, as in ti·ger, the vowel is long."
+ },
+ "virtue": {
+  "kind": "sort",
+  "title": "Did they keep going?",
+  "yes": "Kept going",
+  "no": "Stopped",
+  "intro": "Read each moment from Chapters 16 and 17.",
+  "items": [
+   {
+    "t": "Every hallway in the maze ends in a shock or a trap, and Nicodemus keeps looking for the way out.",
+    "ok": true,
+    "why": "He says that when you’ve lived in a cage, you can’t bear not to run."
+   },
+   {
+    "t": "Justin gets caught after his first try. But he has studied the windows and the air ducts.",
+    "ok": true,
+    "why": "He didn’t get away, but he learned something he can use later."
+   },
+   {
+    "t": "Dr. Schultz thinks Justin has learned that he can’t get out, so he doesn’t worry about him.",
+    "ok": false,
+    "why": "He quit thinking about it too soon. Justin had learned no such thing."
+   },
+   {
+    "t": "The lessons don’t make sense at first. Months later, Nicodemus can read the whole sign on the wall.",
+    "ok": true,
+    "why": "It took months of lessons, and he was proud of it."
+   }
+  ],
+  "kicker": "Perseverance Watch · after you read",
+  "icon": "🐭",
+  "name": "perseverance"
+ },
+ "plate": {
+  "src": "plates/frisby-3-3.jpg",
+  "alt": "An older girl helps a small child read a book by a big stone fireplace.",
+  "credit": "The Reading Lesson, Jonathan Pratt, 19th century. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-3-3-welcome",
+   "label": "June’s welcome"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-3-3-spelling",
+   "label": "June · one letter for each side"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-3-3-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. The rats are getting smarter, and it doesn’t happen all at once. Watch each step. First they remember something. Then they figure something out. By the end, one of them does a thing I didn’t see coming. See if you do.",
+  "spelling": "Supper. Kitten. Muddy. Each one has the same letter twice in the middle, so give one to each side. Now the first part is shut tight, and the vowel stays short. Try saying muddy with only one d. It turns into a different word, doesn’t it?",
+  "read": "When you get to the part with the pictures and the sounds, say the sounds out loud. I did, and I figured it out before the rats did. Then think about Dr. Schultz. He watches them every single day. What does he still not know about them?"
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each prefix means.",
+    "Play the game: tap a prefix, then the word it finishes."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read the word bank.",
+    "Type the missing word in each sentence. Then tap Check My Work.",
+    "Roll the dice and explain the word you get."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read each sentence and hear how it sounds.",
+    "Type the mark that goes at the end. Then tap Check My Work.",
+    "In the box, write one idea two ways."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Say each word out loud.",
+    "Type its first syllable. Then tap Check My Work.",
+    "In the box, split a word from Chapter 17."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 16 and 17.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Facts and guesses boxes.",
+    "After you read, do the Perseverance Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write two or three sentences about when things got harder.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam picks stronger verbs",
+   "doc": "Bingo went down the street. I went after him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s where it got bad."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Went could be slow. How did he go?",
+     "find": "went down the street"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Fast! He darted around the corner.",
+     "find": "went down the street",
+     "text": "darted around the corner"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And you? You weren’t just walking, were you?",
+     "find": "I went after him."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No way. I tore after him, and I was yelling.",
+     "find": "I went after him.",
+     "text": "I tore after him, yelling his name."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those two verbs did all the work.",
+     "find": "tore after him"
+    }
+   ],
+   "end": "Now it’s your turn. Use at least one strong action verb.",
+   "ask": {
+    "who": "writer",
+    "q": "What did you do when it got harder?",
+    "opts": [
+     {
+      "t": "I moved fast",
+      "reply": "Did you race, scramble or leap? Pick the one that fits."
+     },
+     {
+      "t": "I froze",
+      "reply": "That counts. What did your hands and feet do?"
+     },
+     {
+      "t": "I called for help",
+      "reply": "Did you yell, or was it more like a whisper?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Act it out. Then write down the thing your body did."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence has the strongest verb?",
+    "opts": [
+     {
+      "t": "I scrambled up the muddy hill.",
+      "ok": true,
+      "why": "Yes! I can see your hands and knees in the mud."
+     },
+     {
+      "t": "I went up the hill.",
+      "ok": false,
+      "why": "Went doesn’t show how. Did you walk, climb or run?"
+     },
+     {
+      "t": "I was on the hill.",
+      "ok": false,
+      "why": "Was doesn’t show any action. What did you do there?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "When it got harder",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "When it got harder",
+   "items": [
+    "I told what I did when things got harder.",
+    "I used at least one strong action verb.",
+    "This part comes next in my story."
+   ],
+   "next": "Next time, you’ll find your most important moment.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.3",
+    "title": "My middle"
+   },
+   {
+    "lid": "3.2",
+    "title": "Who I am in my story"
+   }
+  ],
+  "carryTitle": "Your writing so far"
+ }
+}

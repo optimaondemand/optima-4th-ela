@@ -1844,15 +1844,14 @@ window.matchClick = function (item) {
   return r;
 };
 /* The 🔊 Hear the word button sits inside the word tile, so its icon was part of the text and the line was
-   never found. Weeks 1–6 (Dec 26 2026) read the word without it, and their word-part matches get lines too.
-   Later weeks are unchanged until Bethany says to turn this on for them. */
+   never found. Reads the word without it (all weeks, Bethany Dec 26 2026), and word-part matches get lines too
+   when a lesson's DATA has them. */
 function missWord(el) {
-  if (!(+LESSON.week <= 6)) return el.textContent.trim();
   var c = el.cloneNode(true);
   [].forEach.call(c.querySelectorAll('button, [role="button"]'), function (x) { x.parentNode.removeChild(x); });
   return c.textContent.replace(/[\u{1F50A}\u{1F446}]/gu, '').trim();
 }
-if (+LESSON.week <= 6 && typeof window.rootMatchClick === 'function') {
+if (typeof window.rootMatchClick === 'function') {
   var _origRootMatch = window.rootMatchClick;
   window.rootMatchClick = function (item) {
     var grid = item.closest('.root-match-grid'), sel = grid ? grid.querySelector('.root-match-item.selected') : null;
@@ -3449,6 +3448,172 @@ WORDGAME.way = function (cfg, act, game, W) {
     win.hidden = false;
     win.innerHTML = second ? (cfg.win || 'The path is clear.')
                          : (cfg.winDay || 'The way is lit.');
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Nicodemus's map and the maze (Mrs. Frisby, week 3): in lesson 3.1 each right word
+   moves the house one step closer to the lee of the stone (Ch. 13); in lesson 3.3 each
+   right word opens one gate of the maze (Ch. 16). Places and objects only. Same
+   mechanics as the pantry. ── */
+WORDGAME.plan = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* lesson 1 of the week: Nicodemus's map, the house moves in four steps. Lesson 3: the maze, four gates */
+  var PER = 4, base = 0, second = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var pts = '', bg = '', k, x, y, POS, svgIn;
+  if (!second) {
+    /* the garden from above (Ch. 13): furrows curve around the big stone and leave a safe spot behind it */
+    POS = [[196, 176], [262, 200], [336, 202], [398, 172], [436, 126]];
+    for (k = 0; k < 13; k++) {
+      y = 28 + k * 16.4; var d = y - 126, push = Math.max(0, 62 - Math.abs(d)) * (d < 0 ? -1 : 1);
+      if (Math.abs(d) < 6) { bg += '<path class="fu" d="M44 ' + f(y) + ' H252"/><path class="fu" d="M508 ' + f(y) + ' H596"/>'; continue; }
+      bg += '<path class="fu" d="M44 ' + f(y) + ' H214 C260 ' + f(y) + ' 258 ' + f(y + push) + ' 312 ' + f(y + push) + ' H352 C430 ' + f(y + push) + ' 452 ' + f(y) + ' 506 ' + f(y) + ' H596"/>';
+    }
+    for (k = 1; k < 5; k++) pts += '<path class="gh" d="M' + POS[k - 1].join(' ') + ' L' + POS[k].join(' ') + '"/><g class="pt fp" data-k="' + (k - 1) + '"><circle cx="' + f((POS[k - 1][0] + POS[k][0]) / 2) + '" cy="' + f((POS[k - 1][1] + POS[k][1]) / 2) + '" r="4"/></g>';
+    svgIn = '<rect class="tb" width="640" height="250"/><path class="pp" d="M24 14 L618 9 L622 238 L20 243 Z"/><g>' + bg + '</g>' +
+      '<path class="safe" d="M368 88 Q440 100 486 126 Q440 154 368 166 Z"/><path class="stone" d="M262 126 Q258 78 312 74 Q372 66 384 104 Q396 146 352 168 Q292 184 262 126 Z"/><path class="crk" d="M296 98 L318 116 L312 140 M340 92 L352 112"/>' +
+      '<g class="pts">' + pts + '</g><g class="mv"><rect class="hs" x="-19" y="-13" width="38" height="26" rx="2"/><rect class="hh" x="-12" y="-7" width="10" height="14"/><rect class="hh" x="3" y="-7" width="10" height="14"/></g>' +
+      '<text class="lb" x="323" y="60">big stone</text><text class="lb" x="520" y="98">safe spot</text><path class="ar" d="M512 104 L478 118"/><path class="pen" d="M566 226 L606 188 L612 194 L572 232 L562 236 Z"/>';
+  } else {
+    /* the maze (Ch. 16) from above: a straight way with four gates, and wrong turns off it that go nowhere */
+    POS = [[52, 126], [160, 126], [268, 126], [376, 126], [498, 126]];
+    var GX = [106, 214, 322, 430];
+    for (k = 0; k < 4; k++) pts += '<g class="pt gt" data-k="' + k + '"><rect class="gb" x="' + (GX[k] - 5) + '" y="102" width="10" height="48" rx="3"/><path class="gz" d="M' + (GX[k] - 2) + ' 108 l5 8 h-6 l6 10 h-6 l6 10 h-6 l4 8"/></g>';
+    svgIn = '<rect class="fl" width="640" height="250"/><path class="hl" d="M18 102 H470 V150 H18 Z M60 30 H96 V102 H60 Z M60 30 H190 V60 H60 Z M136 150 H172 V222 H136 Z M136 194 H288 V222 H136 Z M246 34 H282 V102 H246 Z M246 34 H400 V62 H246 Z M352 150 H388 V222 H352 Z M352 194 H456 V222 H352 Z"/>' +
+      '<path class="wl" d="M18 102 H60 V30 H190 V60 H96 V102 H246 V34 H400 V62 H282 V102 H470 M18 150 H136 V222 H288 V194 H172 V150 H352 V222 H456 V194 H388 V150 H470 M18 102 V150"/>' +
+      '<rect class="sky" x="470" y="0" width="170" height="250"/><path class="lawn" d="M470 118 Q540 104 640 116 V250 H470 Z"/><g class="bush"><circle cx="566" cy="112" r="20"/><circle cx="592" cy="106" r="24"/><circle cx="618" cy="114" r="20"/></g><circle class="sun" cx="604" cy="42" r="17"/><path class="wl" d="M470 0 V102 M470 150 V250"/>' +
+      '<g class="pts">' + pts + '</g><g class="mv"><circle class="ha" r="17"/><circle class="st" r="8"/></g>';
+  }
+  var svg = '<svg class="spk-pl-svg" viewBox="0 0 640 250" role="img" aria-label="' + (second ? 'A maze seen from above. Four gates block the way to a green lawn.' : 'A pencil map of a garden. Plow lines curve around a big stone and leave a safe spot behind it. A small block sits in the way of the plow.') + '">' + svgIn + '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-plan';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'Nicodemus’s Map') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-pl-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    var mv = box.querySelector('.mv'), at = POS[Math.min(4, full)];
+    if (mv) mv.style.transform = 'translate(' + at[0] + 'px,' + at[1] + 'px)';
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + (second ? 'gates open.' : 'moves made.') : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = second ? (cfg.win || 'All four gates are open.')
+                         : (cfg.winDay || 'The house is safe behind the stone.');
     box.classList.add('done'); if (second) box.classList.add('free');
     paint(false);
     if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);

@@ -13,7 +13,7 @@ _ = {
  "2-4": ("The Bookworm", "Carl Spitzweg", "about 1850", "An old man stands on a tall library ladder, reading, with books in both hands and under his arm."),
  "3-1": ("A Market by Candlelight", "Petrus van Schendel", "19th century", "People shop at a market stall at night. A single bright lamp lights their faces."),
  "3-2": ("Louis Pasteur", "Albert Edelfelt", "1885", "A scientist in a laboratory holds up a glass jar and studies it closely."),
- "3-3": ("The Reading Lesson", "Jonathan Pratt", "19th century", "A child reads aloud by a big stone fireplace."),
+ "3-3": ("The Reading Lesson", "Jonathan Pratt", "19th century", "An older girl helps a small child read a book by a big stone fireplace."),
  "3-4": ("The Gust of Wind", "Jean-Baptiste-Camille Corot", "19th century", "A strong wind bends the trees over as people walk along a path."),
  "4-1": ("Wivenhoe Park, Essex", "John Constable", "1816", "A big country house stands behind trees, across a wide lawn and a lake."),
  "4-2": ("Traveling Tinkers", "William Shayer", "19th century", "Travelers rest with their horses and donkey beside a country road."),

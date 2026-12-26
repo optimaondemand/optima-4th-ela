@@ -243,7 +243,7 @@
   },
   "demo": {
    "title": "Sam describes his street",
-   "doc": "My street was nice. It was raining.",
+   "doc": "My street was nice. It was sunny.",
    "moves": [
     {
      "who": "writer",
@@ -259,28 +259,28 @@
     {
      "who": "writer",
      "act": "replace",
-     "say": "It’s long, and there are puddles all over.",
+     "say": "It’s long, and every house has a mailbox out front.",
      "find": "My street was nice",
-     "text": "My street is long, with a puddle by every driveway"
+     "text": "My street is long, with a mailbox by every driveway"
     },
     {
      "who": "guide",
      "act": "highlight",
-     "say": "Did you hear the rain? Did you feel it?",
-     "find": "It was raining"
+     "say": "That’s how it looked. What could you hear? What could you feel?",
+     "find": "It was sunny"
     },
     {
      "who": "writer",
      "act": "replace",
-     "say": "I heard it on the mailboxes. And the sidewalk was freezing.",
-     "find": "It was raining",
-     "text": "Rain tapped on the mailboxes, and the sidewalk was cold under my feet"
+     "say": "Somebody’s sprinkler was on. And I was running through wet grass.",
+     "find": "It was sunny",
+     "text": "A sprinkler hissed, and the wet grass was cold under my feet"
     },
     {
      "who": "guide",
      "act": "highlight",
-     "say": "Now I’m cold, too. That’s how I know it’s working.",
-     "find": "the sidewalk was cold under my feet"
+     "say": "Now my feet are cold, too. That’s how I know it’s working.",
+     "find": "the wet grass was cold under my feet"
     }
    ],
    "end": "Now it’s your turn. Give us one thing to smell, hear or touch.",

@@ -8,7 +8,7 @@ DAYS = {
  1: D('My beginning', 'plan how your story starts', 'I tell where I was, when it was, and what started it. For example: “I was in the kitchen on a Saturday. My brother had left the back door open.” That’s how the goat got in.',
   'Sam plans his beginning', 'I was at home. It was a day. My dog got out.', [
    W('none', 'This is how my story starts. I think it needs more.'), T('highlight', 'Where were you standing? I can’t see it yet.', 'I was at home'), W('replace', 'Right at the front door.', 'I was at home', 'I was at the front door'),
-   T('highlight', 'Which day? What was it like out?', 'It was a day'), W('replace', 'It was Saturday, and it was raining.', 'It was a day', 'It was a rainy Saturday'),
+   T('highlight', 'Which day? What was it like out?', 'It was a day'), W('replace', 'It was Saturday, and it was sunny out.', 'It was a day', 'It was a sunny Saturday'),
    T('highlight', 'How did he get out? Something had to start it.', 'My dog got out'), W('replace', 'I opened the door to get the mail. That’s what started it.', 'My dog got out', 'I opened the door to get the mail, and Bingo darted out')],
   'Now it’s your turn. Where, when, and what started it.',
   ASK('When did your story start?', ('Before school', 'Those are rushed. What were you doing right before the trouble?'), ('While I was playing', 'What were you playing? Put that in.'), ('On a trip', 'Where were you going? Name the place.'), ('I’m not sure yet', 'Think about the weather, or what you were wearing. That can bring it back.')),
@@ -17,10 +17,10 @@ DAYS = {
   'Your turn: plan your beginning', 'Use the moment you starred. Tell what really happened.', [('1.4', 'Why my moment matters')], LAST,
   ['I told where I was.', 'I told when it was.', 'I told what started the trouble.'], 'Next time, you’ll describe the place.', 'Write where you were, when it was, and what started the trouble.'),
  2: D('The place in my story', 'describe the place, so your reader can stand there too', 'I use something I could smell, hear or touch. For example: “The kitchen smelled like burnt toast. The floor was cold on my feet.” You don’t need a lot. One good detail will do it.',
-  'Sam describes his street', 'My street was nice. It was raining.', [
-   W('none', 'This is where it happened. I ran all the way down my street.'), T('highlight', 'Nice how? I’ve never been there.', 'nice'), W('replace', 'It’s long, and there are puddles all over.', 'My street was nice', 'My street is long, with a puddle by every driveway'),
-   T('highlight', 'Did you hear the rain? Did you feel it?', 'It was raining'), W('replace', 'I heard it on the mailboxes. And the sidewalk was freezing.', 'It was raining', 'Rain tapped on the mailboxes, and the sidewalk was cold under my feet'),
-   T('highlight', 'Now I’m cold, too. That’s how I know it’s working.', 'the sidewalk was cold under my feet')],
+  'Sam describes his street', 'My street was nice. It was sunny.', [
+   W('none', 'This is where it happened. I ran all the way down my street.'), T('highlight', 'Nice how? I’ve never been there.', 'nice'), W('replace', 'It’s long, and every house has a mailbox out front.', 'My street was nice', 'My street is long, with a mailbox by every driveway'),
+   T('highlight', 'That’s how it looked. What could you hear? What could you feel?', 'It was sunny'), W('replace', 'Somebody’s sprinkler was on. And I was running through wet grass.', 'It was sunny', 'A sprinkler hissed, and the wet grass was cold under my feet'),
+   T('highlight', 'Now my feet are cold, too. That’s how I know it’s working.', 'the wet grass was cold under my feet')],
   'Now it’s your turn. Give us one thing to smell, hear or touch.',
   ASK('What do you remember best about your place?', ('A sound', 'Good. What made the sound?'), ('A smell', 'Smells stick with you. What did it smell like?'), ('How something felt', 'Was it hot, cold, bumpy, wet? Pick the best word.'), ('I’m not sure yet', 'Shut your eyes and go back there. What do you hear first?')),
   'Try it together: find the sound', 'A good detail uses one of your senses. Tap one.',
