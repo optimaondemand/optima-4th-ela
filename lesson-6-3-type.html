@@ -2471,13 +2471,16 @@ return all.length?all[all.length-1]:null;}
 
   
 
+  <!-- Daily Oral Language -->
+  <div class="activity bl-cyan">
+    <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
     <div class="activity-body">
       <p>The first sentence is <strong>correct</strong>. Tap the parts you notice are done right &mdash; capital letters, punctuation, quotation marks, anything that follows the rules. Then use it as a model to fix the second sentence.</p>
 
       <div class="task-box">
         <div class="dol-model-label">✅ Correct Model — about the novel</div>
         <div class="dol-sentence-wrap" id="dolModel">
-          <span class="dol-highlight-word" onclick="dolHighlight(this,'A title — both letters capitalized with a period.')">Mrs.</span>
+          <span class="dol-highlight-word" onclick="dolHighlight(this,'A title — capital letter and a period.')">Mrs.</span>
           <span class="dol-highlight-word" onclick="dolHighlight(this,'A name — capital letter.')">Frisby</span>
           <span>and </span>
           <span class="dol-highlight-word" onclick="dolHighlight(this,'A name — capital letter.')">Nicodemus</span>
@@ -2503,7 +2506,7 @@ return all.length?all[all.length-1]:null;}
         </div>
       </div>
     </div>
-  
+  </div>
 
   <div class="tab-next-wrap">
     <p class="tab-transition-voice">Now that your mind is warmed up, let&rsquo;s sharpen your words and skills.</p>
@@ -2518,7 +2521,7 @@ return all.length?all[all.length-1]:null;}
 <div class="tab-panel" id="tab-words">
   <!-- Vocab review only on D3/D4 -->
   <div class="activity bl-cyan">
-    <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">🔤</div><div><div class="activity-title">Virtue Words</div><div class="activity-sub">Quick review</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div><div class="activity-title">🔤 The Four Virtues</div><div class="activity-sub">Quick review</div></div></div>
     <div class="activity-body">
       <p>The four virtue words you've been studying this unit. Tap any card to flip it.</p>
       <div class="vocab-grid">
@@ -2527,6 +2530,14 @@ return all.length?all[all.length-1]:null;}
         <div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🤝</div><div class="fc-word">honesty</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">honesty</div><div class="fc-def">Telling the truth, even when it is hard to say.</div></div></div></div>
         <div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🎩</div><div class="fc-word">courtesy</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">courtesy</div><div class="fc-def">Treating others with kindness and respect.</div></div></div></div>
       </div>
+    </div>
+  </div>
+
+  <div class="activity bl-navy">
+    <div class="activity-head"><div class="activity-num" style="background:#0E1C42;">2</div><div><div class="activity-title">🔠 Spelling: Dropping the Final e</div><div class="activity-sub">Find it in your own story.</div></div></div>
+    <div class="activity-body">
+      <div class="callout callout-info"><span class="callout-icon">🔎</span><p><strong>Remember the rule.</strong> When a word ends in a silent e, drop the e before an ending that starts with a vowel: hope, hoping. Keep it before an ending that starts with a consonant: hope, hopeful.</p></div>
+<div class="swyk"><div class="swyk-label">🪶 Show What You Know</div><div class="swyk-prompt">Look through your final draft. Find one word that ends in -ing or -ed. Write its base word, and tell whether it lost a silent e.</div><div class="textbox-prompt">If you can’t find one, use smile, race or bake.</div><textarea class="journal-box" id="journal-spelling" data-label="Spelling SWYK" placeholder="The word I found is... Its base word is... It lost the e because... / It didn’t have an e because..." oninput="autoSave(this,'dot-spelling');gatherAnswers();"></textarea></div>
     </div>
   </div>
 
@@ -2575,15 +2586,15 @@ return all.length?all[all.length-1]:null;}
 
   <!-- Part A: Chapter Thinking -->
   <div class="activity bl-cyan">
-    <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">A</div><div><div class="activity-title">📖 Chapter Thinking</div><div class="activity-sub">Answer in complete sentences with evidence from the text.</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">A</div><div><div class="activity-title">📖 Chapter Thinking</div><div class="activity-sub">Three questions about your own story.</div></div></div>
     <div class="activity-body">
-      <div class="q-block"><div class="q-text"><span class="q-num">1</span>Type your TITLE here. Make it short, intriguing, and a hint at the virtue your character lives.</div></div>
+      <div class="q-block"><div class="q-text"><span class="q-num">1</span>Type your TITLE here. Make it short, intriguing, and a hint at the virtue you showed.</div></div>
       <div class="textbox-prompt">Try several titles. Keep the one you'd want to open.</div>
       <textarea class="journal-box" id="journal-q1" data-label="Q1: chapter thinking" placeholder="Title: ___" oninput="autoSave(this,'dot-q1');gatherAnswers();"></textarea>
 
       <div class="q-block"><div class="q-text"><span class="q-num">2</span>Type your FINAL DRAFT here. This is the clean version that goes to your reader.</div></div>
       <div class="textbox-prompt">Use paragraphs. Use capital letters. Use what you fixed with MICE in the last lesson.</div>
-      <textarea class="journal-box" id="journal-q2" data-label="Q2: chapter thinking" placeholder="Once upon a time... / It all started when... / [Your strong opener]" oninput="autoSave(this,'dot-q2');gatherAnswers();"></textarea>
+      <textarea class="journal-box" id="journal-q2" data-label="Q2: chapter thinking" placeholder="Type your whole story here, starting with your new opening..." oninput="autoSave(this,'dot-q2');gatherAnswers();"></textarea>
 
       <div class="q-block"><div class="q-text"><span class="q-num">3</span>Type your ABOUT THE AUTHOR line — one sentence about yourself as a writer.</div></div>
       <div class="textbox-prompt">Real books have an author line. So does yours.</div>
@@ -2592,6 +2603,14 @@ return all.length?all[all.length-1]:null;}
   </div>
 
   <!-- Part B: Writing Connection -->
+  <!-- Part B: Word Study Connection -->
+  <div class="activity bl-purple">
+    <div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">B</div><div><div class="activity-title">🔤 Word Study Connection (Spelling)</div><div class="activity-sub">Your spelling response from the Word Study tab.</div></div></div>
+    <div class="activity-body">
+      <p style="font-size:15px;color:#7A88A8;">Your spelling answer was saved on the Word Study tab. It will appear in your gathered work below.</p>
+    </div>
+  </div>
+
   <div class="activity bl-gold" id="writers-workshop">
     <div class="activity-head" style="background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom-color:#F5E6C8;">
       <div class="activity-num" style="background:#C7922C;">✍️</div>
@@ -2676,9 +2695,8 @@ return all.length?all[all.length-1]:null;}
     <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready?</div><div class="turn-in-header-title">Before You Submit</div></div></div>
     <div class="turn-in-body">
       <div class="turn-in-checklist">
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 questions about my own story.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Spelling response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my three RWM responses (Reader, Writer, Mimic) on the Reading tab.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writing Connection sentence.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
@@ -4033,7 +4051,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
-<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-writing"></script>
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-spelling journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 </body>
 </html>
