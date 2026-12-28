@@ -1,0 +1,301 @@
+{
+ "connector": "This is the day I like best. I get a clean piece of paper, and I copy the whole thing over, nice and neat. You get to type yours. Then you give it a title and tell who wrote it. That’s you! Real books have that part, and now yours will, too.",
+ "writingFocus": "Publish",
+ "dol": {
+  "a": {
+   "raw": "nicodemus and brutus joined the colony in thorn valley",
+   "fixed": "<strong>Nicodemus</strong> and <strong>Brutus</strong> joined the colony in <strong>Thorn Valley.</strong>",
+   "why": "Nicodemus and Brutus are names, so they need capitals. Thorn Valley is the name of a place, so it needs two capitals. Colony is a common noun, so it stays lowercase. A period ends the sentence."
+  },
+  "b": {
+   "raw": "teresa and martin lived near the fitzgibbon barn",
+   "fixed": "<strong>Teresa</strong> and <strong>Martin</strong> lived near the <strong>Fitzgibbon</strong> <strong>barn.</strong>",
+   "why": "Teresa and Martin are names, so they need capitals. Fitzgibbon is a family’s name, so it needs one, too. Barn is a common noun, so it stays lowercase. A period ends the sentence."
+  }
+ },
+ "flags": {},
+ "scholar": {
+  "journal-q1": "… and add one title you decided not to use.",
+  "journal-q2": "… and read it out loud once before you go on.",
+  "journal-q3": "… and tell what you want to write about next."
+ },
+ "counters": {
+  "journal-q3": 8,
+  "journal-spelling": 16
+ },
+ "notes": {
+  "vocab": [
+   [
+    "courage",
+    "Choosing to act even when you are afraid."
+   ],
+   [
+    "perseverance",
+    "Not giving up, even when something is hard or takes a long time."
+   ],
+   [
+    "honesty",
+    "Telling the truth, even when it is hard to say."
+   ],
+   [
+    "courtesy",
+    "Treating others with kindness and respect."
+   ]
+  ],
+  "wordParts": "A long word can have three parts. The base in the middle carries the meaning. The prefix changes the meaning, and the suffix decides what kind of word it is: un + help + ful.",
+  "grammar": "Most plurals just add -s: gardens, plans. Add -es after x, and change y to i before -es: boxes, stories. A few change completely: mouse, mice.",
+  "spelling": "Drop the silent e before an ending that starts with a vowel: hope, hoping. Keep it before an ending that starts with a consonant: hope, hopeful."
+ },
+ "plate": {
+  "src": "plates/frisby-6-3.jpg",
+  "alt": "Stacks of yellow books cover a table.",
+  "credit": "Piles of French Novels, Vincent van Gogh, 1887. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-3-welcome",
+   "label": "June’s welcome"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-3-spelling",
+   "label": "June · when the e goes away"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-3-chapter",
+   "label": "June · before you write"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Today you type the real one. Go slowly, and don’t change the story now. You’ve already done the hard part. When it’s all there, you’ll give it a title and add a line about the author. That’s you, by the way.",
+  "spelling": "When I write raking, there’s no e in it. Rake has one, and it goes away when the ending starts with a vowel. It always looks wrong to me for a second, and then I remember. Go hunting in your own story for a word like that.",
+  "chapter": "Try three titles before you pick one. My first one was Goat Story. My brother said that sounded boring, and he was right. Now it’s called Toast. Say each title out loud, and keep the one that would make you open the book."
+ },
+ "navFixes": true,
+ "lens": false,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip.",
+    "Pick a page of your book to read again.",
+    "Fill in the note boxes."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Four Virtues",
+   "steps": [
+    "Read each word, and say what you think it means.",
+    "Tap the card to check."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the rule.",
+    "Look through your final draft for a word that ends in -ing or -ed.",
+    "In the box, write its base word and tell what happened to the e."
+   ]
+  },
+  {
+   "find": "Type Your Final Draft",
+   "steps": [
+    "Open the draft you edited.",
+    "Read the title tests, and think of three titles.",
+    "Then go to the Assignment tab and type it all."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Get out your own story.",
+    "Pick Explorer or Scholar.",
+    "Answer all three questions. Every answer comes from your story."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Tell one thing you’re most proud of.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes his title page",
+   "doc": "Bingo Story\nby Sam",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my title page so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know it’s about Bingo. What happened to him?",
+     "find": "Bingo Story"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He got lost! That’s what the whole story is about.",
+     "find": "Bingo Story",
+     "text": "The Day Bingo Got Lost"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I want to open it. Did this really happen?",
+     "find": "by Sam"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Yes, and I want people to know that.",
+     "find": "by Sam",
+     "text": "A true story by Sam"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "This part is called a dedication. It tells who I wrote it for.",
+     "find": "A true story by Sam",
+     "text": "\nFor Bingo, who came home."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m not crying. It’s just dusty in here.",
+     "find": "who came home"
+    }
+   ],
+   "end": "Now it’s your turn. What are you the most proud of?",
+   "ask": {
+    "who": "writer",
+    "q": "What part of your story makes you proud?",
+    "opts": [
+     {
+      "t": "One sentence I wrote",
+      "reply": "Tell which one it is, and what you like about it."
+     },
+     {
+      "t": "Something I fixed",
+      "reply": "Tell what it was like before you fixed it."
+     },
+     {
+      "t": "I finished the whole thing",
+      "reply": "That’s a big deal! What was the hardest part to get through?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your title and your last line. Which one makes you smile?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which title makes you want to read the story?",
+    "opts": [
+     {
+      "t": "The Night the Lights Went Out",
+      "ok": true,
+      "why": "Yes! Something happened, and I want to find out what."
+     },
+     {
+      "t": "My Story",
+      "ok": false,
+      "why": "Anybody’s story could be called that. What’s yours about?"
+     },
+     {
+      "t": "A Thing That Happened on Saturday",
+      "ok": false,
+      "why": "What thing? Put that in the title."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My title page",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My title page",
+   "items": [
+    "My story has a title.",
+    "I named one thing I’m proud of.",
+    "I told why."
+   ],
+   "next": "Next time, you’ll read your story out loud.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "5.3",
+    "title": "An ending that sticks"
+   },
+   {
+    "lid": "6.1",
+    "title": "My strongest sentence"
+   }
+  ],
+  "carryTitle": "Your writing so far"
+ }
+}

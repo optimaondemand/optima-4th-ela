@@ -1631,6 +1631,19 @@ body.spk-warm .flip-card-back .fc-word-back{color:#A8801F;}
 .spk-hv-svg .mv { transition:transform .8s cubic-bezier(.4,.1,.3,1); } .spk-hv-svg .pt { opacity:0; transition:opacity .5s; } .spk-hv-svg .pt.on { opacity:1; }
 @media (prefers-reduced-motion: reduce) { .spk-hv-svg .mv, .spk-hv-svg .pt { transition:none; } }
 
+/* ── Put the book together (word game, week 6) ── */
+.spk-bb-scene { border-radius:12px; overflow:hidden; border:1px solid #4B3828; box-shadow:inset 0 0 0 3px #FFFDF6, 0 1px 0 #fff; background:#E9D9BC; }
+.spk-bb-svg { display:block; width:100%; height:auto; }
+.spk-bb-svg .wl { fill:#E9D9BC; } .spk-bb-svg .wn { fill:#CFE8F5; } .spk-bb-svg .hi { fill:#94C26E; } .spk-bb-svg .wf { fill:none; stroke:#9A7146; stroke-width:6; }
+.spk-bb-svg .bn { fill:#A97C4C; } .spk-bb-svg .gn { stroke:#8F6536; stroke-width:2; }
+.spk-bb-svg .jr { fill:#7FA9C9; stroke:#3D5285; stroke-width:2.4; } .spk-bb-svg .pc { stroke:#C7922C; stroke-width:6; stroke-linecap:round; } .spk-bb-svg .sp { fill:#D9614C; stroke:#7A2E22; stroke-width:2.4; } .spk-bb-svg .sq { fill:#F6E6C6; }
+.spk-bb-svg .gh rect { fill:none; stroke:#8A7352; stroke-width:2.4; stroke-dasharray:6 6; }
+.spk-bb-svg .pa { fill:#FFFDF6; stroke:#B9A67E; stroke-width:2.4; } .spk-bb-svg .ln { stroke:#B8C2D9; stroke-width:4; stroke-linecap:round; } .spk-bb-svg .th { stroke:#D9614C; stroke-width:5; stroke-linecap:round; }
+.spk-bb-svg .cv { fill:#3E6B4F; stroke:#23402F; stroke-width:3; } .spk-bb-svg .cs { stroke:#23402F; stroke-width:3; } .spk-bb-svg .ce { fill:none; stroke:#D9B45A; stroke-width:2.4; }
+.spk-bb-svg .lb { fill:#FFF6DA; stroke:#D9B45A; stroke-width:2.4; } .spk-bb-svg .tx { font:700 17px 'Lora', Georgia, serif; fill:#14213D; } .spk-bb-svg .st { fill:#F2C14E; stroke:#8A6A1F; stroke-width:1.6; } .spk-bb-svg .rb { fill:#C4483A; }
+.spk-bb-svg .pt { opacity:0; transition:opacity .5s; } .spk-bb-svg .pt.on { opacity:1; }
+@media (prefers-reduced-motion: reduce) { .spk-bb-svg .pt { transition:none; } }
+
 /* Flow fix (Oct 28 2026): "② Then watch your teacher" over a film paired with a character clip */
 .spk-step-label{font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0E1C42;margin:0 0 8px;}
 

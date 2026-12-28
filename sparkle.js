@@ -3925,7 +3925,151 @@ WORDGAME.heave = function (cfg, act, game, W) {
     var win = box.querySelector('.spk-wg-win');
     win.hidden = false;
     win.innerHTML = cfg.winDay || cfg.win || 'The house is safe.';
-    box.classList.add('done'); if (second) box.classList.add('free');
+    box.classList.add('done'); 
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Put the book together (week 6, publishing week): in lesson 6.1 each right base word adds one part
+   to a book: pages, thread, cover, title. Same mechanics as the pantry. ── */
+WORDGAME.bindery = function (cfg, act, game, W) {
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* a workbench by a window, with a book that comes together on it: pages, thread, cover, title and ribbon */
+  var PER = 4, base = 0;
+  var svg = '<svg class="spk-bb-svg" viewBox="0 0 640 250" role="img" aria-label="A wooden workbench by a window. A book is being put together on it.">' +
+    '<rect class="wl" width="640" height="250"/><rect class="wn" x="42" y="22" width="132" height="112" rx="4"/><path class="hi" d="M44 112 C80 92 130 116 172 96 V132 H44 Z"/><path class="wf" d="M42 22 H174 V134 H42 Z M108 22 V134 M42 78 H174"/>' +
+    '<rect class="bn" y="204" width="640" height="46"/><path class="gn" d="M0 218 H640 M0 234 H640"/>' +
+    '<path class="jr" d="M516 160 h44 v44 h-44 Z"/><path class="pc" d="M526 160 L520 112 M538 160 V104 M550 160 L558 116"/><circle class="sp" cx="96" cy="190" r="14"/><circle class="sq" cx="96" cy="190" r="5"/>' +
+    '<g class="gh"><rect x="222" y="62" width="196" height="142" rx="6"/></g>' +
+    '<g class="pt" data-k="0"><rect class="pa" x="232" y="68" width="192" height="130" rx="3"/><path class="ln" d="M262 92 H400 M262 108 H392 M262 124 H400 M262 140 H380 M262 156 H398 M262 172 H350"/></g>' +
+    '<g class="pt" data-k="1"><path class="th" d="M242 76 V92 M242 100 V116 M242 124 V140 M242 148 V164 M242 172 V188"/></g>' +
+    '<g class="pt" data-k="2"><path class="cv" d="M222 68 q0 -8 8 -8 H424 q6 0 6 6 V198 q0 6 -6 6 H230 q-8 0 -8 -8 Z"/><path class="cs" d="M246 60 V204"/><rect class="ce" x="258" y="72" width="160" height="120" rx="4"/></g>' +
+    '<g class="pt" data-k="3"><rect class="lb" x="282" y="92" width="112" height="46" rx="4"/><text class="tx" x="338" y="112" text-anchor="middle">A True</text><text class="tx" x="338" y="130" text-anchor="middle">Story</text><path class="st" d="M338 150 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 Z"/><path class="rb" d="M396 60 V46 h12 V60 M396 204 v22 l6 -6 l6 6 v-22"/></g></svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-bindery';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'The Book Bench') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-bb-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + 'parts added.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = cfg.winDay || cfg.win || 'The book is finished.';
+    box.classList.add('done'); 
     paint(false);
     if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
   }

@@ -6,7 +6,7 @@ hint = lambda h1, why: {"h1": h1, "why": why}
 def dol(*a): return {"a": dict(zip(("raw", "fixed", "why"), a[:3])), "b": dict(zip(("raw", "fixed", "why"), a[3:]))}
 fl = lambda q, n: {"quote": q, "count": n}
 def catcher(title, intro, end, *f): return {"title": title, "intro": intro, "layout": "row", "fields": [{"label": l, "hint": h, "rows": 3} for l, h in f], "end": {"label": end, "hint": ""}}
-def build(week, L, T, V, NOTES, WATCH, WS, WORD, READ, WRITE, daily=True, budget=950):
+def build(week, L, T, V, NOTES, WATCH, WS, WORD, READ, WRITE, daily=True, budget=950, lens=True, steps=None):      # steps: other What to do steps, by activity title (week 6 has no chapters)
     for d in L:
         X = L[d]; ws, lab = WS[d]; W1 = WATCH[d] if isinstance(WATCH, dict) else WATCH      # week 5 watches for two virtues
         X["notes"] = dict(X.get("notes", {}), vocab=V[d] if isinstance(V, dict) else V, **NOTES)
@@ -20,7 +20,7 @@ def build(week, L, T, V, NOTES, WATCH, WS, WORD, READ, WRITE, daily=True, budget
               ("Word Study Connection", ["Nothing to do here. Your Word Study answer shows up in your work below."]),
               ("Writer.s Workshop", ["Listen to today’s goal.", "Play Sam’s demo and answer his question.", "Try the practice question.", WRITE[d], "Tap the three check lines."])]
         X["plate"] = PLATES['%d-%d' % (week, d)]
-        X.update(media=m, transcripts=T[d], navFixes=True, lens=True, todo=[{"find": f, "steps": s} for f, s in t])
+        X.update(media=m, transcripts=T[d], navFixes=True, lens=lens, todo=[{"find": f, "steps": (steps or {}).get(f, s)} for f, s in t])
         p = 'data/lesson-%d-%d.json' % (week, d)
         if os.path.exists(p):                      # keep the Writer's Workshop block that tools/ww_g4/ww.py added
             ww = json.load(io.open(p, encoding='utf-8')).get('ww')

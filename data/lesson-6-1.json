@@ -1,0 +1,405 @@
+{
+ "connector": "No new chapters this week! It’s all about your story. I’ve been working on mine in my field notebook, up in the hayloft, where nobody can read over my shoulder. Today I’m not checking my spelling yet. I’m asking a bigger question: What part of this story needs me the most?",
+ "writingFocus": "Publish",
+ "dol": {
+  "a": {
+   "raw": "a brave writer reads her words out loud",
+   "fixed": "<strong>A</strong> brave writer reads her words out <strong>loud.</strong>",
+   "why": "A starts the sentence, so it needs a capital. A period ends the sentence."
+  },
+  "b": {
+   "raw": "my best sentence is the shortest one",
+   "fixed": "<strong>My</strong> best sentence is the shortest <strong>one.</strong>",
+   "why": "My starts the sentence, so it needs a capital. A period ends the sentence."
+  }
+ },
+ "flags": {},
+ "scholar": {
+  "journal-q1": "… and tell what made the first one weak.",
+  "journal-q2": "… and tell which of your five senses you used.",
+  "journal-q3": "… and tell what a reader might wonder at that spot."
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24
+ },
+ "hints": {
+  "fill1": {
+   "h1": "When you do somebody a favor, what do you give them?",
+   "why": "Help is the base: un + help + ful."
+  },
+  "fill2": {
+   "h1": "What do you do with blocks?",
+   "why": "Build is the base: re + build + ing."
+  },
+  "fill3": {
+   "h1": "You and your friend both want pizza. You two…",
+   "why": "Agree is the base: dis + agree + ment."
+  },
+  "fill4": {
+   "h1": "What happens to a glass when you drop it?",
+   "why": "Break is the base: un + break + able."
+  }
+ },
+ "miss": {
+  "match": {
+   "courage": "Mrs. Frisby was scared of the owl, and she went in anyway. Look for the meaning about being afraid.",
+   "perseverance": "It took the rats a long time to get out of NIMH. Look for the meaning about not quitting.",
+   "honesty": "Look at the first part of the word: honest. What does an honest person tell you?",
+   "courtesy": "Justin bowed when he met Mrs. Frisby. Look for the meaning about being kind and polite."
+  },
+  "sort": {
+   "mouse → mice": "Did it just add an s, or did more change?",
+   "box → boxes": "Count the letters that were added. Is it just an s?",
+   "story → stories": "Look at the y. What happened to it?",
+   "garden → gardens": "Cover the last letter. Is the first word still there?",
+   "plan → plans": "Cover the last letter. Is the first word still there?",
+   "rope → ropes": "Cover the last letter. Is the first word still there?",
+   "hope → hoping": "Look for the e from hope. Is it still there?",
+   "write → writing": "Look for the e from write. Is it still there?",
+   "make → making": "Look for the e from make. Is it still there?",
+   "hope → hopeful": "Look for the e from hope. Is it still there?",
+   "care → careful": "Look for the e from care. Is it still there?",
+   "use → useful": "Look for the e from use. Is it still there?"
+  }
+ },
+ "wordgame": {
+  "type": "bindery",
+  "strand": "Morphology",
+  "kicker": "The Book Bench",
+  "h": "Put the book together",
+  "voice": "Tap a word, then the place where it’s hiding. Or drag it there. Say the whole long word out loud to check it.",
+  "meanings": {
+   "help": "do a favor",
+   "build": "put together",
+   "agree": "think the same",
+   "break": "smash"
+  },
+  "why": {
+   "icon": "📖",
+   "q": "Why a book?",
+   "t": "This week, your story gets a title and a cover. A book is made of parts: the pages in the middle, and a cover on each side. These words are made that way, too. Each right word adds one part to the book."
+  },
+  "winDay": "The book is finished! All it needs now is a story. You know somebody who’s writing one."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Borrow a move",
+   "intro": "Reread a short part of Mrs. Frisby that made you feel something.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "A strong word or detail",
+     "hint": "Copy just that word or phrase",
+     "rows": 3
+    },
+    {
+     "label": "What it does",
+     "hint": "How did it make you feel?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "Where I can try this in my own story:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q2"
+  ]
+ },
+ "notes": {
+  "wgrd": "The first time you read, you find out what happens. The second time, you can see how the writer did it. Then you can try the same move in your own story.",
+  "vocab": [
+   [
+    "courage",
+    "Choosing to act even when you are afraid."
+   ],
+   [
+    "perseverance",
+    "Not giving up, even when something is hard or takes a long time."
+   ],
+   [
+    "honesty",
+    "Telling the truth, even when it is hard to say."
+   ],
+   [
+    "courtesy",
+    "Treating others with kindness and respect."
+   ]
+  ],
+  "wordParts": "A long word can have three parts. The base in the middle carries the meaning. The prefix changes the meaning, and the suffix decides what kind of word it is: un + help + ful.",
+  "grammar": "Most plurals just add -s: gardens, plans. Add -es after x, and change y to i before -es: boxes, stories. A few change completely: mouse, mice.",
+  "spelling": "Drop the silent e before an ending that starts with a vowel: hope, hoping. Keep it before an ending that starts with a consonant: hope, hopeful."
+ },
+ "plate": {
+  "src": "plates/frisby-6-1.jpg",
+  "alt": "A woman at a desk looks up from the letter she is writing.",
+  "credit": "A Lady Writing, Johannes Vermeer, about 1665. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-1-welcome",
+   "label": "June’s welcome"
+  },
+  "morphology": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-1-morphology",
+   "label": "June · look in the middle"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-1-chapter",
+   "label": "June · before you write"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. We’re done with the book, and now it’s all about you. This week you’ll finish your true story, give it a title and read it out loud. Today is for big changes. Don’t worry about commas yet. Just make it better.",
+  "morphology": "Some words are like a sandwich. There’s something on the front, something on the back, and the good part in the middle. Cover both ends with your fingers and see what’s left. When a long word scares you, start in the middle.",
+  "chapter": "Read your whole story before you answer these. I read mine to the barn cat, because she never interrupts. If I trip on a sentence, that’s the one I fix. Find the spot where you trip, and start there."
+ },
+ "navFixes": true,
+ "lens": false,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip.",
+    "Pick a page of your book to read again.",
+    "Fill in the note boxes."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Cover the front and the back of each one.",
+    "Tap See if you were right.",
+    "Play the game: tap a word, then the place where it’s hiding.",
+    "In Show What You Know, build a word with all three parts."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out honesty.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Look at how each word changed.",
+    "Tap a pair, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, name the two groups."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look for the silent e in each pair.",
+    "Tap a pair, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, tell the rule."
+   ]
+  },
+  {
+   "find": "FARM",
+   "steps": [
+    "Open your Week 5 draft and read it out loud.",
+    "Do one letter at a time: F, A, R, M.",
+    "Make each change in your own document."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Get out your own story.",
+    "Pick Explorer or Scholar.",
+    "Answer all three questions. Every answer comes from your story."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Copy your strongest sentence, and tell why you picked it.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam picks his best one",
+   "doc": "A bike roared around the corner.\nI picked it because it’s good.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my strongest sentence. My stomach drops when I read it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s good, but why? Which word does the work?",
+     "find": "because it’s good"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Roared. It’s a loud word.",
+     "find": "because it’s good.",
+     "text": "because “roared” lets you hear how fast the bike was."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now that’s a reason. What does it feel like to read it?",
+     "find": "A bike roared around the corner."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I still get scared, and I know how it ends!",
+     "find": "how fast the bike was.",
+     "text": " It still scares me a little."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s how you know it’s working.",
+     "find": "It still scares me a little."
+    }
+   ],
+   "end": "Now it’s your turn. Find the sentence you can feel.",
+   "ask": {
+    "who": "writer",
+    "q": "Which sentence in your story do you like best?",
+    "opts": [
+     {
+      "t": "One near the beginning",
+      "reply": "What does it make your reader wonder?"
+     },
+     {
+      "t": "One in the middle",
+      "reply": "Which word in it does the most work?"
+     },
+     {
+      "t": "The last one",
+      "reply": "How does it leave your reader feeling?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your story out loud. Where does your voice change?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one tells why the sentence works?",
+    "opts": [
+     {
+      "t": "The word slammed lets you hear the door.",
+      "ok": true,
+      "why": "Yes! It points to one word and tells what it does."
+     },
+     {
+      "t": "It’s my favorite.",
+      "ok": false,
+      "why": "I believe you. What makes it your favorite?"
+     },
+     {
+      "t": "It has ten words in it.",
+      "ok": false,
+      "why": "It can be long or short. What does it make the reader feel?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My strongest sentence",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My strongest sentence",
+   "items": [
+    "I read my whole story out loud.",
+    "I copied my strongest sentence.",
+    "I told why it works."
+   ],
+   "next": "Next time, you’ll fix the last small mistakes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "5.1",
+    "title": "One clear sentence"
+   },
+   {
+    "lid": "5.2",
+    "title": "A better opening"
+   },
+   {
+    "lid": "5.3",
+    "title": "An ending that sticks"
+   }
+  ],
+  "carryTitle": "Your writing from last week"
+ }
+}
