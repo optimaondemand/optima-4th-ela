@@ -1602,6 +1602,23 @@ body.spk-warm .flip-card-back .fc-word-back{color:#A8801F;}
 .spk-pl-svg .ha { fill:#FFD978; opacity:.45; } .spk-pl-svg .st { fill:#FFF3CE; stroke:#C7922C; stroke-width:2.4; }
 @media (prefers-reduced-motion: reduce) { .spk-pl-svg .mv, .spk-pl-svg .gt { transition:none; } }
 
+/* ── The rats' plow and the first field (Mrs. Frisby word game, week 4) ── */
+.spk-vl-scene { border-radius:12px; overflow:hidden; border:1px solid #4B3828; box-shadow:inset 0 0 0 3px #FFFDF6, 0 1px 0 #fff; background:#4A4B55; }
+.spk-vl-svg { display:block; width:100%; height:auto; }
+.spk-vl-svg .rk { fill:#4A4B55; } .spk-vl-svg .cr { fill:none; stroke:#383943; stroke-width:3; } .spk-vl-svg .wr { stroke:#22232B; stroke-width:2.4; }
+.spk-vl-svg .gl { fill:#FFE08A; opacity:.2; } .spk-vl-svg .bu { fill:#FFF0B8; stroke:#C7922C; stroke-width:1.6; }
+.spk-vl-svg .bn { fill:#9A7146; stroke:#5C3D22; stroke-width:2; } .spk-vl-svg .bl { stroke:#5C3D22; stroke-width:12; }
+.spk-vl-svg .gh path { fill:none; stroke:#C9CBD6; stroke-width:2; stroke-dasharray:5 5; opacity:.75; }
+.spk-vl-svg .wd { fill:#C98F4E; stroke:#5C3D22; stroke-width:2.6; } .spk-vl-svg .wg { fill:none; stroke:#8F5F2E; stroke-width:1.6; }
+.spk-vl-svg .mt { fill:#DCE2EC; stroke:#3A4A6B; stroke-width:2.6; stroke-linejoin:round; } .spk-vl-svg .rv { fill:#3A4A6B; }
+.spk-vl-svg .rg { fill:none; stroke:#E6EBF5; stroke-width:6; stroke-linecap:round; } .spk-vl-svg .ro { fill:none; stroke:#E8C98A; stroke-width:4.5; stroke-linecap:round; } .spk-vl-svg .hr { fill:none; stroke:#D9614C; stroke-width:5; stroke-linejoin:round; stroke-linecap:round; }
+.spk-vl-svg .sk { fill:#CFE8F5; } .spk-vl-svg .su { fill:#FFE08A; } .spk-vl-svg .m1 { fill:#8FA0BF; } .spk-vl-svg .m2 { fill:#6E8F78; } .spk-vl-svg .tr { fill:#3F6E46; }
+.spk-vl-svg .gs { fill:#94C26E; } .spk-vl-svg .po { fill:#7FC4E0; stroke:#4E93B4; stroke-width:2; } .spk-vl-svg .rp { stroke:#fff; stroke-width:2; opacity:.7; }
+.spk-vl-svg .so { fill:#8A5F3A; stroke:#5C3D22; stroke-width:2; } .spk-vl-svg .rw { stroke:#5E3E22; stroke-width:5; stroke-linecap:round; }
+.spk-vl-svg .sp { fill:#B6E07E; stroke:#D6F2A6; stroke-width:2; stroke-linecap:round; }
+.spk-vl-svg .pt { opacity:0; transition:opacity .5s; } .spk-vl-svg .pt.on { opacity:1; }
+@media (prefers-reduced-motion: reduce) { .spk-vl-svg .pt { transition:none; } }
+
 /* Flow fix (Oct 28 2026): "② Then watch your teacher" over a film paired with a character clip */
 .spk-step-label{font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0E1C42;margin:0 0 8px;}
 

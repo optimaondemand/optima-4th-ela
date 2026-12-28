@@ -1,0 +1,389 @@
+{
+ "connector": "Once we found a bike in our ditch, and my brother wanted to keep it. Dad made us knock on four doors until we found out whose it was. The rats find something today, too, but they can’t knock on any doors. The chapter starts out sad. Notice how careful the rats are, even with nobody around.",
+ "writingFocus": "Add Craft",
+ "dol": {
+  "a": {
+   "raw": "the lift is faster than the stairs brutus explained",
+   "fixed": "<strong>“The</strong> lift is faster than the <strong>stairs,” Brutus</strong> <strong>explained.</strong>",
+   "why": "Quotation marks go around the words he says. The needs a capital T, and a comma goes inside the last quotation mark. Brutus needs a capital, and a period ends the sentence."
+  },
+  "b": {
+   "raw": "the truck is stuck in the mud justin said",
+   "fixed": "<strong>“The</strong> truck is stuck in the <strong>mud,” Justin</strong> <strong>said.</strong>",
+   "why": "Quotation marks go around the words he says. The needs a capital T, and a comma goes inside the last quotation mark. Justin needs a capital, and a period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell which detail tells you the most about him.",
+  "journal-q2": "… and tell what they could have done instead.",
+  "journal-q3": "… and give one reason somebody might not agree with you."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 32
+ },
+ "miss": {
+  "match": {
+   "-ful": "Your cup can be full to the top. Look for the meaning about being full.",
+   "-less": "A cloudless sky doesn’t have any clouds. Look for the meaning about not having something.",
+   "-ness": "Kind tells what somebody is like. Kindness is the name for it. Look for the meaning with darkness in it.",
+   "-ly": "This ending tells how somebody does something. Look for the meaning with softly in it.",
+   "permanently": "If you moved somewhere permanently, how long would you stay?",
+   "electrocuted": "This is why you never touch a broken power line. Look for the meaning about a shock.",
+   "assorted": "You sort socks to put the same kinds together. Assorted socks aren’t like that. Look for the meaning about mixing.",
+   "indignantly": "Say “That’s not fair!” the way you’d really say it. That’s indignantly."
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Clue list",
+   "intro": "Nicodemus works things out just by looking. You can do it, too.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "Clues about the old man",
+     "hint": "His clothes, his truck, his campfire",
+     "rows": 3
+    },
+    {
+     "label": "What each clue tells me",
+     "hint": "What kind of person was he?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "Why I think the rats bury the old man:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q2"
+  ]
+ },
+ "notes": {
+  "wgrd": "The author won’t always tell you why a character does something. Think of two possible reasons, and keep the one with more clues.",
+  "vocab": [
+   [
+    "permanently",
+    "In a way that lasts a long time or forever."
+   ],
+   [
+    "electrocuted",
+    "Killed or badly hurt by an electric shock."
+   ],
+   [
+    "assorted",
+    "Of many different kinds mixed together."
+   ],
+   [
+    "indignantly",
+    "In an angry, offended way, because something seems unfair."
+   ]
+  ],
+  "wordParts": "A suffix goes at the end of a word. -ful means full of, -less means without, -ness means the state of being, and -ly means in this way: hopeful, hopeless, kindness, quietly.",
+  "grammar": "A complete sentence has a subject (who or what) and a predicate (what they do), and it finishes its thought. A fragment is missing one of those, so it leaves you waiting: Running toward the rosebush.",
+  "spelling": "The ending -ed has three sounds. After a t or a d, it adds a beat: plant·ed, need·ed. After other sounds, it sounds like t (walked) or d (moved) and adds no beat. The spelling is always -ed."
+ },
+ "virtue": {
+  "kind": "log",
+  "title": "Self-governance log",
+  "intro": "Nobody is watching the rats in the woods. Which moment from Chapter 21 shows best that they choose the right thing anyway? Tap one.",
+  "options": [
+   {
+    "t": "They stop and bury the old man, even though they don’t know who he is."
+   },
+   {
+    "t": "They ask whose truck it is before they look inside."
+   },
+   {
+    "t": "They talk about whether his family could ever be found."
+   },
+   {
+    "t": "They wonder if there’s a better way to live than stealing."
+   }
+  ],
+  "line": "Finish the sentence: This shows self-governance because…",
+  "placeholder": "This shows self-governance because…",
+  "kicker": "Self-Governance Watch · after you read",
+  "icon": "🐭",
+  "name": "self-governance"
+ },
+ "plate": {
+  "src": "plates/frisby-4-2.jpg",
+  "alt": "Travelers rest with their horses and donkey beside a country road.",
+  "credit": "Traveling Tinkers, William Shayer, 19th century. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-2-welcome",
+   "label": "June’s welcome"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-2-grammar",
+   "label": "June · what about the goat?"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-2-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Today the rats find something that will change their lives, and it isn’t theirs. Nobody’s watching. So what do they do first? I read that part twice. See if you agree with how they decide.",
+  "grammar": "My brother talks in pieces. Because of the goat. Under the porch. I have to say, what about the goat? That’s how you catch a fragment. Read it out loud. If you want to ask, what about it, then something is missing.",
+  "read": "Nicodemus never talked to the old man, but he figures out a lot just by looking around. The truck tells him some of it. So does the campfire. Make your own list of clues. Then think about what the rats do for him, and why they’d bother."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each suffix means.",
+    "Tap a suffix, then tap its meaning. The words in the parentheses help."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read each line out loud.",
+    "Tap every fragment.",
+    "In the box, tell what one fragment is missing."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every -ed word that adds a beat.",
+    "In the box, tell about one word you tapped."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 21.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Clue list boxes.",
+    "After you read, do the Self-Governance Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write a sentence that describes one thing with three details.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam shows you Bingo",
+   "doc": "I saw Bingo. He was near the road.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to describe Bingo. He’s a dog, not a thing, but he’s the one you need to see."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What did he look like right that second?",
+     "find": "I saw Bingo."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "His ears were flopping, and his tongue was out.",
+     "find": "I saw Bingo.",
+     "text": "There was Bingo, with his ears flopping and his tongue out."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s two details, and he looks so happy. How near is near?",
+     "find": "He was near the road."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Really near. That’s my third detail.",
+     "find": "He was near the road.",
+     "text": "He was three feet from the curb."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He’s having fun, and he’s in danger. Now I’m scared, too.",
+     "find": "three feet from the curb"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one thing, and look at it closely.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you describe?",
+    "opts": [
+     {
+      "t": "Something I held",
+      "reply": "How heavy was it? How did it feel in your hands?"
+     },
+     {
+      "t": "Something I saw",
+      "reply": "What color was it? What was odd about it?"
+     },
+     {
+      "t": "Something that broke",
+      "reply": "What did the pieces look like?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Pick the thing your story couldn’t happen without."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence gives three details?",
+    "opts": [
+     {
+      "t": "The tent was orange, patched with tape, and sagging in the middle.",
+      "ok": true,
+      "why": "Yes! Color, tape, and the sag. I can see all three."
+     },
+     {
+      "t": "The tent was nice.",
+      "ok": false,
+      "why": "Nice could be any tent. What did this one look like?"
+     },
+     {
+      "t": "We had an orange tent.",
+      "ok": false,
+      "why": "Orange is one detail. What else would I see?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Let us see it",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Let us see it",
+   "items": [
+    "I picked one thing.",
+    "I gave three details about it.",
+    "My reader could draw it."
+   ],
+   "next": "Next time, you’ll use time words, so your reader never gets lost.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.1",
+    "title": "My opening"
+   },
+   {
+    "lid": "4.1",
+    "title": "Somebody talks"
+   }
+  ],
+  "carryTitle": "Your writing so far"
+ }
+}

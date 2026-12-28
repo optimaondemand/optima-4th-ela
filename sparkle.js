@@ -3680,6 +3680,168 @@ WORDGAME.plan = function (cfg, act, game, W) {
   if (placed.length === W.length) finish(true);
 };
 
+/* ── The rats' plow and the first field (Mrs. Frisby, week 4): in lesson 4.1 each right word
+   adds one part to the plow (Ch. 20); in lesson 4.3 each right word plants one row in
+   Thorn Valley (Ch. 22). Places and objects only. Same mechanics as the pantry. ── */
+WORDGAME.valley = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* lesson 1 of the week: the workshop, four parts of the plow. Lesson 3: the clearing in the valley, four rows */
+  var PER = 4, base = 0, second = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var pts = '', bg = '', k, x, svgIn;
+  if (!second) {
+    /* the rats' workshop (Ch. 20): a cave with light bulbs, a bench, and a plow that comes together on it */
+    for (k = 0; k < 5; k++) { x = 80 + k * 120; bg += '<path class="wr" d="M' + x + ' 0 V' + (22 + (k % 2) * 8) + '"/><circle class="gl" cx="' + x + '" cy="' + (32 + (k % 2) * 8) + '" r="24"/><circle class="bu" cx="' + x + '" cy="' + (32 + (k % 2) * 8) + '" r="8"/>'; }
+    var BODY = 'M196 176 C226 116 300 92 398 96 L404 122 C326 122 270 144 246 182 Z', PT = 'M196 176 L246 182 L172 202 Z', RING = 'M318 92 a16 16 0 1 1 26 0', ROPE = 'M344 74 C404 46 470 88 520 132';
+    svgIn = '<rect class="rk" width="640" height="250"/><path class="cr" d="M0 70 L46 96 L30 140 M640 60 L590 92 L612 150 M150 60 L176 84"/>' + bg +
+      '<rect class="bn" x="96" y="202" width="452" height="16" rx="3"/><path class="bl" d="M128 218 V250 M516 218 V250"/>' +
+      '<g class="gh"><path d="' + BODY + '"/><path d="' + PT + '"/><path d="' + RING + '"/><path d="' + ROPE + '"/></g>' +
+      '<g class="pts"><g class="pt" data-k="0"><path class="wd" d="' + BODY + '"/><path class="wg" d="M240 160 C272 126 326 110 392 110 M258 164 C288 136 336 120 396 118"/></g>' +
+      '<g class="pt" data-k="1"><path class="mt" d="' + PT + '"/><circle class="rv" cx="214" cy="180" r="2.6"/><circle class="rv" cx="229" cy="182" r="2.6"/></g>' +
+      '<g class="pt" data-k="2"><path class="rg" d="' + RING + '"/></g>' +
+      '<g class="pt" data-k="3"><path class="ro" d="' + ROPE + '"/><path class="hr" d="M520 132 q-20 10 -14 34 q14 14 28 0 q8 -24 -14 -34 M520 132 q22 2 34 26 q-4 18 -22 14"/></g></g>';
+  } else {
+    /* the clearing in Thorn Valley (Ch. 22): cliffs all around, a pond, and four rows waiting for seeds */
+    for (k = 0; k < 4; k++) {
+      var y = 152 + k * 25, x0 = 92 - k * 16, x1 = 420 + k * 14, n = 9 + k; pts += '<g class="pt" data-k="' + k + '">';
+      for (x = 0; x < n; x++) { var cx = x0 + 14 + x * (x1 - x0 - 28) / (n - 1), h = 11 + k * 2.4; pts += '<path class="sp" d="M' + f(cx) + ' ' + y + ' V' + f(y - h) + ' M' + f(cx) + ' ' + f(y - h * .55) + ' q-8 -1 -9 -9 q8 0 9 9 M' + f(cx) + ' ' + f(y - h * .7) + ' q8 -1 9 -9 q-8 0 -9 9"/>'; }
+      pts += '</g>'; bg += '<path class="rw" d="M' + x0 + ' ' + y + ' H' + x1 + '"/>';
+    }
+    svgIn = '<rect class="sk" width="640" height="250"/><circle class="su" cx="520" cy="38" r="18"/><path class="m1" d="M0 96 L70 34 L132 78 L214 18 L300 82 L378 30 L462 86 L548 40 L640 98 V250 H0 Z"/><path class="m2" d="M0 118 L60 92 L150 112 L260 88 L360 110 L470 90 L560 112 L640 94 V250 H0 Z"/>' +
+      '<path class="tr" d="M8 128 l12 -30 l12 30 Z M34 130 l11 -26 l11 26 Z M566 128 l12 -32 l12 32 Z M592 130 l12 -28 l12 28 Z M540 128 l10 -22 l10 22 Z"/><rect class="gs" y="126" width="640" height="124"/><ellipse class="po" cx="560" cy="176" rx="66" ry="25"/><path class="rp" d="M526 172 h28 M556 184 h34"/>' +
+      '<path class="so" d="M96 134 H416 L484 238 H34 Z"/>' + bg + '<g class="pts">' + pts + '</g>';
+  }
+  var svg = '<svg class="spk-vl-svg" viewBox="0 0 640 250" role="img" aria-label="' + (second ? 'A green valley with steep mountains all around, a pond, and a dirt field with four empty rows.' : 'A workshop in a cave, lit by light bulbs. A small plow is being built on the workbench.') + '">' + svgIn + '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-valley';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'The Rats’ Workshop') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-vl-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + (second ? 'words planted.' : 'words built.') : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = second ? (cfg.win || 'All four rows are planted.')
+                         : (cfg.winDay || 'The plow is finished.');
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
 /* ── Fill the Treasure Chamber (Prince Caspian, weeks 26–30; Bethany, Nov 19 2026).
    The children find the ruined castle's treasure chamber in Ch. 2: a dark vault with
    empty niches in its walls. Each right word part sets one treasure back in its niche,
