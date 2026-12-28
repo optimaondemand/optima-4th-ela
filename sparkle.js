@@ -5958,9 +5958,10 @@ function buildVirtue4() {
    ══════════════════════════════════════════════════════════════ */
 var G4W_WHO = { guide: { name: 'Grete', pitch: 0.95, rate: 0.9 }, writer: { name: 'Sam', pitch: 1.2, rate: 0.97 }, me: { name: 'You', pitch: 1, rate: 1 } };
 var G4W_NB = 'oao.g4ela.ww.nb';
-/* Sam's portrait (from Bethany, Dec 28 2026). The letter stays underneath, so it shows if the picture can't load. */
+/* portraits from Bethany (Dec 28 2026). The letter stays underneath, so it shows if a picture can't load. */
+var G4W_PICS = { Sam: 'sam', June: 'june' };
 function g4wFace(who, size) {
-  var pic = who === 'writer' && G4W_WHO.writer.name === 'Sam' ? '<img src="assets/companions/sam.jpg" alt="" onerror="this.remove()">' : '';
+  var art = G4W_PICS[G4W_WHO[who].name], pic = art ? '<img src="assets/companions/' + art + '.jpg" alt="" onerror="this.remove()">' : '';
   if (pic) size = Math.round(size * 1.3);
   return '<span class="g4w-face g4w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' + esc(G4W_WHO[who].name.charAt(0)) + pic + '</span>';
 }
@@ -6239,7 +6240,7 @@ function g4wDemo(D) {
   });
   var N = D.moves.length, cur = -1, playing = false, timer = null, token = 0;
   var box = document.createElement('div'); box.className = 'g4w-demo g4w-demo-talk';
-  box.innerHTML = '<div class="g4w-demo-grid"><div class="g4w-demo-pagewrap"><div class="g4w-demo-pagek">' + (G4W_WHO.writer.name === 'Sam' ? g4wFace('writer', 40) : '') + esc(D.pageLabel || (G4W_WHO.writer.name + '’s page')) + '</div><div class="g4w-demo-paper" aria-live="polite"></div></div>' +
+  box.innerHTML = '<div class="g4w-demo-grid"><div class="g4w-demo-pagewrap"><div class="g4w-demo-pagek">' + (G4W_PICS[G4W_WHO.writer.name] ? g4wFace('writer', 40) : '') + esc(D.pageLabel || (G4W_WHO.writer.name + '’s page')) + '</div><div class="g4w-demo-paper" aria-live="polite"></div></div>' +
     '<div class="g4w-demo-chat" aria-live="polite"></div></div>' +
     '<div class="g4w-demo-ask" hidden></div>' +
     '<div class="g4w-demo-ctl"><button type="button" class="g4w-demo-back" aria-label="Back one part">◀ Back</button>' +
