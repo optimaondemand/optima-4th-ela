@@ -2016,6 +2016,8 @@ mark.g4w-sw { background: transparent; border-bottom: 3px dotted #3B6EA5; cursor
 .g4w-carry-k { font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #8A6212; }
 .g4w-demo-askk, .g4w-nb-note, .g4w-nb-text, .g4w-guess-more, .g4w-st-wc { font-size: 16px !important; }
 .g4w-face { flex: none; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; font: 900 19px Nunito, sans-serif; }
+.g4w-face { position: relative; overflow: hidden; } .g4w-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.g4w-face-writer { background: #7B5BB0; color: #fff; box-shadow: 0 0 0 2px #CDB3EC; } .g4w-demo-pagek .g4w-face { margin-right: 10px; vertical-align: middle; }
 .g4w-bub .g4w-face-guide { color: #6B4A0A; } .g4w-bub .g4w-face-writer { background: #7B5BB0; color: #fff; }
 .g4w-opt-btn.picked { background: #8A6212 !important; border-color: #8A6212 !important; }
 .g4w-goal > .spk-guide-wrap { margin: 0 0 14px; }
