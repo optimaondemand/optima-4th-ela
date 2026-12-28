@@ -305,5 +305,13 @@
    }
   ],
   "carryTitle": "Your story plan so far"
+ },
+ "miss": {
+  "match": {
+   "sub-": "Think of a submarine. Where does it travel?",
+   "inter-": "When you interrupt, you cut in between somebody’s words. Look for the meaning with interrupt and international.",
+   "-rupt": "When a volcano erupts, it breaks open. Look for the meaning about breaking.",
+   "-merge": "When a whale submerges, it goes down into the water. Look for the meaning about dipping."
+  }
  }
 }

@@ -71,7 +71,10 @@
    "trees": "Tree takes a plain -s.",
    "boxes": "Try saying \"boxs.\" The x makes you need the extra -es.",
    "brushes": "Try saying \"brushs.\" The sh makes you need the extra -es.",
-   "stories": "Story ends in consonant + y, so the y became an i before -es."
+   "stories": "Story ends in consonant + y, so the y became an i before -es.",
+   "box → boxes": "Try saying “boxs.” The x makes you need the extra -es.",
+   "story → stories": "Look at the y at the end of story. It changed to an i, and then -es was added.",
+   "brush → brushes": "Try saying “brushs.” The sh makes you need the extra -es."
   }
  },
  "copia": {

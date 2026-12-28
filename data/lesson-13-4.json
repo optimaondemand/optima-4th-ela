@@ -305,5 +305,13 @@
    }
   ],
   "carryTitle": "Your notes so far"
+ },
+ "miss": {
+  "match": {
+   "spect": "A spectator watches the game. Look for the meaning about looking.",
+   "struct": "A construction crew puts up a house. Look for the meaning about building.",
+   "in-": "When you inspect a box, you look inside it. Look for the meaning about into.",
+   "de-": "When something is destroyed, it comes down. Look for the meaning about down or away."
+  }
  }
 }
