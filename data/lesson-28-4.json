@@ -402,5 +402,13 @@
   ],
   "carryTitle": "A paragraph you already wrote",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "inspect": "Look at spect. Your spectacles help you do this.",
+   "reject": "Look at the front, re-, and then at ject. Which way does it get thrown?",
+   "manuscript": "Look at both parts. Man- is about your hand, and script is about words.",
+   "spectacle": "Look at spect. When something amazing goes by, what does everybody do?"
+  }
  }
 }

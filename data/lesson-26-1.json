@@ -443,5 +443,13 @@
   "carry": [],
   "carryTitle": "",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "thicket": "Look at the first part, thick. Which meaning is about lots of plants close together?",
+   "inhabited": "Look at the middle, habit. An animal’s habitat is where it lives.",
+   "brambles": "Ouch! These grab your socks when you walk by. Which meaning has something sharp in it?",
+   "junction": "Two train lines come together here. Which meaning is a place?"
+  }
  }
 }

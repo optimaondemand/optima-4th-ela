@@ -424,5 +424,19 @@
    }
   ],
   "carryTitle": "Your essay so far"
+ },
+ "miss": {
+  "match": {
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "international": "Look at the front, inter-, and then at nation. How many countries are in it?",
+   "submarine": "Look at the front, sub-. Where would you go to find one?",
+   "superpower": "Look at the front, super-. Is this an ordinary kind of power?"
+  },
+  "sort": {
+   "contraband": "The Union army used this word in its camps. Is it a camp word, or a word that describes?",
+   "commissary": "Soldiers went here to get their food. Which group is that?",
+   "rebeldom": "It isn’t a rank or a supply. It’s a nickname. Which group fits better?",
+   "gallant": "Try it in front of a noun: a gallant soldier. What is it doing?"
+  }
  }
 }

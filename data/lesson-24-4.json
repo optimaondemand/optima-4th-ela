@@ -381,5 +381,13 @@
    }
   ],
   "carryTitle": "Your essay so far"
+ },
+ "miss": {
+  "match": {
+   "legend": "Harriet Tubman became one. People still tell about her. Which meaning is about telling?",
+   "confident": "You know you can do it. Look for the meaning about trust.",
+   "compensate": "Harriet waited years for the money she was owed. Look for the meaning about paying.",
+   "elect": "Your class does this to pick a president. Look for the meaning about choosing."
+  }
  }
 }

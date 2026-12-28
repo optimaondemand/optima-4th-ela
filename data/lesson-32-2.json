@@ -208,5 +208,15 @@
     "Last, write one or two sentences about your reading lens."
    ]
   }
- ]
+ ],
+ "miss": {
+  "match": {
+   "credible": "Look at cred. Would you think this person is telling the truth?",
+   "extend": "Look at tend. What does a rubber band do when you pull it?",
+   "compress": "Look at press, and at com-, which means together. Think of squeezing a sponge.",
+   "contain": "Look at tain. What does a lunch box do with your lunch?",
+   "elevate": "Look at lev. Think of putting your sore foot on a pillow.",
+   "persist": "Look at sist. You’ve tried six times. Do you quit?"
+  }
+ }
 }

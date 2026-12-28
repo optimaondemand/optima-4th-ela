@@ -418,5 +418,13 @@
   "carry": [],
   "carryTitle": "",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "challenge": "You say, “I’ll race you to that tree!” What did you just give your friend?",
+   "combat": "Two people have swords, and they aren’t playing. What are they doing?",
+   "dictate": "One person talks, and somebody else holds the pen. What is the first person doing?",
+   "marshal": "He doesn’t fight. He watches to make sure it’s fair."
+  }
  }
 }

@@ -394,5 +394,15 @@
   ],
   "carryTitle": "Your writing from the last two weeks",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "incredible": "Look at cred, and at the front, in-, which means not.",
+   "sustain": "Look at tain, and at sus-, which means from below. What does a beam do for a roof?",
+   "impression": "Look at press. What does your boot leave in the mud?",
+   "resist": "Look at sist. Somebody tells you to do something wrong. What do you do?",
+   "extension": "Look at the end, -sion. It’s a thing. Think of a cord that makes another cord longer.",
+   "elevation": "Look at lev. A sign on a mountain tells you this number."
+  }
  }
 }

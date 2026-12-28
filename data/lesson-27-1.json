@@ -433,5 +433,13 @@
   "carry": [],
   "carryTitle": "",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "tutor": "You might get one if you need extra help with math. What would that person do?",
+   "astronomy": "Look at the first part, astro. Astronauts go there. What would you study?",
+   "usurper": "The crown was never his, and he’s wearing it. How did he get it?",
+   "sternly": "Think of a teacher who isn’t smiling. How does she talk?"
+  }
  }
 }

@@ -267,5 +267,19 @@
   "src": "plates/pc-ch5.jpg",
   "alt": "A rider on a dark horse travels through a forest at night.",
   "credit": "The Black Horseman, for Vasilisa the Beautiful, Ivan Bilibin, 1899–1900. Public domain, via Wikimedia Commons."
+ },
+ "miss": {
+  "match": {
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "distract": "Look at tract. A tractor pulls. What gets pulled here?",
+   "instruct": "Look at struct. It’s about building. What does a teacher build in you?",
+   "export": "Look at the front, ex-. An exit takes you out. What’s going out here?"
+  },
+  "sort": {
+   "tutor": "Can you shake hands with one?",
+   "usurper": "Is it somebody, or is it something you know?",
+   "astronomy": "Can you shake hands with it, or do you study it?",
+   "sternly": "It tells how somebody talks. Is it a person?"
+  }
  }
 }

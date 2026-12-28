@@ -417,5 +417,13 @@
   ],
   "carryTitle": "Paragraphs that can help you",
   "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+ },
+ "miss": {
+  "match": {
+   "sovereign": "Think of a king or a queen. Who is above them?",
+   "proclamation": "Look at the middle, claim. A town crier stands in the square. What is he doing?",
+   "dominion": "Look at domin. It’s about being the master. What does the master have?",
+   "corrupt": "Look at rupt. Something is broken, but you can’t see it from the outside."
+  }
  }
 }

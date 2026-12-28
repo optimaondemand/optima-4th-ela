@@ -1864,6 +1864,30 @@ if (typeof window.rootMatchClick === 'function') {
   };
 }
 
+/* Weeks 24-32 have matching and sorting games with handlers of their own. They get the same lines (Dec 28 2026). */
+['vocabMatchClick', 'morphMatchClick'].forEach(function (fn) {
+  var orig = window[fn]; if (typeof orig !== 'function') return;
+  window[fn] = function (item) {
+    var grid = item.closest('.root-match-grid, .match-grid'), sel = grid ? grid.querySelector('.is-word.selected, .selected') : null;
+    var r = orig.apply(this, arguments);
+    if (sel && sel !== item && !item.classList.contains('matched')) {
+      var w = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
+      if (w) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(w)]);
+    }
+    return r;
+  };
+});
+if (typeof window.dropVocabChip === 'function') {
+  var _origVocabDrop = window.dropVocabChip;
+  window.dropVocabChip = function (colDrop, colName) {
+    var g = colDrop.closest('.sort-game'), sel = window.vocabSortSelected;
+    var wrong = sel && sel.getAttribute('data-group') !== colName, label = sel ? missWord(sel) : '';
+    var r = _origVocabDrop.apply(this, arguments);
+    if (wrong && g) missLine(g, ((DATA.miss || {}).sort || {})[label]);
+    return r;
+  };
+}
+
 var _origDrop = window.dropSortChip;
 window.dropSortChip = function (colDrop, colName) {
   var g = colDrop.closest('.sort-game');

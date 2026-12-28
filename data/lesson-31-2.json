@@ -252,5 +252,27 @@
     "Last, write one or two sentences about your reading lens."
    ]
   }
- ]
+ ],
+ "miss": {
+  "match": {
+   "erupt": "Look at rupt, and at the front, e-, which means out.",
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "inscription": "Look at script. You might find one on an old stone.",
+   "spectator": "Look at spect, and at the end, -or. An actor is a person. So is this.",
+   "dominate": "Look at domin. Think of one player who runs the whole game.",
+   "regulate": "Look at reg. It’s in regulation, too. That’s another word for a rule."
+  },
+  "sort": {
+   "pneumonia": "Which book starts with a sick child?",
+   "warily": "In which book would you have to watch out for a cat?",
+   "indignant": "In which book does somebody make fun of a girl’s red hair?",
+   "vexed": "Which book has Marilla in it?",
+   "solemnly": "In which book does a girl promise to be brave for her friend?",
+   "occupation": "Which book has soldiers on the street corners in Denmark?",
+   "plantation": "In which book was a girl born into slavery in Maryland?",
+   "emancipation": "Which book is about getting free, and helping others get free?",
+   "allegiance": "In which book do talking animals promise to follow a young king?",
+   "sovereign": "Which book has Aslan in it?"
+  }
+ }
 }

@@ -379,5 +379,13 @@
    }
   ],
   "carryTitle": "Your essay so far"
+ },
+ "miss": {
+  "match": {
+   "trans-": "Think of transport. A truck takes something from one side of the country to the other.",
+   "inter-": "Think of interrupt. You cut in while two people are talking. Where are you?",
+   "sub-": "Think of a submarine. Where does it go?",
+   "super-": "Think of a superpower. Is it regular, or is it more than that?"
+  }
  }
 }
