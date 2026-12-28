@@ -3842,6 +3842,155 @@ WORDGAME.valley = function (cfg, act, game, W) {
   if (placed.length === W.length) finish(true);
 };
 
+/* ── Move the house (Mrs. Frisby, week 5): in lesson 5.1 each right word is one step of moving the
+   cement block to its new hole behind the stone (Ch. 25): towers up, lift, roll, lower.
+   Things and places only. Same mechanics as the pantry. ── */
+WORDGAME.heave = function (cfg, act, game, W) {
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* a side view of the garden at night: the old hole, the big stone, and the new hole behind it (Ch. 25) */
+  var PER = 4, base = 0, second = false, POS = [[0, 0], [0, 0], [0, -62], [346, -62], [346, 0]], k;
+  function tower(x) { return '<path class="tw" d="M' + x + ' 152 V62 M' + (x + 122) + ' 152 V62"/><path class="ld" d="M' + (x - 5) + ' 84 h10 M' + (x - 5) + ' 106 h10 M' + (x - 5) + ' 128 h10 M' + (x + 117) + ' 84 h10 M' + (x + 117) + ' 106 h10 M' + (x + 117) + ' 128 h10"/><path class="br" d="M' + (x - 12) + ' 60 H' + (x + 134) + '"/><circle class="pu" cx="' + (x + 38) + '" cy="68" r="7"/><circle class="pu" cx="' + (x + 84) + '" cy="68" r="7"/>'; }
+  var stars = ''; [[40, 26], [118, 48], [196, 20], [262, 40], [330, 18], [408, 46], [470, 22], [612, 30], [590, 62], [24, 70]].forEach(function (q) { stars += '<circle class="st" cx="' + q[0] + '" cy="' + q[1] + '" r="1.8"/>'; });
+  var svg = '<svg class="spk-hv-svg" viewBox="0 0 640 250" role="img" aria-label="A garden at night. Mrs. Frisby’s house is a cement block sitting in a hole. A new hole is ready on the other side of a big stone.">' +
+    '<rect class="sk" width="640" height="250"/>' + stars + '<circle class="mo" cx="540" cy="38" r="20"/><path class="hl" d="M0 128 C120 104 220 122 320 112 C430 102 540 124 640 108 V160 H0 Z"/>' +
+    '<path class="bg" d="M262 154 C254 96 292 60 330 62 C374 64 402 104 396 154 Z"/><path class="bs" d="M286 142 C284 108 304 82 326 80"/>' +
+    '<rect class="so" y="150" width="640" height="100"/><path class="gr" d="M0 150 H640"/><path class="ho" d="M66 150 V216 H174 V150 Z M412 150 V216 H520 V150 Z"/>' +
+    '<g class="pt" data-k="0">' + tower(59) + '</g><g class="pt" data-k="2">' + tower(405) + '</g>' +
+    '<g class="mv"><g class="pt" data-k="1"><circle class="ro" cx="88" cy="219" r="6"/><circle class="ro" cx="120" cy="219" r="6"/><circle class="ro" cx="152" cy="219" r="6"/></g>' +
+    '<rect class="bk" x="74" y="158" width="92" height="54" rx="4"/><ellipse class="ov" cx="98" cy="185" rx="13" ry="17"/><ellipse class="ov" cx="142" cy="185" rx="13" ry="17"/></g>' +
+    '<g class="pt" data-k="3"><path class="tu" d="M540 150 q-4 -22 -14 -28 M540 150 q0 -26 2 -34 M540 150 q6 -20 16 -26 M548 150 q8 -14 18 -16"/><ellipse class="lt" cx="528" cy="150" rx="10" ry="6"/></g></svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-heave';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'One Night to Do It') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-hv-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    var mv = box.querySelector('.mv'), at = POS[Math.min(4, full)];
+    if (mv) mv.style.transform = 'translate(' + at[0] + 'px,' + at[1] + 'px)';
+    if (mv) mv.querySelectorAll('.ro').forEach(function (r) { r.style.opacity = full >= 4 ? 0 : 1; });   /* the rollers come out at the end */
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + 'steps done.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = cfg.winDay || cfg.win || 'The house is safe.';
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
 /* ── Fill the Treasure Chamber (Prince Caspian, weeks 26–30; Bethany, Nov 19 2026).
    The children find the ruined castle's treasure chamber in Ch. 2: a dark vault with
    empty niches in its walls. Each right word part sets one treasure back in its niche,

@@ -1,0 +1,430 @@
+{
+ "connector": "I had a hard time with this one. Part of it is scary, and part of it is sad. Then the plow comes through the garden, and you find out if the owl was right. I read the last page out loud to my brother. He asked me a question I couldn’t answer. See if you end up with the same one.",
+ "writingFocus": "Revise",
+ "dol": {
+  "a": {
+   "raw": "jeremy flew over the fence by mr fitzgibbons garden",
+   "fixed": "<strong>Jeremy</strong> flew over the fence by <strong>Mr. Fitzgibbon’s</strong> <strong>garden.</strong>",
+   "why": "Jeremy is a name, so it needs a capital. Mr. Fitzgibbon’s needs two capitals, a period after Mr., and an apostrophe because the garden belongs to him. A period ends the sentence."
+  },
+  "b": {
+   "raw": "the tractor rolled past mrs fitzgibbons porch",
+   "fixed": "<strong>The</strong> tractor rolled past <strong>Mrs. Fitzgibbon’s</strong> <strong>porch.</strong>",
+   "why": "The starts the sentence, so it needs a capital. Mrs. Fitzgibbon’s needs two capitals, a period after Mrs., and an apostrophe because the porch belongs to her. A period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell what somebody did for Brutus.",
+  "journal-q2": "… and tell one problem that isn’t solved for certain.",
+  "journal-q3": "… and name the moment when you think she changed the most."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 32,
+  "journal-q2": 32,
+  "journal-q3": 32
+ },
+ "hints": {
+  "g4w5ff1": {
+   "h1": "Where are the rats going to live? It’s a place, not a person.",
+   "why": "Thorn Valley names one place, so both words get capitals."
+  },
+  "g4w5ff2": {
+   "h1": "Who is the leader of the rats?",
+   "why": "Nicodemus names one rat, so it gets a capital."
+  },
+  "g4w5ff3": {
+   "h1": "Who climbed up the curtain?",
+   "why": "Justin names one rat, so it gets a capital."
+  },
+  "g4w5ff4": {
+   "h1": "Who was her husband?",
+   "why": "Jonathan names one mouse, so it gets a capital."
+  },
+  "s4w5ff1": {
+   "h1": "Run ends in one vowel and one consonant. Do you double the n?",
+   "why": "Run has one vowel and one consonant at the end, so the n doubles."
+  },
+  "s4w5ff2": {
+   "h1": "Jump ends in two consonants, m and p. Do you double the p?",
+   "why": "Jump ends in two consonants, so nothing doubles."
+  },
+  "s4w5ff3": {
+   "h1": "Stop ends in one vowel and one consonant. Do you double the p?",
+   "why": "Stop has one vowel and one consonant at the end, so the p doubles."
+  },
+  "s4w5ff4": {
+   "h1": "Help ends in two consonants, l and p. Do you double the p?",
+   "why": "Help ends in two consonants, so nothing doubles."
+  }
+ },
+ "miss": {
+  "match": {
+   "-ed": "Think of yesterday. Which meaning is about something that already happened?",
+   "-ing": "Think of right now. Which meaning is about something that’s still going on?",
+   "-er": "Put two people side by side. Which meaning compares them?",
+   "-est": "Only one person can win the race. Which meaning is about the winner?",
+   "vantage": "Think of Mia at the top of the slide. What could she do from up there?",
+   "conference": "The teachers had one in the library. What were they doing together?",
+   "thoughtfully": "Think of Omar and the cookie. How was he acting?",
+   "patchwork": "Think of the quilt. What was it made of?"
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Does the ending prove it?",
+   "intro": "Say your big idea first. Then read the ending slowly.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "What the ending shows us",
+     "hint": "What do you see and hear on the last page?",
+     "rows": 3
+    },
+    {
+     "label": "What it doesn’t tell us",
+     "hint": "What are you still wondering?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "The one detail I would point to first:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q2",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "Authors choose the last page on purpose. Say your theme out loud, and ask if the ending proves it.",
+  "vocab": [
+   [
+    "vantage",
+    "A place from which you can see well."
+   ],
+   [
+    "conference",
+    "A meeting where people talk about an important topic."
+   ],
+   [
+    "thoughtfully",
+    "In a careful, considerate way, thinking about others."
+   ],
+   [
+    "patchwork",
+    "Something made of many small pieces put together."
+   ]
+  ],
+  "wordParts": "These endings change a word. -ed means it already happened, -ing means it’s happening now, -er means more, and -est means the most: jumped, running, taller, tallest.",
+  "grammar": "A proper noun names one particular person, place or thing, and it always starts with a capital letter: Nicodemus, Thorn Valley. A common noun names any one of a kind: mouse, garden.",
+  "spelling": "Double the last letter when the word is one syllable, ends in one vowel and one consonant, and the ending starts with a vowel: run, running; stop, stopped. Jump ends in two consonants, so it doesn’t double: jumping."
+ },
+ "virtue": {
+  "kind": "sort",
+  "title": "Hope, or worry?",
+  "yes": "Gives me hope",
+  "no": "Makes me worry",
+  "intro": "Read each moment from Chapters 27 and 28.",
+  "items": [
+   {
+    "t": "The plow misses the Frisbys’ house by more than two feet.",
+    "ok": true,
+    "why": "The owl and the rats got it right, so the house is safe this year and next year, too."
+   },
+   {
+    "t": "One rat helps Brutus out and then goes back into the tunnel.",
+    "ok": false,
+    "why": "He was brave, but he went back into the gas. Mrs. Frisby never saw him come out."
+   },
+   {
+    "t": "The rats have seeds, and they have a valley to plant them in.",
+    "ok": true,
+    "why": "Now they can try to live on food they grow. That’s what they’ve wanted all along."
+   },
+   {
+    "t": "Timothy runs ahead with the other children.",
+    "ok": true,
+    "why": "At the start of the book, he couldn’t get out of bed."
+   }
+  ],
+  "kicker": "Hope Watch · after you read",
+  "icon": "🐭",
+  "name": "hope"
+ },
+ "plate": {
+  "src": "plates/frisby-5-3.jpg",
+  "alt": "A quiet brook runs through a forest, with sunlight on the grass.",
+  "credit": "The Brook in the Woods, Worthington Whittredge, about 1885–1886. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-3-welcome",
+   "label": "June’s welcome"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-3-spelling",
+   "label": "June · plan it, then plant it"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-3-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June, and this is the end of the book. I’ll warn you, Chapter 27 is a tough one. I had to put it down and go see the goat for a minute. Then I came back for the last part, and I’m glad I did. Take your time.",
+  "spelling": "Dad is planning the bean field. That word comes from plan, and it doubles its last letter. Next month he’ll be planting it. That one comes from plant, and it doesn’t double. Look at the end of the short word first. It tells you what to do.",
+  "read": "You’ll be up in a tree with Mrs. Frisby, so you only know what she can see. Keep count of the rats. Then slow down for the last chapter. It’s quiet after all that noise. Notice what the author leaves for you to wonder about."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each suffix means.",
+    "Tap a suffix, then tap its meaning. The words in the parentheses help."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the word bank.",
+    "Type the missing name in each sentence. Then tap Check My Work.",
+    "In the box, write a sentence with both kinds of nouns."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look at the end of the short word. Decide if you should double.",
+    "Type the whole new word. Then tap Check My Work.",
+    "In the box, build one more word."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 27 and 28.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Does the ending prove it boxes.",
+    "After you read, do the Hope Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write a new last sentence for your story.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam goes back to the door",
+   "doc": "I carried Bingo home. The end was when I went home.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s how my story ends."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You already told me you went home. Do you need this?",
+     "find": "The end was when I went home."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It says the same thing again.",
+     "find": " The end was when I went home."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Think back. What did you do at the very beginning?",
+     "find": "I carried Bingo home."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I opened the door. That’s how he got out!",
+     "find": "I carried Bingo home.",
+     "text": " This time, I closed the door behind us."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It goes right back to where it started. I love that.",
+     "find": "This time, I closed the door behind us."
+    }
+   ],
+   "end": "Now it’s your turn. What do you want your reader to feel at the end?",
+   "ask": {
+    "who": "writer",
+    "q": "How do you want your reader to feel?",
+    "opts": [
+     {
+      "t": "Glad that it’s over",
+      "reply": "What could they see that shows everything is okay?"
+     },
+     {
+      "t": "Like you learned something",
+      "reply": "Tell what you do now that you didn’t do before."
+     },
+     {
+      "t": "Like laughing",
+      "reply": "Save the funniest part for the very last line."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Look at your opening. Can you bring something back from it?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which ending goes back to the beginning?",
+    "opts": [
+     {
+      "t": "Now I keep my library book on my pillow, where I can’t miss it.",
+      "ok": true,
+      "why": "Yes! The book is back, and I can tell that something changed."
+     },
+     {
+      "t": "That was my day.",
+      "ok": false,
+      "why": "It stops, but it doesn’t leave me with a feeling."
+     },
+     {
+      "t": "Then we had spaghetti.",
+      "ok": false,
+      "why": "What happened to the book? I was worried about it!"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "An ending that sticks",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "An ending that sticks",
+   "items": [
+    "My last sentence leaves a feeling.",
+    "It goes back to the beginning, or it leaves my reader thinking.",
+    "It isn’t just “the end.”"
+   ],
+   "next": "Next time, you’ll hunt for small mistakes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.4",
+    "title": "My ending"
+   },
+   {
+    "lid": "5.2",
+    "title": "A better opening"
+   }
+  ],
+  "carryTitle": "Your writing so far"
+ }
+}

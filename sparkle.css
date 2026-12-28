@@ -1619,6 +1619,18 @@ body.spk-warm .flip-card-back .fc-word-back{color:#A8801F;}
 .spk-vl-svg .pt { opacity:0; transition:opacity .5s; } .spk-vl-svg .pt.on { opacity:1; }
 @media (prefers-reduced-motion: reduce) { .spk-vl-svg .pt { transition:none; } }
 
+/* ── Move the house (Mrs. Frisby word game, week 5) ── */
+.spk-hv-scene { border-radius:12px; overflow:hidden; border:1px solid #4B3828; box-shadow:inset 0 0 0 3px #FFFDF6, 0 1px 0 #fff; background:#24365E; }
+.spk-hv-svg { display:block; width:100%; height:auto; }
+.spk-hv-svg .sk { fill:#24365E; } .spk-hv-svg .st { fill:#FFF3C8; } .spk-hv-svg .mo { fill:#FFF0B8; } .spk-hv-svg .hl { fill:#33507A; }
+.spk-hv-svg .bg { fill:#8D94A8; stroke:#4E566E; stroke-width:3; } .spk-hv-svg .bs { fill:none; stroke:#B9C0D2; stroke-width:5; stroke-linecap:round; }
+.spk-hv-svg .so { fill:#6E4A2C; } .spk-hv-svg .gr { stroke:#7FA85A; stroke-width:6; } .spk-hv-svg .ho { fill:#2E1D10; }
+.spk-hv-svg .tw { stroke:#C98F4E; stroke-width:6; stroke-linecap:round; } .spk-hv-svg .ld { stroke:#C98F4E; stroke-width:3; } .spk-hv-svg .br { stroke:#DCE2EC; stroke-width:6; stroke-linecap:round; } .spk-hv-svg .pu { fill:#F2C14E; stroke:#7A5A10; stroke-width:2; }
+.spk-hv-svg .bk { fill:#D5D9E2; stroke:#5B6785; stroke-width:3; } .spk-hv-svg .ov { fill:#4E566E; } .spk-hv-svg .ro { fill:#C98F4E; stroke:#5C3D22; stroke-width:2; }
+.spk-hv-svg .tu { fill:none; stroke:#A6D06E; stroke-width:4; stroke-linecap:round; } .spk-hv-svg .lt { fill:#FFE08A; }
+.spk-hv-svg .mv { transition:transform .8s cubic-bezier(.4,.1,.3,1); } .spk-hv-svg .pt { opacity:0; transition:opacity .5s; } .spk-hv-svg .pt.on { opacity:1; }
+@media (prefers-reduced-motion: reduce) { .spk-hv-svg .mv, .spk-hv-svg .pt { transition:none; } }
+
 /* Flow fix (Oct 28 2026): "② Then watch your teacher" over a film paired with a character clip */
 .spk-step-label{font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0E1C42;margin:0 0 8px;}
 

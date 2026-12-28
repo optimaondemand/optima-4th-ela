@@ -8,14 +8,14 @@ fl = lambda q, n: {"quote": q, "count": n}
 def catcher(title, intro, end, *f): return {"title": title, "intro": intro, "layout": "row", "fields": [{"label": l, "hint": h, "rows": 3} for l, h in f], "end": {"label": end, "hint": ""}}
 def build(week, L, T, V, NOTES, WATCH, WS, WORD, READ, WRITE, daily=True, budget=950):
     for d in L:
-        X = L[d]; ws, lab = WS[d]
+        X = L[d]; ws, lab = WS[d]; W1 = WATCH[d] if isinstance(WATCH, dict) else WATCH      # week 5 watches for two virtues
         X["notes"] = dict(X.get("notes", {}), vocab=V[d] if isinstance(V, dict) else V, **NOTES)
-        if X.get("virtue"): X["virtue"].update(kicker="%s Watch · after you read" % WATCH, icon="🐭", name=WATCH.lower())
-        m = {s: {"kind": "audio", "path": "guide/june/g4ela-%d-%d-%s" % (week, d, s), "label": "June’s welcome" if s == 'welcome' else "June · " + {"read": "before you read"}.get(s, lab)} for s in T[d]}
+        if X.get("virtue"): X["virtue"].update(kicker="%s Watch · after you read" % W1, icon="🐭", name=W1.lower())
+        m = {s: {"kind": "audio", "path": "guide/june/g4ela-%d-%d-%s" % (week, d, s), "label": "June’s welcome" if s == 'welcome' else "June · " + {"read": "before you read", "chapter": "before you write"}.get(s, lab)} for s in T[d]}
         for off in ("guide1", "guide2", "guide3", "rwm", "copia"): m[off] = {"kind": ""}
         t = [("What Good Readers", ["Read the tip and the lenses.", "Tap the lens you will use today.", "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."]),
              ("Daily Oral", ["Tap each yellow part of the first sentence to see why it is correct.", "Pick Sentence A or Sentence B.", "Type it the right way in the box, then tap Check My Work."])] + WORD[d]
-        if READ.get(d): t.append((r"^\s*\S*\s*Read:", ["Read the Pause & Think questions first.", "Open your book and read %s." % READ[d], "Stop at each question and think of your answer.", "As you read, fill in the %s boxes." % X["wgrd"]["catcher"]["title"].rstrip('?'), "After you read, do the %s Watch at the end of this tab." % WATCH]))
+        if READ.get(d): t.append((r"^\s*\S*\s*Read:", ["Read the Pause & Think questions first.", "Open your book and read %s." % READ[d], "Stop at each question and think of your answer.", "As you read, fill in the %s boxes." % X["wgrd"]["catcher"]["title"].rstrip('?'), "After you read, do the %s Watch at the end of this tab." % W1]))
         t += [("Chapter Thinking", ["Pick Explorer or Scholar.", "Answer all three questions in full sentences.", "Use a detail from the book in every answer. The hint under each question helps.", "Last, write one or two sentences about your reading lens."]),
               ("Word Study Connection", ["Nothing to do here. Your Word Study answer shows up in your work below."]),
               ("Writer.s Workshop", ["Listen to today’s goal.", "Play Sam’s demo and answer his question.", "Try the practice question.", WRITE[d], "Tap the three check lines."])]
