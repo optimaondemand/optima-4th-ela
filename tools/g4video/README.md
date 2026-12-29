@@ -13,3 +13,7 @@ Built in the cloud container (Chromium/Playwright, ffmpeg, Poppins/Lora/Noto Col
 3. `node capture.js <clip> 12` (expects /tmp/vid/build/{timeline.json,render.html})
 4. `ffmpeg -framerate 12 -i frames/<k>/f%04d.jpg -i <k>.mp3 -c:v libx264 -preset slow -tune stillimage -crf 30 -pix_fmt yuv420p -r 24 -c:a aac -b:a 96k -af apad -shortest -movflags +faststart <k>.mp4`
    Poster = frame 0.4 s before scene 2. VTT from timeline caps. Check a contact sheet of every scene before shipping.
+
+June (weeks 1-6, Dec 2026): render_june.html is her template and june_parts.py holds the pieces her films share.
+Copy render_june.html to /tmp/vid/build/render.html, then build as above with specs_g4wk01 to specs_g4wk06.
+`python tools/g4video/attach_june.py` points the pages at the films. Her mp3s stay in assets/audio.
