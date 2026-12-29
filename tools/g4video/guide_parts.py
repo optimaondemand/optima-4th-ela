@@ -45,3 +45,4 @@ def WINDOWS(lit):
         if on: b += '<rect x="%d" y="138" width="8" height="26" fill="#FFF8E6"/><path d="M%d 116c7 10 7 16 0 21c-7-5-7-11 0-21z" fill="#F08A24"/>' % (x + 50, x + 54)
     return WRAP(SVG(640, 230, b))
 CARS = lambda ws: '<div class="cars"><i>🚂</i>%s</div>' % ''.join('<b>%s</b>' % w for w in ws)
+MENU = '<div class="menu"><span>✍️ Write two sentences</span><span>📖 Find a word</span><span>🔤 Use the word parts</span><span class="hw tch">💬 Teach it</span><span>📝 Use two at once</span></div>'
