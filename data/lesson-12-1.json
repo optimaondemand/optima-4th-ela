@@ -292,8 +292,24 @@
       "t": "I’m not sure yet",
       "reply": "Go to Scene 3. Read one sentence. Then ask: what did that feel like?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-12-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-12-1-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -349,6 +365,7 @@
     "title": "How the trouble grew"
    }
   ],
-  "carryTitle": "Your story plan so far"
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-12-1-ww-goal-example.mp3"
  }
 }

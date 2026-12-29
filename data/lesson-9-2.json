@@ -265,8 +265,23 @@
       "t": "I’m not sure yet",
       "reply": "Look at what you wrote last time. Did a person stop your kid, or did your kid stop?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-2-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -326,6 +341,7 @@
     "title": "My kid’s want and wall"
    }
   ],
-  "carryTitle": "Your story plan so far"
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-2-ww-goal-example.mp3"
  }
 }

@@ -366,8 +366,24 @@
       "t": "I’m not sure yet",
       "reply": "Flip back through Chapters 1 and 2. What made you stop and think?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-20-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-20-2-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -423,6 +439,7 @@
     "title": "My opinion and research sentences"
    }
   ],
-  "carryTitle": "Your page from last time"
+  "carryTitle": "Your page from last time",
+  "exampleClip": "assets/audio/guide/ww/g4ela-20-2-ww-goal-example.mp3"
  }
 }

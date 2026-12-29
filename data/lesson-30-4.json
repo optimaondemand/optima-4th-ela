@@ -354,8 +354,26 @@
       "t": "I’m not sure yet",
       "reply": "Ask which character you’d want on your side. That may be your first piece of evidence."
      }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-30-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-30-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-30-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-30-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-30-4-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g4ela-30-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-30-4-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -416,7 +434,8 @@
    }
   ],
   "carryTitle": "Paragraphs that can help you",
-  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas."
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-30-4-ww-goal-example.mp3"
  },
  "miss": {
   "match": {
