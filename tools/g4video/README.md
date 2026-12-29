@@ -17,3 +17,7 @@ Built in the cloud container (Chromium/Playwright, ffmpeg, Poppins/Lora/Noto Col
 June (weeks 1-6, Dec 2026): render_june.html is her template and june_parts.py holds the pieces her films share.
 Copy render_june.html to /tmp/vid/build/render.html, then build as above with specs_g4wk01 to specs_g4wk06.
 `python tools/g4video/attach_june.py` points the pages at the films. Her mp3s stay in assets/audio.
+
+Weeks 14-19 (Dec 2026): render_guides.html draws an object for each guide (Gilbert slate, Matthew seedling, Anne blossoms, Grete candle),
+because there are no portraits. Each film in timeline.json needs a "guide" name. guide_parts.py holds the bridge, stars, sea, path and window pictures.
+`python tools/g4video/attach_guides.py` points the pages at the films. 14.3 has none on purpose.

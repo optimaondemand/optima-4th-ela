@@ -4959,6 +4959,7 @@ var _GENERIC = /^(chapter|copia|copywork|dol|grammar|morph|poetry|read|rwm|shelf
 function speakerOf(slot) {
   var m = /(?:^|\/)guide\/([a-z-]+)\//.exec(mediaPath(slot) || slot.src || '');
   if (!m || _GENERIC.test(m[1])) return '';
+  if (m[1] === 'narrator') return 'Grete';   /* weeks 15-19: the folder says narrator, students know her as Grete */
   return m[1].charAt(0).toUpperCase() + m[1].slice(1);
 }
 
