@@ -4593,6 +4593,7 @@ var GUIDE_NOTE = null;   /* what the Watch block used to say */
    text-to-speech reader — two voices at once is the worst outcome */
 var _nowPlaying = null;
 function audioStopAll(except) {
+  if (typeof g4wHush === 'function') g4wHush();
   if (_nowPlaying && _nowPlaying !== except) { try { _nowPlaying.pause(); } catch (e) {} }
   try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
 }
@@ -6295,6 +6296,21 @@ function g4wSay(text, who, done) {
     q.speak(u);
   } catch (e) { if (done) done(); }
 }
+/* a recorded Workshop line (tools/ww_g4/attach_ww.py puts the paths in DATA). No file: the browser voice reads it.
+   g4wHush stops both kinds. */
+var _g4wAu = null;
+function g4wHush() {
+  var a = _g4wAu; _g4wAu = null; if (a) { try { a.pause(); } catch (e) {} }
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+}
+function g4wPlay(src, text, who, done) {
+  g4wHush(); if (_nowPlaying) { try { _nowPlaying.pause(); } catch (e) {} }
+  if (!src) { g4wSay(text, who, done); return; }
+  var a = new Audio(src), fell = false; _g4wAu = a;
+  var fall = function () { if (fell || _g4wAu !== a) return; fell = true; _g4wAu = null; if (text) g4wSay(text, who, done); else if (done) done(); };
+  a.onended = function () { if (_g4wAu === a) { _g4wAu = null; if (done) done(); } };
+  a.onerror = fall; var p = a.play(); if (p && p.catch) p.catch(fall);
+}
 function g4wSpeak(text, onWord, onEnd) {
   if (!('speechSynthesis' in window)) { if (onEnd) onEnd(); return null; }
   speechSynthesis.cancel();
@@ -6604,16 +6620,16 @@ function g4wDemo(D) {
         b.onclick = function () {
           var k = +b.dataset.k, o = A.opts[k]; mine = { k: k, t: o.t }; Sparkle.set(KEY, mine); paint();
           if (window.innerWidth <= 760) { var lb = askB.lastElementChild, r = lb && lb.getBoundingClientRect(); if (r && r.bottom > innerHeight - 110) scrollBy({ top: r.bottom - innerHeight + 130, behavior: 'smooth' }); }
-          var clip = A.clips && A.clips[k]; if (clip) { var au = new Audio(clip); au.onerror = function () { g4wSay(o.reply, who); }; au.play().catch(au.onerror); } else g4wSay(o.reply, who);
+          g4wPlay(A.clips && A.clips[k], o.reply, who);
         };
       });
     }
     paint();
     /* the caller speaks the question, after the demo's closing line; recorded clip only */
-    return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; new Audio(A.clip).play().catch(function () {}); };
+    return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; g4wPlay(A.clip, '', who); };
   }
   function show(n, animate) {
-    token++; var my = token; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
+    token++; var my = token; clearTimeout(timer); g4wHush();
     cur = n;
     stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
     box.querySelector('.g4w-demo-back').disabled = n < 0; box.querySelector('.g4w-demo-next').disabled = n >= N;
@@ -6625,8 +6641,7 @@ function g4wDemo(D) {
       if (animate && wasPlaying) {
         var then = function () { if (my === token && sayAsk) sayAsk(); };
         if (!D.end) then();
-        else if (D.endClip) { var ae = new Audio(D.endClip); ae.onended = then; ae.onerror = function () { g4wSay(D.end, D.endWho || 'guide', then); }; ae.play().catch(ae.onerror); }
-        else g4wSay(D.end, D.endWho || 'guide', then);
+        else g4wPlay(D.endClip, D.end, D.endWho || 'guide', then);
       }
       return;
     }
@@ -6644,16 +6659,15 @@ function g4wDemo(D) {
     var moveDone = function () { after(); moved = true; both(); };
     if (mv.act === 'type' || mv.act === 'replace') setTimeout(function () { typeIn(mv.text, moveDone, my); }, mv.act === 'replace' ? 900 : 300);
     else setTimeout(moveDone, mv.act === 'none' ? 100 : 900);
-    var clip = D.clips && D.clips[n];
-    if (clip) { var au = new Audio(clip); au.onended = function () { spoken = true; both(); }; au.onerror = function () { g4wSay(mv.say, mv.who, function () { spoken = true; both(); }); }; au.play().catch(au.onerror); }
-    else g4wSay(mv.say || '', mv.who, function () { spoken = true; both(); });
+    g4wPlay(D.clips && D.clips[n], mv.say || '', mv.who, function () { spoken = true; both(); });
   }
   /* leaving the step stops the talk */
   document.addEventListener('click', function (e) {
-    if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; }
+    if (_g4wAu && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) g4wHush();
+    if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); g4wHush(); playB.textContent = '▶ Play'; }
   });
   playB.addEventListener('click', function () {
-    if (playing) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; return; }
+    if (playing) { playing = false; token++; clearTimeout(timer); g4wHush(); playB.textContent = '▶ Play'; return; }
     audioStopAll(); playing = true; playB.textContent = '⏸ Pause'; show(cur >= N - 1 ? 0 : cur + 1, true);
   });
   box.querySelector('.g4w-demo-next').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.min(N, cur + 1), true); });
@@ -6747,9 +6761,9 @@ function buildWW() {
   var ra = clip && clip.querySelector('.spk-readalong summary'); if (ra) ra.textContent = '📄 Read ' + G4W_WHO.guide.name + '’s words instead';
   goal.querySelectorAll('.g4w-hear-eg').forEach(function (b) {
     b.onclick = function () {
-      if (b.classList.contains('on')) { speechSynthesis.cancel(); return; }
+      if (b.classList.contains('on')) { b.classList.remove('on'); g4wHush(); return; }
       audioStopAll(); b.classList.add('on');
-      g4wSay(b.parentNode.querySelector('.g4w-eg-t').textContent, 'guide', function () { b.classList.remove('on'); });
+      g4wPlay(W.exampleClip, b.parentNode.querySelector('.g4w-eg-t').textContent, 'guide', function () { b.classList.remove('on'); });
     };
   });
   if (W.demo) g4wDemo(W.demo);
@@ -6773,14 +6787,16 @@ function boot() {
 var _wordSayNow = null;
 function wordSaySlug(w) { return String(w).trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 function buildWordSay() {
-  var act = null;
-  [].forEach.call(document.querySelectorAll('#tab-words .activity-title, .activity-title'), function (t) {
-    if (!act && /Vocabulary/.test(t.textContent)) act = t.closest('.activity');
+  /* every Vocabulary activity on the page. The name comes first in the title, so
+     "Morphology: Biography Vocabulary Roots" is not one (Dec 29 2026). */
+  var acts = [].filter.call(document.querySelectorAll('.activity'), function (a) {
+    var t = a.querySelector('.activity-title');
+    return t && /^[^A-Za-z]*(Vocabulary|The Four Virtues)/.test(t.textContent.trim());
   });
-  if (!act) return;
-  function add(el) {
+  if (!acts.length) return;
+  function add(el, say) {
     if (!el || el.querySelector('.wordsay')) return;
-    var word = el.textContent.trim(); if (!word || /^-|-$/.test(word)) return;
+    var word = (say || el.textContent).trim(); if (!word || /^-|-$/.test(word)) return;
     var src = MEDIA.audioBase + 'words/g4ela-word-' + wordSaySlug(word) + '.mp3';
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'wordsay'; b.hidden = true; b.textContent = '🔊';
@@ -6799,7 +6815,25 @@ function buildWordSay() {
     });
     el.appendChild(b);
   }
-  [].forEach.call(act.querySelectorAll('.fc-word, .match-item.is-word'), add);
+  acts.forEach(function (act) {
+    [].forEach.call(act.querySelectorAll('.fc-word, .match-item.is-word'), function (el) { add(el); });
+    /* the word we work out together: "Let's try it together: “obtain”" and "Three-Step Decode: council" */
+    [].forEach.call(act.querySelectorAll('.key-concept-label'), function (el) {
+      var t = el.textContent, m = /try it together:\s*[“"]([A-Za-z-]+)[”"]/.exec(t) || /Three-Step Decode:\s*([A-Za-z-]+)/.exec(t);
+      if (m) add(el, m[1]);
+    });
+    /* flip cards with no .fc-word (weeks 28-32): emoji, then the word */
+    [].forEach.call(act.querySelectorAll('.flip-card'), function (c) {
+      var w = c.querySelector('.fc-word') ? null : c.querySelector('.flip-card-inner > div > div:nth-child(2)');
+      if (w && /^[A-Za-z-]+$/.test(w.textContent.trim())) add(w);
+    });
+    /* a word list with meanings: "council — a group of people ..." */
+    [].forEach.call(act.querySelectorAll('strong'), function (el) {
+      var n = el.nextSibling, after = '', k = 0;
+      while (n && k++ < 4 && after.length < 60) { after += n.textContent; n = n.nextSibling; }
+      if (/^[A-Za-z-]+$/.test(el.textContent.trim()) && /^\s*(\([^)]*\)\s*)?[—–]\s/.test(after)) add(el);
+    });
+  });
 }
 
   var steps = [
