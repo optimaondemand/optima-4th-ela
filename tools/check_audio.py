@@ -12,7 +12,7 @@ import glob, html, importlib, json, os, re, sys
 sys.path.insert(0, 'tools/ww_g4')
 A, V = 'assets/audio/', 'assets/video/'
 LIST = json.load(open('tools/audio_list.json', encoding='utf-8'))
-clips, skip = LIST['clips'], {s['file'] for s in LIST['skip']}
+clips, skip = LIST['clips'], {s['file'] for s in LIST['skip'] + LIST['later']}   # later: Bethany skipped the 48 leftover Anne clips, Dec 29 2026
 listed = {c['file'] for c in clips}
 problems = []
 

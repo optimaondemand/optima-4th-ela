@@ -3,7 +3,8 @@
 
   python tools/record_audio.py --dry-run                     clips, characters and credits left. No recording.
   python tools/record_audio.py --samples                     the shortest long-enough clip for each voice, so Bethany can listen
-  python tools/record_audio.py --group words                 record one group: words, june, poems, ww or anne
+  python tools/record_audio.py --group words                 record one group: words, june, poems or ww
+  python tools/record_audio.py --later                       the 48 Anne clips Bethany skipped on Dec 29 2026. Only if she asks.
   python tools/record_audio.py --group ww --weeks 1-8        only these weeks of a group
   python tools/record_audio.py --file assets/audio/...mp3    record one clip
 
@@ -103,7 +104,8 @@ def run(cs):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--samples', action='store_true')
-    ap.add_argument('--group', choices=list(L['groups'])); ap.add_argument('--weeks'); ap.add_argument('--file'); a = ap.parse_args(); cs = CLIPS
+    ap.add_argument('--group', choices=list(L['groups'])); ap.add_argument('--weeks'); ap.add_argument('--later', action='store_true'); ap.add_argument('--file'); a = ap.parse_args(); cs = CLIPS
+    if a.later: cs = L['later']; CLIPS.extend(cs); L['groups'] = {'anne': 'Leftover Anne clips, weeks 7-12'}
     if a.group: cs = [c for c in cs if c['group'] == a.group]
     if a.weeks:
         lo, hi = (a.weeks.split('-') * 2)[:2]; cs = [c for c in cs if re.match(r'\d+\.', c['where']) and int(lo) <= int(c['where'].split('.')[0]) <= int(hi)]
@@ -115,5 +117,5 @@ if __name__ == '__main__':
             if (c['group'] == 'words' if v == 'Opti' and v not in by else n >= 90) and (v not in by or n < len(by[v]['text'])) : by[v] = c
         cs = list(by.values())
     if a.dry_run: dry(cs)
-    elif not (a.group or a.file or a.samples): sys.exit('say --group, --file, --samples or --dry-run')
+    elif not (a.group or a.file or a.samples or a.later): sys.exit('say --group, --file, --samples or --dry-run')
     else: run(cs)
