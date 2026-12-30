@@ -109,7 +109,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Harriet never went to school, not for a single day. So how did she learn so much? That’s what Chapter 3 is about. Sterling calls it School Days, and I think she means it with a little bit of a smile. Keep a tally of every teacher Harriet has. Today’s question: what does school mean for an enslaved child in Maryland?",
   "guide2": "Freedom Watch: learning what you’re not supposed to know. In Harriet’s time, the law tried to keep enslaved people from learning to read. But learning found other ways in: stories, songs, and news passed from cabin to cabin. On my tours, people were always surprised how fast news traveled without a single phone. Watch how much Harriet learns without a book.",
-  "read": "There’s no schoolhouse in Chapter 3, but there are teachers everywhere. Notice the old man who can read, and what he reads aloud. Notice the songs, and what they might really mean. Then notice the walks in the woods near the end. I’ve walked woods like those. What is Harriet learning there that no book could teach her?"
+  "read": "There’s no schoolhouse in Chapter 3, but there are teachers everywhere. Notice the old man who can read, and what he reads aloud. Notice the songs, and what they might really mean. Then notice the walks in the woods near the end. I’ve walked woods like those. What is Harriet learning there that no book could teach her?",
+  "spelling": "People on my tours get nervous about saying Choptank. So I tell them to take it in pieces. Chop, tank. It has two vowel sounds, so it has two parts. Long names work the same way. Find the vowels, split the name between them, and say one piece at a time."
  },
  "media": {
   "welcome": {
@@ -138,6 +139,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/marcus/g4ela-20-3-spelling",
+   "label": "Marcus · names in pieces"
   }
  },
  "wordgame": {

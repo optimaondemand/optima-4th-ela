@@ -77,7 +77,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Chapter 1 ended with Harriet in a peck of trouble, and Chapter 2 is named for it. When I started my research, I thought her story would begin with an escape. It doesn’t. It begins with a girl who won’t give in, even in small ways. Today’s question: what kind of trouble is Harriet in, and what does it tell us about her?",
   "guide2": "Today’s Freedom Watch is about small rebellions. Harriet can’t escape, and she can’t fight back. But there’s one thing she will not do, no matter who asks her, not even her own mother. Watch for it. This chapter has a hard part in it, so take it slowly. Then ask yourself: is saying no quietly still a kind of freedom? And what does it cost her?",
-  "read": "Chapter 2 starts in the cabin where Harriet’s family lives. Pay attention to the cabin itself: the fireplace, the beds, and one thing her mother made by hand. Then listen to what her mother and her father each say about smiling. They don’t agree. Watch where Harriet stands. That handmade thing shows up in your word game, too."
+  "read": "Chapter 2 starts in the cabin where Harriet’s family lives. Pay attention to the cabin itself: the fireplace, the beds, and one thing her mother made by hand. Then listen to what her mother and her father each say about smiling. They don’t agree. Watch where Harriet stands. That handmade thing shows up in your word game, too.",
+  "grammar": "When I lead a tour, I don’t just say, look at the river. I say, look at the wide river. Wide describes the river, so I’d tap them both. Do the same thing here. Find a describing word, and then ask what it’s describing. That’s your pair."
  },
  "media": {
   "welcome": {
@@ -106,6 +107,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/marcus/g4ela-20-2-grammar",
+   "label": "Marcus · finding the pair"
   }
  },
  "wordgame": {

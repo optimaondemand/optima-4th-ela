@@ -3,8 +3,8 @@
 
   python tools/record_audio.py --dry-run                     clips, characters and credits left. No recording.
   python tools/record_audio.py --samples                     the shortest long-enough clip for each voice, so Bethany can listen
-  python tools/record_audio.py --group words                 record one group: words, june, poems or ww
-  python tools/record_audio.py --later                       the 48 Anne clips Bethany skipped on Dec 29 2026. Only if she asks.
+  python tools/record_audio.py --group words                 record one group: words, june, poems, ww or films
+  python tools/record_audio.py --later                       the 44 leftover Anne clips Bethany skipped on Dec 29 2026. Only if she asks.
   python tools/record_audio.py --group ww --weeks 1-8        only these weeks of a group
   python tools/record_audio.py --file assets/audio/...mp3    record one clip
 
