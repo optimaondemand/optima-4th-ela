@@ -22,5 +22,5 @@ Weeks 14-19 (Dec 2026): render_guides.html draws an object for each guide (Gilbe
 because there are no portraits. Each film in timeline.json needs a "guide" name. guide_parts.py holds the bridge, stars, sea, path and window pictures.
 `python tools/g4video/attach_guides.py` points the pages at the films. 14.3 has none on purpose.
 
-Weeks 7-13 (Dec 2026): 12 more with render_guides.html (specs_g4wk07_13), which also draws Marilla, Diana, Miss Barry and Miss Stacy.
-`python tools/g4video/attach_anne.py` points the pages at them. 8.2, 8.3, 8.4 and 9.2 have no recorded clip, so no film.
+The last 12 (Dec 30 2026): 8.2, 8.3, 8.4, 9.2 and Marcus's weeks 20-21 (specs_g4last12, scripts_g4last12.json), also with render_guides.html,
+which now draws Mrs. Lynde (knitting) and Marcus (the same lantern as render.html). `python tools/g4video/attach_last12.py` points the pages at them.

@@ -10,7 +10,7 @@ TAG = lambda icon, w, kind: '<div class="note"><i>%s</i><b>%s</b><span>%s</span>
 FENCE = ('<svg width="130" height="100" viewBox="0 0 130 100" style="vertical-align:middle"><g fill="#B98046"><rect x="2" y="34" width="126" height="11" rx="4"/><rect x="2" y="64" width="126" height="11" rx="4"/></g>'
          '<g fill="#8A5A2B"><path d="M10 98V20l9-12 9 12v78zM42 98V20l9-12 9 12v78zM74 98V20l9-12 9 12v78zM106 98V20l9-12 9 12v78z"/></g></svg>')
 try:
-    import trim; [trim.EXTRA.setdefault(*x) for x in (('prefixes', 'P R IY F IH K S IH Z'), ('annemarie', 'AE N AH M ER IY'), ('didn', 'D IH D AH N'), ('wasn', 'W AH Z AH N'), ('isn', 'IH Z AH N'))]   # a word the aligner lacks
+    import trim; [trim.EXTRA.setdefault(*x) for x in (('couldn', 'K UH D AH N'), ('choptank', 'CH AA P T AE NG K'), ('autofocus', 'AO T OW F OW K AH S'), ('prefixes', 'P R IY F IH K S IH Z'), ('annemarie', 'AE N AH M ER IY'), ('didn', 'D IH D AH N'), ('wasn', 'W AH Z AH N'), ('isn', 'IH Z AH N'))]   # a word the aligner lacks
 except Exception: pass
 ASK = lambda t: '<div class="ask">🤔 %s</div>' % t
 SAY = lambda t: '<div class="say">%s</div>' % t
