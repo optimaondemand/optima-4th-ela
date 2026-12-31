@@ -75,7 +75,7 @@
    "label": "Matthew · about the word parts"
   },
   "vocabulary": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/matthew/g4ela-8-4-vocabulary",
    "label": "Matthew · about today’s words"
   },
@@ -174,5 +174,160 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans the change",
+   "doc": "At the start, Mateo is scared. By the end, Mateo makes the team.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I think this is how Mateo changes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. That’s what happens to him. What’s different inside him?",
+     "find": "Mateo makes the team"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the start. Mateo thinks being scared means he doesn’t belong there.",
+     "find": "Mateo is scared.",
+     "text": "Mateo thinks being scared means he doesn’t belong there."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And by the end, he knows you can be scared and go anyway.",
+     "find": "Mateo makes the team.",
+     "text": "Mateo knows you can be scared and go anyway."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He thinks one thing, and then he knows another. I’ve seen a person change that way.",
+     "find": "knows you can be scared and go anyway"
+    }
+   ],
+   "end": "Now it’s your turn. Write the start. Then write the end.",
+   "ask": {
+    "who": "writer",
+    "q": "Which end will you write first?",
+    "opts": [
+     {
+      "t": "The start",
+      "reply": "Good. What does your kid believe that isn’t true?"
+     },
+     {
+      "t": "The end",
+      "reply": "Smart. Then go back and make the start the opposite."
+     },
+     {
+      "t": "What my kid still wants",
+      "reply": "I like that. Mateo still wants the team, even after he changes."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this: My kid thinks I can’t. By the end, my kid knows."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-8-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-8-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells how the hare changes?",
+    "opts": [
+     {
+      "t": "At first he thinks fast is all that matters, but later he knows it isn’t.",
+      "ok": true,
+      "why": "Yes! He thinks something different at the end."
+     },
+     {
+      "t": "The hare loses the race.",
+      "ok": false,
+      "why": "That’s what happens to him. What does he think now?"
+     },
+     {
+      "t": "The hare has long ears.",
+      "ok": false,
+      "why": "His ears are the same at the start and at the end."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "How my kid changes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "How my kid changes",
+   "items": [
+    "I told how my kid thinks at the start.",
+    "I told how my kid thinks at the end.",
+    "The change is inside my kid."
+   ],
+   "next": "Next week, you’ll plan what happens in your story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "My story idea"
+   },
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-8-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "sub-": "Think of a submarine. Where does it travel?",
+   "inter-": "When you interrupt, you cut in between somebody’s words. Look for the meaning with interrupt and international.",
+   "-rupt": "When a volcano erupts, it breaks open. Look for the meaning about breaking.",
+   "-merge": "When a whale submerges, it goes down into the water. Look for the meaning about dipping."
+  }
  }
 }

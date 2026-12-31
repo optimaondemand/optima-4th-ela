@@ -286,11 +286,180 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Reread your essay and make two changes that make it stronger.",
-    "In the box, tell what you changed and why.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 changes and your reasons in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam revises his essay",
+   "doc": "They heard “Go Down, Moses,” and they knew it was time to move. First she went to check the road. Songs were a good way to talk.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is part of my second body paragraph. I’m not fixing spelling today. I’m looking at my ideas."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She checked the road first? Then why do I hear about it second?",
+     "find": "First she went to check the road."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "You’re right. I’ll put it in the order it happened.",
+     "find": "They heard “Go Down, Moses,” and they knew it was time to move. First she went to check the road.",
+     "text": "First she went to check the road. Then they heard “Go Down, Moses,” and they knew it was time to move."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And good is a weak word. What kind of way was it? A secret way.",
+     "find": "a good way",
+     "text": "a secret way"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I’ll write down one change and my reason.",
+     "find": "way to talk.",
+     "text": "\nChange 1: I moved “First she went to check the road,” because it happened first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me the change and the reason. The reason shows you did it on purpose.",
+     "find": "because it happened first"
+    }
+   ],
+   "end": "Now it’s your turn. Read your essay and make two changes.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you look at first?",
+    "opts": [
+     {
+      "t": "Are my ideas clear?",
+      "reply": "Read one paragraph to somebody. Ask them to tell it back to you."
+     },
+     {
+      "t": "Is it in a good order?",
+      "reply": "Good. Try moving one sentence and read it again."
+     },
+     {
+      "t": "Can I use stronger words?",
+      "reply": "Look for good, nice and a lot. Swap one."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Find the paragraph you like least. Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-25-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-25-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-25-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-25-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-25-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-25-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-25-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which change is a revision?",
+    "opts": [
+     {
+      "t": "“Bees make noise” turns into “Bees hum all day long.”",
+      "ok": true,
+      "why": "Yes! Hum is a stronger word, and now the reader can hear it."
+     },
+     {
+      "t": "“bees hum.” turns into “Bees hum.”",
+      "ok": false,
+      "why": "That fixes a capital letter. It’s editing, and that comes next time."
+     },
+     {
+      "t": "“Bees hum” turns into “Bees hum.”",
+      "ok": false,
+      "why": "That adds a period. It’s editing, and that comes next time."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My 2 revisions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My 2 revisions",
+   "items": [
+    "I made 2 changes in my essay.",
+    "I told what I changed.",
+    "I told why each change makes it stronger."
+   ],
+   "next": "Next time, you’ll edit for spelling, capitals and commas.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   },
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-25-1-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "contraband": "In the war, this word was used for people, not things. Where had they run to?",
+   "commissary": "Soldiers got hungry. Where did their food come from?",
+   "gallant": "A gallant soldier runs back to help a friend. What is he like?",
+   "rebeldom": "Look at the first part, rebel. Which side were the rebels on?"
+  }
+ }
 }

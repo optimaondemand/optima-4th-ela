@@ -32,7 +32,7 @@
    "label": "About today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-15-2-grammar",
    "label": "About today’s grammar"
   },
@@ -215,5 +215,159 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes a claim",
+   "doc": "Dogs are kind of nice, I guess.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my opinion about pets."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You guess? If you aren’t sure, how can I be?",
+     "find": ", I guess"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take out I guess.",
+     "find": ", I guess"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "And kind of. I’m sure about dogs.",
+     "find": "kind of "
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Dogs are nice. Most people would say yes. Which side are you on?",
+     "find": "nice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Dogs make better pets than cats.",
+     "find": "Dogs are nice.",
+     "text": "Dogs make better pets than cats."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know exactly what you think. My cat won’t like it, but I know.",
+     "find": "better pets than cats"
+    }
+   ],
+   "end": "Now it’s your turn. Take a side.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you have a strong opinion about?",
+    "opts": [
+     {
+      "t": "A food or a game",
+      "reply": "Good. Say it’s better than something else."
+     },
+     {
+      "t": "A school rule",
+      "reply": "Okay. Use the word should."
+     },
+     {
+      "t": "A season or a place",
+      "reply": "Nice. Pick one side, and stay there."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "What do you argue about with your family? There’s your topic."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-15-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-15-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-15-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-15-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-15-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-15-2-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-15-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a claim?",
+    "opts": [
+     {
+      "t": "Soup is a better lunch than sandwiches.",
+      "ok": true,
+      "why": "Yes! It takes one side in one sentence."
+     },
+     {
+      "t": "Soup is maybe okay sometimes.",
+      "ok": false,
+      "why": "Maybe and sometimes make it wobble. Which side is it on?"
+     },
+     {
+      "t": "What’s the best lunch?",
+      "ok": false,
+      "why": "That’s a question. A claim answers it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My claim",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim",
+   "items": [
+    "My claim takes a side.",
+    "It’s one sentence.",
+    "I didn’t use maybe, kind of or I guess."
+   ],
+   "next": "Next time, you’ll test your claim.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "One fact and one opinion"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "exampleClip": "assets/audio/guide/ww/g4ela-15-2-ww-goal-example.mp3"
  }
 }

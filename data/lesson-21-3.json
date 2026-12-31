@@ -109,7 +109,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. At the end of Chapter 6, Harriet left her quilt on the Quaker lady’s doorstep and walked away singing. Now she’s on her own. In Chapter 7, the North Star is her guide. But a star only shines at night. Today’s question: when daylight comes and the star is gone, how does Harriet still find her way north?",
   "guide2": "Freedom Watch: the help of strangers. Harriet walks this whole chapter by herself, but she isn’t really alone. Some of her helpers aren’t even there. They gave her directions, or taught her something years ago. Others she meets for the very first time. In my research, I keep finding the same thing: almost every escape had helpers along the way. Count every one you find.",
-  "read": "Chapter 7 is one long journey, so keep a clock in your head. The moon, the sun, and the stars all tell you the time. I grew up near the Choptank, and it changes as you follow it upstream. Notice how it changes for Harriet, and why she walks in the water. Near the end, watch what she decides at a dark house."
+  "read": "Chapter 7 is one long journey, so keep a clock in your head. The moon, the sun, and the stars all tell you the time. I grew up near the Choptank, and it changes as you follow it upstream. Notice how it changes for Harriet, and why she walks in the water. Near the end, watch what she decides at a dark house.",
+  "spelling": "The Choptank wears away its banks a little every year. That’s called erosion. I know how to spell it because I know invasion. Invade, invasion. Erode, erosion. They change the same way. If a word stumps you, think of one like it that you already know."
  },
  "media": {
   "welcome": {
@@ -138,6 +139,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "spelling": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-21-3-spelling",
+   "label": "Marcus · words that match"
   }
  },
  "wordgame": {
@@ -268,10 +274,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from your third source.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -298,5 +306,164 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds a third source",
+   "doc": "I have two sources. That’s enough, right?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have two sources. That’s enough, right?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Two is a good start. But have you heard from Harriet herself yet?",
+     "find": "two sources"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I found a book by Sarah Bradford. Harriet told her the stories, so it has Harriet’s own words in it.",
+     "find": "I have two sources. That’s enough, right?",
+     "text": "Sarah Bradford’s book, 1869 (primary source)"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Harriet said she had a right to two things, liberty or death. She meant it.",
+     "find": "(primary source)",
+     "text": "\n• Harriet said she had a right to two things: liberty or death"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she used songs as secret signals to people who were hiding.",
+     "find": "liberty or death",
+     "text": "\n• used songs as secret signals to people who were hiding"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You marked what kind of source it is. Her own words will make your essay stronger.",
+     "find": "(primary source)"
+    }
+   ],
+   "end": "Now it’s your turn. Find a third source and take notes.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of source will you use?",
+    "opts": [
+     {
+      "t": "A primary source",
+      "reply": "Great. Look for quotation marks. That’s where the person’s own words are."
+     },
+     {
+      "t": "A library book",
+      "reply": "Good. Write the title and the author first."
+     },
+     {
+      "t": "Another website",
+      "reply": "Okay. Make sure it’s a different site from last time."
+     },
+     {
+      "t": "A documentary",
+      "reply": "Nice. Pause it when you hear a fact you can use."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-21-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-21-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-21-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-21-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-21-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-21-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-21-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a primary source about beekeeping in 1900?",
+    "opts": [
+     {
+      "t": "A letter a beekeeper wrote in 1900",
+      "ok": true,
+      "why": "Yes! The beekeeper was there, and these are the beekeeper’s own words."
+     },
+     {
+      "t": "A new library book about bees",
+      "ok": false,
+      "why": "That’s a good source, but the writer wasn’t there in 1900."
+     },
+     {
+      "t": "A website for kids about honey",
+      "ok": false,
+      "why": "That could help, but it was written much later."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My third-source notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My third-source notes",
+   "items": [
+    "I named my third source.",
+    "I told what kind of source it is.",
+    "I wrote at least 5 notes."
+   ],
+   "next": "Next time, you’ll sort all your notes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   },
+   {
+    "lid": "21.2",
+    "title": "My website notes"
+   }
+  ],
+  "carryTitle": "Your research so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-21-3-ww-goal-example.mp3"
  }
 }

@@ -2404,13 +2404,158 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Add one fact to each of your body paragraphs.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 new facts in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam adds a fact",
+   "doc": "Tubman used songs to carry a hidden message. When she ran away, she sang about a chariot so her family would know. A song could say what words could not.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is body paragraph one, made short. It only has one fact."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a good fact. Did anybody else use a song that way? Check your notes.",
+     "find": "she sang about a chariot"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Yes! Years later her mother sang to tell Harriet’s father, locked in jail, that rescue was on the way.",
+     "find": "her family would know.",
+     "text": " Years later her mother sang “Good news, the chariot’s coming” to tell Harriet’s father, locked in jail, that rescue was on the way (Sterling, p. 112)."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put the new fact in the middle. So your last sentence still ties it together.",
+     "find": "A song could say what words could not."
+    }
+   ],
+   "end": "Now it’s your turn. Find one new fact for each paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you look for a new fact?",
+    "opts": [
+     {
+      "t": "My notes",
+      "reply": "Good. Look for one you haven’t used yet."
+     },
+     {
+      "t": "Freedom Train",
+      "reply": "Try the chapters you’ve read since you took notes."
+     },
+     {
+      "t": "My website",
+      "reply": "Okay. Write the name of the site with it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your paragraph. What would a reader still want to know?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-23-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-23-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-23-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-23-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-23-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-23-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-23-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-23-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-23-1-ww-demo-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-23-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Paragraph: Robins sing to guard a place. Which sentence adds a fact?",
+    "opts": [
+     {
+      "t": "A robin often sings from a high branch so other birds can hear it.",
+      "ok": true,
+      "why": "Yes! It tells something new that you could look up."
+     },
+     {
+      "t": "Robins are really, really great.",
+      "ok": false,
+      "why": "That’s a feeling, not a fact."
+     },
+     {
+      "t": "Robins sing to guard a place.",
+      "ok": false,
+      "why": "The paragraph already says that."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My new facts",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My new facts",
+   "items": [
+    "I wrote a new fact for body paragraph 1.",
+    "I wrote a new fact for body paragraph 2.",
+    "I told where I found them."
+   ],
+   "next": "Next time, you’ll trade vague words for names, dates and numbers.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-23-1-ww-goal-example.mp3"
+ }
 }
 </script>
 </head>
@@ -2668,7 +2813,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.2.3</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.4</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.C.4.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.4.V.1.3</span></div>
     </div>
     <div class="standards-group">
@@ -3166,50 +3311,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Organize + Draft</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> This week you ELABORATE &mdash; you make each body paragraph stronger by adding more specific facts. Today: take each body paragraph from last week and add one more fact.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his intro + body 1 + body 2 drafted. Today he stretches each body paragraph with one more specific fact.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s body 1 last week: <em>Tubman used songs to carry a hidden MESSAGE. When she ran away, she sang &lsquo;When that old chariot comes, I&rsquo;m going to leave you&rsquo; as she passed the slave quarters, so her family would know. A song could say what words could not.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s body 1 ELABORATED: <em>Tubman used songs to carry a hidden MESSAGE. When she ran away, she sang &lsquo;When that old chariot comes, I&rsquo;m going to leave you&rsquo; as she passed the slave quarters, so her family would know. <strong>Years later her mother sang &lsquo;Good news, the chariot&rsquo;s coming&rsquo; to tell Harriet&rsquo;s father, locked in jail, that rescue was on the way.</strong> A song could say what words could not.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam added ONE more sentence with a specific fact. The paragraph is now stronger. Elaboration = adding MORE specific facts, not more vague feelings.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>add one more fact to each body paragraph</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">For example, my paragraph says bees dance to show where food is. I add one more fact: A longer dance means the food is farther away. Now the reader learns something new.</p></div>
+        <p class="g4w-arc-k">This week: make your body paragraphs stronger</p><ol class="g4w-arc"><li class="now">One more fact</li><li>Specifics</li><li>Quote</li><li>Combine</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: One More Fact</div>
-        <p style="font-size:14px;">Take each body paragraph. Find ONE more specific fact from your notes to add. Insert it.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s additions (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:6px;"><strong>BODY 1 new fact:</strong> Old Rit sang &lsquo;Good news, the chariot&rsquo;s coming&rsquo; to tell Ben in jail that help was coming (Sterling, p. 112).</div><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><strong>BODY 2 new fact:</strong> Hidden in the bushes, she sang &lsquo;When that old chariot comes, who&rsquo;s going with me?&rsquo; and her brother William Henry knew her voice (Sterling, pp. 93&ndash;94).</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; add one fact to each of YOUR body paragraphs:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>NEW fact for Body 1:</strong> ____________________________________</p><p style="margin:0;"><strong>NEW fact for Body 2:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam adds a fact</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find a new fact</h3>
+      <p class="g4w-ww-say">A new fact tells something the paragraph doesn’t say yet. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: add your new facts</h3>
+      <p class="g4w-ww-say">Read both body paragraphs. Then write one new fact for each.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Add ONE more specific fact to EACH of your body paragraphs. Use your notes. Each new fact should be ONE sentence.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="New fact for Body 1: ___. New fact for Body 2: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;The ___ also ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;In addition, ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Sterling adds that ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Add ONE more specific fact to EACH of your body paragraphs. Use your notes. Each new fact should be ONE sentence.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="New fact for Body 1: ___. New fact for Body 2: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3217,7 +3346,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3574,7 +3703,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4548,6 +4677,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

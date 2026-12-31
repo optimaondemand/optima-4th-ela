@@ -169,5 +169,159 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam makes his title page",
+   "doc": "Soccer Story\nby Sam",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This was my title."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It tells me there’s soccer in it. It doesn’t tell me what was hard.",
+     "find": "Soccer Story"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He almost didn’t try. That’s the hard part. The Day I Almost Didn’t Try.",
+     "find": "Soccer Story",
+     "text": "The Day I Almost Didn’t Try"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A story by Sam. That sounds like a real book.",
+     "find": "by Sam",
+     "text": "A story by Sam"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And it’s for my mom. When I wanted to quit, she said, try anyway.",
+     "find": "A story by Sam",
+     "text": "\nFor Mom, who said, “Try anyway.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One sentence, and I know what she did for you. That’s all a dedication needs.",
+     "find": "For Mom"
+    }
+   ],
+   "end": "Now it’s your turn. Take your time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will you write first?",
+    "opts": [
+     {
+      "t": "The title",
+      "reply": "Think about the hardest moment in your story. Hint at it."
+     },
+     {
+      "t": "The dedication",
+      "reply": "Good. Pick a real person. Then tell one thing that person did."
+     },
+     {
+      "t": "My name",
+      "reply": "You wrote the whole thing. Put your name on it!"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this out loud: The day my kid. That could be your title."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-14-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-14-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-14-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-14-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-14-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-14-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-14-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A girl is afraid to sing in front of her class. Which title is best?",
+    "opts": [
+     {
+      "t": "The Longest Song",
+      "ok": true,
+      "why": "Yes! It hints that singing feels hard, and you want to know why."
+     },
+     {
+      "t": "A Girl",
+      "ok": false,
+      "why": "That could be any story. What’s hard for her?"
+     },
+     {
+      "t": "She Sings at the End and Everyone Claps",
+      "ok": false,
+      "why": "That gives away the ending."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My title page",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My title page",
+   "items": [
+    "My title hints at the problem.",
+    "I wrote my name as the author.",
+    "My dedication names a real person and tells why."
+   ],
+   "next": "Next time, you’ll read your story to someone.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "My story idea"
+   },
+   {
+    "lid": "14.1",
+    "title": "My new ending"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-14-3-ww-goal-example.mp3"
  }
 }

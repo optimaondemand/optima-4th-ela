@@ -266,11 +266,160 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your thesis.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your thesis in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his thesis",
+   "doc": "Tubman used songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My question is how Harriet Tubman used songs and signals. Here’s my answer so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s true. But what kind of songs? And why songs? Why not just write a note?",
+     "find": "used songs"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the what. Harriet Tubman used coded songs and signals on the Underground Railroad.",
+     "find": "Tubman used songs.",
+     "text": "Harriet Tubman used coded songs and signals on the Underground Railroad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I’ll add the why. To communicate safely when written notes would have been deadly.",
+     "find": "Railroad.",
+     "text": "Railroad to communicate safely when written notes would have been deadly."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Who, what and why, all in one sentence. Now I know what your whole essay is about.",
+     "find": "to communicate safely"
+    }
+   ],
+   "end": "Now it’s your turn. Answer your question in one sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part do you need to work on?",
+    "opts": [
+     {
+      "t": "Who",
+      "reply": "That’s the person or group your question asks about."
+     },
+     {
+      "t": "What",
+      "reply": "Look at your two or three ideas. What do they have in common?"
+     },
+     {
+      "t": "Why",
+      "reply": "Add the word to, or because. Then finish the sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your question. Then answer it out loud, in one breath."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-22-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-22-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-22-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-22-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-22-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-22-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-22-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-22-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-22-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-22-1-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-22-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Question: Why do birds sing? Which sentence is a thesis?",
+    "opts": [
+     {
+      "t": "Many birds sing to find a mate and to keep other birds away.",
+      "ok": true,
+      "why": "Yes! It tells who, what and why in one sentence."
+     },
+     {
+      "t": "This essay is about birds.",
+      "ok": false,
+      "why": "That names the topic. It doesn’t answer the question."
+     },
+     {
+      "t": "Do all birds sing?",
+      "ok": false,
+      "why": "That’s another question. A thesis is an answer."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My thesis",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My thesis",
+   "items": [
+    "My thesis answers my question.",
+    "It tells who, what and why.",
+    "It’s one sentence."
+   ],
+   "next": "Next time, you’ll write your introduction.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   }
+  ],
+  "carryTitle": "Your research so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-22-1-ww-goal-example.mp3"
+ }
 }

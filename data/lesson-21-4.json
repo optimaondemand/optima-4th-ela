@@ -82,7 +82,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Last time, Harriet handed a Quaker woman a note and got a broom back. Today we read two chapters, and they carry her a long way: from house to house on the Underground Railroad, and all the way to Philadelphia. Here’s today’s question, the one I keep circling in my paper: when Harriet finally gets her freedom, what does it feel like, and is anything missing?",
   "guide2": "Freedom Watch: free, but not yet whole. Harriet has dreamed about crossing the line to freedom for a long time. Watch what she finds when she gets there, and who is around her. When I go back to the Choptank, I always think about the people who never got to leave. So ask yourself: can freedom feel complete while the people you love are still waiting?",
-  "read": "Two chapters today, so keep a running list of stops as you go. Watch the clothes Harriet wears from place to place, because each outfit has a job to do. Look for a room that isn’t where you’d expect it. In Chapter 9, notice the moments when her mind goes back home. And listen closely to the man she meets near the end."
+  "read": "Two chapters today, so keep a running list of stops as you go. Watch the clothes Harriet wears from place to place, because each outfit has a job to do. Look for a room that isn’t where you’d expect it. In Chapter 9, notice the moments when her mind goes back home. And listen closely to the man she meets near the end.",
+  "vocabulary": "When I learn a new word, I write it my own way. For example, an archive is a place that keeps old papers. In my notebook, I wrote, a town’s attic. Now I remember it. After you tap each card, say what the word means in your own words."
  },
  "media": {
   "welcome": {
@@ -111,6 +112,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "vocabulary": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-21-4-vocabulary",
+   "label": "Marcus · your own words"
   }
  },
  "wordgame": {
@@ -239,10 +245,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Sort your notes into 2-3 categories.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Sort your notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -258,5 +266,167 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam sorts his notes",
+   "doc": "• p. 66: sang about a chariot to say goodbye\n• Park Service: changed how fast she sang to show if it was safe\n• Bradford: songs were secret signals",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "These are three of my notes. I was going to sort them by source. Book, website, Bradford."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then each paragraph would just repeat one source. Tell me what each note is about.",
+     "find": "Park Service"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This one’s about saying goodbye in secret. So idea one is songs that carried a hidden message.",
+     "find": "• p. 66",
+     "text": "Idea 1: Songs that carried a hidden message\n• p. 66"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This one’s about being safe. So idea two is signal songs that say the coast is clear.",
+     "find": "• Park Service",
+     "text": "Idea 2: Signal songs that say the coast is clear\n• Park Service"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "And the Bradford note is about signals, so it stays with idea two.",
+     "find": "• Bradford: songs were secret signals"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now each idea can turn into its own paragraph. Drafting will be a lot easier.",
+     "find": "Idea 1"
+    }
+   ],
+   "end": "Now it’s your turn. Sort your notes by idea.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you sort your notes?",
+    "opts": [
+     {
+      "t": "Color each idea",
+      "reply": "I like that. Use one color for each idea."
+     },
+     {
+      "t": "Cut them apart and move them",
+      "reply": "Good. You can try them in different groups."
+     },
+     {
+      "t": "Write the ideas first",
+      "reply": "Okay. Then put each note under the idea it fits."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Find two notes that are about the same thing. That’s your first group."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-21-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-21-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-21-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-21-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-21-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-21-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-21-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which group is sorted by idea?",
+    "opts": [
+     {
+      "t": "What queen bees do: one note from the book and one from the website",
+      "ok": true,
+      "why": "Yes! Both notes are about one idea, even though the sources are different."
+     },
+     {
+      "t": "Everything from the book",
+      "ok": false,
+      "why": "That’s sorted by source. The notes could be about anything."
+     },
+     {
+      "t": "All the short notes",
+      "ok": false,
+      "why": "Short isn’t an idea. What are the notes about?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My categories",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My categories",
+   "items": [
+    "I made 2 or 3 groups.",
+    "Each group is one idea.",
+    "Every group helps answer my question."
+   ],
+   "next": "Next week, you’ll start drafting.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   },
+   {
+    "lid": "21.2",
+    "title": "My website notes"
+   },
+   {
+    "lid": "21.3",
+    "title": "My third-source notes"
+   }
+  ],
+  "carryTitle": "Your research so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-21-4-ww-goal-example.mp3"
  }
 }

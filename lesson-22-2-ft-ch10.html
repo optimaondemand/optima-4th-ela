@@ -2461,13 +2461,170 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your intro.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his introduction",
+   "doc": "I am going to tell you about Harriet Tubman’s songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my first try at an introduction."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "When I give a tour, I don’t start like that. I ask people to picture something.",
+     "find": "I am going to tell you"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Imagine leading people to freedom while the people who want to catch you search every road.",
+     "find": "I am going to tell you about Harriet Tubman’s songs.",
+     "text": "Imagine leading people to freedom while the people who want to catch you search every road."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then a question. You can’t write letters. How would you tell people where to go?",
+     "find": "every road.",
+     "text": " You can’t write letters. How would you tell people where to go?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And my thesis goes last, just the way I wrote it.",
+     "find": "where to go?",
+     "text": " Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You ask me, I wonder about it, and then your thesis answers. That works.",
+     "find": "How would you tell people where to go?"
+    }
+   ],
+   "end": "Now it’s your turn. Write your hook. Then add your thesis.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of hook will you try?",
+    "opts": [
+     {
+      "t": "A question",
+      "reply": "Good. Ask one your thesis can answer."
+     },
+     {
+      "t": "A picture in words",
+      "reply": "Start with imagine. Then tell the reader what to see."
+     },
+     {
+      "t": "A surprising fact",
+      "reply": "Look in your notes. Which fact surprised you the most?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell a friend the most interesting thing you found. That’s your hook."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-22-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-22-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which introduction is in the right order?",
+    "opts": [
+     {
+      "t": "How does a bird say “keep out”? Many birds sing to keep other birds away.",
+      "ok": true,
+      "why": "Yes! The hook comes first, and the thesis answers it."
+     },
+     {
+      "t": "Many birds sing to keep other birds away. How does a bird say “keep out”?",
+      "ok": false,
+      "why": "The answer comes first, so there’s nothing left to wonder about."
+     },
+     {
+      "t": "How does a bird say “keep out”?",
+      "ok": false,
+      "why": "That’s a good hook. But where’s the thesis?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My introduction",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My introduction",
+   "items": [
+    "I have 2 or 3 hook sentences.",
+    "My thesis comes last.",
+    "My hook and my thesis fit together."
+   ],
+   "next": "Next time, you’ll write your first body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-22-2-ww-goal-example.mp3"
+ }
 }
 </script>
 </head>
@@ -2725,7 +2882,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.2.1</span> · <span class="fl-code">ELA.4.R.2.2</span> · <span class="fl-code">ELA.4.C.1.4</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.C.4.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3274,50 +3431,34 @@ And the buffaloes are gone.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Gather Notes</span>
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: write your INTRODUCTION. It does two jobs: HOOK the reader, then state your thesis.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his thesis. Today he writes the intro paragraph &mdash; a hook to draw the reader in, then the thesis.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s flat intro: <em>I am going to tell you about Harriet Tubman&rsquo;s songs.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s drafted intro: <em>Imagine trying to lead 70 people to freedom &mdash; while the people who want to catch you are searching every road. You can&rsquo;t write letters. You can&rsquo;t make a sound. How would you tell people where to go? Harriet Tubman&rsquo;s answer: she sang. <strong>Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly.</strong></em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s intro HOOKS with a question ("how would you tell people where to go?"), then drops the thesis. Hook + thesis = a strong intro paragraph.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write a hook, then add your thesis</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A hook makes the reader curious. For example: Imagine you found a field full of food, but you couldn’t say a word. How would you tell your friends? Then the thesis answers: Honeybees dance to show the hive where food is.</p></div>
+        <p class="g4w-arc-k">This week: draft your essay</p><ol class="g4w-arc"><li class="done">Thesis</li><li class="now">Intro</li><li>Body 1</li><li>Body 2</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Hook + Thesis</div>
-        <p style="font-size:14px;">Two parts: an opening that grabs interest, then the thesis sentence.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s intro (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:8px;"><strong>HOOK:</strong> Imagine trying to lead 70 people to freedom &mdash; while the people who want to catch you are searching every road. You can&rsquo;t write letters. You can&rsquo;t make a sound. How would you tell people where to go?</div><div style="background:#E8F1E8;border-radius:8px;padding:10px;"><strong style="color:#4A7C2E;">THESIS:</strong> Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; draft your intro:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>HOOK (2-3 sentences):</strong></p><p style="margin:0 0 10px 0;">____________________________________</p><p style="margin:0 0 6px 0;"><strong>THESIS:</strong></p><p style="margin:0;">____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam writes his introduction</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: put it in order</h3>
+      <p class="g4w-ww-say">The hook comes first. The thesis comes last. Tap the best introduction.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your introduction</h3>
+      <p class="g4w-ww-say">Write your hook first. Then copy your thesis.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Draft your INTRO paragraph: 2-3 hook sentences + your thesis. The hook can be a question, a vivid image, or a surprising fact.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Hook: ___. Thesis: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;Imagine ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;What if ___?&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Most people don&rsquo;t know that ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Draft your INTRO paragraph: 2-3 hook sentences + your thesis. The hook can be a question, a vivid image, or a surprising fact.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Hook: ___. Thesis: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3325,7 +3466,7 @@ And the buffaloes are gone.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3682,7 +3823,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4660,6 +4801,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q4 journal-q2 journal-q3 journal-morph journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

@@ -2309,6 +2309,165 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Gilbert",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam lists his scenes",
+   "doc": "Scene 1: Mateo gets ready and goes to the field and sees everyone and trips.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m turning my map into scenes. I put a lot in this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve used up your whole story, and it’s only Scene 1. Where are we when it starts?",
+     "find": "goes to the field and sees everyone and trips"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "At home. Mom yells, and Mateo can’t get his cleat on.",
+     "find": "Mateo gets ready and goes to the field and sees everyone and trips.",
+     "text": "At home. Mom yells, and Mateo can’t get his cleat on."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Scenes 2 and 3 come from the middle of my map.",
+     "find": "his cleat on.",
+     "text": "\nScene 2: At the field. Twenty boys. Diego says, “You came.”\nScene 3: Sprints. Mateo trips and thinks about leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Scene 4 is what he does about it. Scene 5 is the end.",
+     "find": "thinks about leaving.",
+     "text": "\nScene 4: Penalty kicks. Mateo gets up and lines up first.\nScene 5: Walking off the field with the list."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One place, one thing. I could draw a picture of every line. That’s a good test.",
+     "find": "Mateo gets up and lines up first"
+    }
+   ],
+   "end": "Now it’s your turn. Write one line for each scene.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you make your list?",
+    "opts": [
+     {
+      "t": "Follow my map",
+      "reply": "Good. The beginning is Scene 1, and the end is Scene 5."
+     },
+     {
+      "t": "Draw it first",
+      "reply": "I do that. Make five little boxes, with one picture in each."
+     },
+     {
+      "t": "Start with the worst moment",
+      "reply": "Smart. That’s Scene 3. Then work out both ways."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Get out your map from last time. Copy the beginning, and call it Scene 1."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-9-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a single scene?",
+    "opts": [
+     {
+      "t": "In the kitchen, the wolf knocks and the third pig stays quiet.",
+      "ok": true,
+      "why": "Yes! We’re in one place, and one thing happens."
+     },
+     {
+      "t": "The pigs leave home, build houses and beat the wolf.",
+      "ok": false,
+      "why": "That’s the whole story in one line. Pick one part."
+     },
+     {
+      "t": "The pig is smart.",
+      "ok": false,
+      "why": "That tells about the pig. Where is he, and what happens?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My five scenes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My five scenes",
+   "items": [
+    "I have five scenes.",
+    "Each scene is one place and one thing that happens.",
+    "My scenes match my map."
+   ],
+   "next": "Next week, you’ll write your first sentence!",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "9.3",
+    "title": "My story map"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "over-": "When you oversleep, you sleep too much. Look for the meaning with oversleep in it.",
+   "sub-": "This one is close to under-, so check the words in the parentheses. Which ones start with sub-?",
+   "under-": "This one is close to sub-, so check the words in the parentheses. Which ones start with under-?",
+   "-ground": "It’s what you stand on. Look for the meaning about the earth."
+  }
  }
 }
 </script>
@@ -2567,7 +2726,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2995,39 +3154,24 @@ But they do not need your woe.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Conflict</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> A story is written in scenes. Your story will have five: an opening, the first wall, the worst moment, what your kid does about it, and an ending. Today you name all five in one line each. Next week you start writing them.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 15 has a lot in it, but the slate moment is one scene — one room, Gilbert, the slate — and Montgomery tells it all the way through. One scene, told all the way through, is worth more than five half-told.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam turns his map from the last lesson into five scenes. Each part of the map becomes one scene: the Beginning is Scene 1, the three middle things are Scenes 2, 3 and 4, and the End is Scene 5.</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;"><b>Scene 1 — Opening</b> (map: Beginning): Morning of tryouts. Mom yells. Mateo can’t get his cleat on.</p><p style="margin:0 0 6px 0;"><b>Scene 2 — First wall</b> (map: Middle 1): At the field. Twenty boys. Diego says “You came.”</p><p style="margin:0 0 6px 0;"><b>Scene 3 — Worst moment</b> (map: Middle 2): Sprints. Mateo trips in front of everyone and thinks about the gate.</p><p style="margin:0 0 6px 0;"><b>Scene 4 — What he does</b> (map: Middle 3): Penalty kicks, knee bleeding. Diego pulls him up. Mateo lines up first.</p><p style="margin:0 0 6px 0;"><b>Scene 5 — Ending</b> (map: End): Walking off with the list. “Next year I won’t be scared.”</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> One line each, and nothing new: every scene was already on the map. Sam doesn’t know every word yet. He knows where each scene starts and what it’s for. That’s enough to begin.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Five-scene list</div>
-        <p style="font-size:15px;">Each scene has a job. One line per scene.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;"><b>1 Opening</b> ← your map’s Beginning — a lead, the setting, what your kid wants</li><li style="margin-bottom:4px;"><b>2 First wall</b> ← Middle 1 — the first thing that gets in the way</li><li style="margin-bottom:4px;"><b>3 Worst moment</b> ← Middle 2 — a choice under pressure</li><li style="margin-bottom:4px;"><b>4 What they do</b> ← Middle 3 — your kid acts</li><li style="margin-bottom:4px;"><b>5 Ending</b> ← your map’s End — how it lands, what changed</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">1: ____ · 2: ____ · 3: ____ · 4: ____ · 5: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>turn your map into five scenes</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Give each scene one place and one thing that happens. For example, “In the barn, Joe finds the gate open.” That’s a scene. “Joe has a bad week” is about five of them.</p></div>
+        <p class="g4w-arc-k">This week: plan what happens</p><ol class="g4w-arc"><li class="done">Want and wall</li><li class="done">Kinds of walls</li><li class="done">Story map</li><li class="now">Five scenes</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam lists his scenes</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find one scene</h3>
+      <p class="g4w-ww-say">A scene is one place and one thing that happens. Tap it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your five scenes</h3>
+      <p class="g4w-ww-say">Look at your map from the last lesson. Write one line for each scene.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Turn your map from the last lesson into five scenes, one line each, in the box below (Beginning → Scene 1, the three middle things → Scenes 2, 3, 4, End → Scene 5). Then copy the list into My Story above so it’s there when you start drafting next week.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="1 Opening: ___ / 2 First wall: ___ / 3 Worst moment: ___ / 4 What they do: ___ / 5 Ending: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">Scene 1: [Kid] is ___ and wants ___.</li>
 <li style="margin-bottom:4px;">Scene 2: Then ___.</li>
@@ -3035,19 +3179,19 @@ But they do not need your woe.</div>
 <li style="margin-bottom:4px;">Scene 4: So [kid] ___.</li>
 <li style="margin-bottom:4px;">Scene 5: In the end, ___.</li>
         </ul>
+      </details>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Get My Story ready</h3>
+      <p class="g4w-ww-say">This box holds your story from now on. Copy your five scenes into it.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 9, Day 4.</strong> Today: paste your five-scene list at the top of this box. It will sit above your story as you write it, so you always know what’s next.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Turn your map from the last lesson into five scenes, one line each, in the box below (Beginning → Scene 1, the three middle things → Scenes 2, 3, 4, End → Scene 5). Then copy the list into My Story above so it’s there when you start drafting next week.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="1 Opening: ___ / 2 First wall: ___ / 3 Worst moment: ___ / 4 What they do: ___ / 5 Ending: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3055,7 +3199,7 @@ But they do not need your woe.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3414,7 +3558,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4392,6 +4536,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-vocab journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

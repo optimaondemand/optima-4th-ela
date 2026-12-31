@@ -2168,7 +2168,7 @@ body {
    "label": "Diana · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/diana/g4ela-13-2-grammar",
    "label": "Diana · about today’s grammar"
   },
@@ -2261,7 +2261,11 @@ body {
    "ambition": "Ambition is a wanting, not a way of treating people. Look for the meaning about a strong desire to achieve something.",
    "composure": "Composure is what Jane had in the exam room and Anne wished she had. Look for the meaning about staying calm under pressure.",
    "broadminded": "Broadminded is about how a person thinks, not how they handle feelings. Look for the meaning about being open to new ideas.",
-   "tactful": "Tactful is about not hurting anyone’s feelings. Look for the meaning about being careful and thoughtful with people."
+   "tactful": "Tactful is about not hurting anyone’s feelings. Look for the meaning about being careful and thoughtful with people.",
+   "spect": "A spectator watches the game. Look for the meaning about looking.",
+   "struct": "A construction crew puts up a house. Look for the meaning about building.",
+   "in-": "When you inspect a box, you look inside it. Look for the meaning about into.",
+   "de-": "When something is destroyed, it comes down. Look for the meaning about down or away."
   }
  },
  "notes": {
@@ -2312,6 +2316,148 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes what Diego says",
+   "doc": "Diego jogged over. you came he said.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from Scene 2. Diego talks, but you can’t tell."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I read it all in one voice! Which words does Diego say out loud?",
+     "find": "you came"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "You came. So those two words get quotation marks and a capital Y.",
+     "find": "you came",
+     "text": "“You came”"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I need a comma before he said. It goes inside the quotation marks.",
+     "find": "“You came” he said.",
+     "text": "“You came,” he said."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can hear him, and I think he’s glad. Isn’t it nice when they sound real?",
+     "find": "“You came,”"
+    }
+   ],
+   "end": "Now it’s your turn. Read every talking part out loud.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you need to check most?",
+    "opts": [
+     {
+      "t": "Quotation marks",
+      "reply": "Touch the first word and the last word somebody says. One mark goes at each end."
+     },
+     {
+      "t": "The comma",
+      "reply": "It goes before he said or she said, inside the marks."
+     },
+     {
+      "t": "If it sounds real",
+      "reply": "Good. Ask a friend to read it. If it sounds funny, change it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look for the word said in your story. Check the words right beside it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-13-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-13-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which line is written correctly?",
+    "opts": [
+     {
+      "t": "“Let me in,” said the wolf.",
+      "ok": true,
+      "why": "Yes! The marks are around his words, and the comma is inside."
+     },
+     {
+      "t": "“Let me in” said the wolf.",
+      "ok": false,
+      "why": "The marks are right, but something’s missing before said."
+     },
+     {
+      "t": "Let me in, said the wolf.",
+      "ok": false,
+      "why": "There’s a comma, but how do we know which words he says?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "One line of talking I fixed",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "One line of talking I fixed",
+   "items": [
+    "Quotation marks go around the words people say.",
+    "I checked the comma and the capital.",
+    "I wrote one line before and after."
+   ],
+   "next": "Next time, you’ll hunt for tricky words.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "13.1",
+    "title": "Three things I fixed"
+   }
+  ],
+  "carryTitle": "Your fixes so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-13-2-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2570,7 +2716,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.2</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2984,7 +3130,7 @@ And he sometimes gets so little that there’s none of him at all.</div>
   
   <div class="callout callout-info" style="margin-bottom:20px;">
     <span class="callout-icon">📬</span>
-    <p><strong>This is the part you submit.</strong> Type your answers below — including your three RWM responses from the Reading tab. When you're done, copy or download your work at the bottom.</p>
+    <p><strong>This is the part you submit.</strong> Type your answers below. When you're done, copy or download your work at the bottom.</p>
   </div>
 
   <!-- Part A: Chapter Thinking -->
@@ -3023,58 +3169,43 @@ And he sometimes gets so little that there’s none of him at all.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Dialogue has its own rules, and readers notice when they’re broken. Quotation marks around the words. A comma before the tag. A capital letter starting the speech. Read every line of dialogue out loud today.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 32: the pass list. Read the dialogue in that chapter aloud and every line sounds like the person saying it — and every line is punctuated so you can tell who’s talking.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam checks every line of dialogue in his story. He finds one in Scene 2.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Diego jogged over. You came he said.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Diego jogged over. “You came,” he said.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Quotation marks so the reader knows it’s spoken. A comma before he said. The words are the same; now you can hear them.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Dialogue check</div>
-        <p style="font-size:15px;">Three things every line of dialogue needs.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;"><b>Quotation marks</b> around the spoken words</li><li style="margin-bottom:4px;"><b>A comma</b> before the tag (“You came,” he said) — or a ? or ! if the speech needs one</li><li style="margin-bottom:4px;"><b>A capital letter</b> on the first word of the speech</li><li style="margin-bottom:4px;"><b>Bonus:</b> new speaker, new line</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Line I fixed: “____” → “____”</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">“___,” [person] said.</li>
-<li style="margin-bottom:4px;">“___?” [person] asked.</li>
-<li style="margin-bottom:4px;">[Person] [action]. “___.”</li>
-<li style="margin-bottom:4px;">I fixed the line where ___ says ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>check every line of dialogue</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Show where the talking starts and stops. For example: Come quickly she whispered. Put it in quotation marks, with a comma: “Come quickly,” she whispered. Now I know just which words to say in a whisper.</p></div>
+        <p class="g4w-arc-k">This week: edit your story</p><ol class="g4w-arc"><li class="done">Capitals and end marks</li><li class="now">Dialogue</li><li>Words and spelling</li><li>Read aloud</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam fixes what Diego says</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the correct line</h3>
+      <p class="g4w-ww-say">Check the marks, the comma and the capital. Then tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Fix the talking in My Story</h3>
+      <p class="g4w-ww-say">Read every talking part out loud. Fix the marks. Change any line that sounds fake.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 13, Day 2.</strong> Today: fix every line of dialogue in the draft. If a line sounds fake out loud, rewrite it too.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: show your fix</h3>
+      <p class="g4w-ww-say">Fix every talking part in My Story first. Then write one line, before and after.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Read every line of dialogue in your draft out loud. Find ONE line that doesn’t sound right or isn’t punctuated right. Write it before and after. Then check: quotation marks, comma before the tag, capital on the speech.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Before: &quot;___&quot; / After: &quot;___&quot;" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">“___,” [person] said.</li>
+<li style="margin-bottom:4px;">“___?” [person] asked.</li>
+<li style="margin-bottom:4px;">[Person] [action]. “___.”</li>
+<li style="margin-bottom:4px;">I fixed the line where ___ says ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3082,7 +3213,7 @@ And he sometimes gets so little that there’s none of him at all.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3442,7 +3573,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4420,6 +4551,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-grammar journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

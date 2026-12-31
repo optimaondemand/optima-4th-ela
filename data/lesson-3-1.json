@@ -1,0 +1,450 @@
+{
+ "connector": "I had to put the book down for a minute after Chapter 13. Mrs. Frisby offers to do something really dangerous. Then Nicodemus tells her something she never knew. I won’t say what it is. After that, he starts a long story about where the rats came from. Keep reading.",
+ "writingFocus": "Draft Beginning",
+ "dol": {
+  "a": {
+   "raw": "put it near his dish said mrs frisby",
+   "fixed": "<strong>“Put</strong> it near his <strong>dish,”</strong> said <strong>Mrs. Frisby.</strong>",
+   "why": "Quotation marks go around the words she says. Put needs a capital P, and a comma goes inside the last quotation mark. Mrs. Frisby needs two capitals and a period after Mrs. A period ends the sentence."
+  },
+  "b": {
+   "raw": "leave the powder on the table said mr ages",
+   "fixed": "<strong>“Leave</strong> the powder on the <strong>table,”</strong> said <strong>Mr. Ages.</strong>",
+   "why": "Quotation marks go around the words he says. Leave needs a capital L, and a comma goes inside the last quotation mark. Mr. Ages needs two capitals and a period after Mr. A period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell what she says when Justin says no.",
+  "journal-q2": "… and tell what warning sign Nicodemus missed.",
+  "journal-q3": "… and tell what you think he will explain next."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 32
+ },
+ "hints": {
+  "fill1": {
+   "h1": "You read the sign, but you got it wrong. Which prefix means wrongly?",
+   "why": "mis- means wrongly: mis + read."
+  },
+  "fill2": {
+   "h1": "A true book about sharks is not a made-up story. Try each prefix out loud with fiction.",
+   "why": "non- means not: non + fiction."
+  },
+  "fill3": {
+   "h1": "The answer has a red X on it. Try each prefix out loud with correct.",
+   "why": "in- means not: in + correct."
+  },
+  "fill4": {
+   "h1": "It can’t be done. This prefix ends in m, and it goes in front of words that start with p.",
+   "why": "im- means not, and it goes in front of p, b and m: im + possible."
+  }
+ },
+ "miss": {
+  "match": {
+   "snared": "Snared is what happens to an animal in a trap or a net.",
+   "experimenting": "Scientists do this in a lab. Look for the meaning about trying things out.",
+   "recognition": "It’s what happens when you see a face you know. Look for the meaning about knowing.",
+   "futile": "If something is futile, you can try all day and it won’t work."
+  },
+  "sort": {
+   "The rats lived beneath the rosebush.": "Does this one order somebody to do something? Or does it just tell you a fact?",
+   "Where had Jonathan gone?": "Look at the end mark. This one is asking.",
+   "Nicodemus explained the plan.": "Does this one order somebody to do something? Or does it just tell you what happened?",
+   "Move the block tonight.": "Somebody is being told what to do. That’s an order.",
+   "Run, Mrs. Frisby!": "Look at the end mark. Would you say this one quietly?",
+   "Never speak of it again.": "Somebody is being told what not to do. That’s an order, too.",
+   "rab·bit": "Look at the middle. There are two b’s, one on each side of the split.",
+   "lit·ter": "Look at the middle. There are two t’s, one on each side of the split.",
+   "sud·den": "Look at the middle. There are two d’s, one on each side of the split.",
+   "ti·ger": "Look at the middle. There’s just one g, and the i says its own name.",
+   "pa·per": "Look at the middle. There’s just one p in the middle, and the a says its own name.",
+   "ba·sic": "Look at the middle. There’s just one s, and the a says its own name."
+  }
+ },
+ "copia": {
+  "seed": "The rats <b data-verb>ran</b> toward the food.",
+  "eg": [
+   "One evening, the rats ran toward the food.",
+   "The rats <i>raced</i> toward the food.",
+   "The rats ran toward the food in the middle of the empty market."
+  ]
+ },
+ "wordgame": {
+  "type": "plan",
+  "strand": "Morphology",
+  "voice": "Tap a prefix, then the word it finishes. Or drag the prefix onto the word. Say the whole word out loud to check it.",
+  "kicker": "Nicodemus’s Map",
+  "h": "Move the house",
+  "meanings": {
+   "mis": "wrongly",
+   "non": "not",
+   "in": "not",
+   "im": "not"
+  },
+  "why": {
+   "icon": "🗺️",
+   "q": "Why a map?",
+   "t": "In Chapter 13, Nicodemus draws a map of the garden. When a farmer plows, he goes around a big stone and leaves a safe spot behind it. Right now the house is in the wrong place. This week’s prefixes tell you that something is wrong or not so. Each right word moves the house closer to the safe spot."
+  },
+  "winDay": "The house is behind the stone, right where the plow won’t reach it. In Lesson 3.3, you’ll find your way through a maze."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Wonder list",
+   "intro": "Each time you think “wait, why?”, write it down. Don’t stop to answer it.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "About the plan",
+     "hint": "The cat, the powder, the kitchen",
+     "rows": 3
+    },
+    {
+     "label": "About the story Nicodemus tells",
+     "hint": "The market, the truck, the men in white",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "One question the book answered today, and the answer:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q2"
+  ]
+ },
+ "notes": {
+  "wgrd": "Good readers keep a list of questions as they read. Check off the ones the chapter answers, and save the rest.",
+  "vocab": [
+   [
+    "snared",
+    "Caught in a trap, especially one made of rope or netting."
+   ],
+   [
+    "experimenting",
+    "Trying out new ideas or methods to learn something."
+   ],
+   [
+    "recognition",
+    "Knowing something because you have seen it before."
+   ],
+   [
+    "futile",
+    "Useless; not able to do any good."
+   ]
+  ],
+  "wordParts": "Some prefixes say not or wrongly. mis- means wrongly, and non-, in- and im- all mean not: misread, nonfiction, incorrect, impossible.",
+  "grammar": "A declarative sentence tells and ends with a period. An interrogative sentence asks and ends with a question mark. An imperative sentence gives an order. An exclamatory sentence shows strong feeling and ends with an exclamation point.",
+  "spelling": "When a word has a double consonant in the middle, split between the two letters: rab·bit. The first syllable closes, so its vowel is short. With just one consonant, as in ti·ger, the vowel is long."
+ },
+ "virtue": {
+  "kind": "line",
+  "title": "She keeps going",
+  "intro": "Perseverance means not giving up, even when something is hard or takes a long time. Mrs. Frisby has walked across the farm, flown to the owl, and gone into the rosebush. In Chapter 13, the plan is about to fall apart, so she offers to go near Dragon’s bowl herself.",
+  "line": "Write one sentence: What keeps Mrs. Frisby from giving up?",
+  "placeholder": "Mrs. Frisby doesn’t give up because…",
+  "kicker": "Perseverance Watch · after you read",
+  "icon": "🐭",
+  "name": "perseverance"
+ },
+ "plate": {
+  "src": "plates/frisby-3-1.jpg",
+  "alt": "People shop at a market stall at night. A single bright lamp lights their faces.",
+  "credit": "A Market by Candlelight, Petrus van Schendel, 19th century. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-3-1-welcome",
+   "label": "June’s welcome"
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/june/g4ela-3-1-morphology",
+   "label": "June · pieces that say no"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-3-1-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Somebody has to get close to that cat, and you’ll find out who offers. Then Nicodemus starts his story, and it goes back a few years. So we’re in two times at once. Keep track of what you’re wondering as you go.",
+  "morphology": "Some prefixes all mean about the same thing. It’s like our gate, our fence and our dog. They all say no, just in different ways. This week’s prefixes tell you not, or they tell you wrongly. Check the front of the word, and see which kind of no you’ve got.",
+  "read": "I kept a wonder list for this one. Every time I thought, wait, why, I wrote it down and kept going. Some of my questions got answered, and some didn’t. When the white truck shows up, slow down. Nicodemus sees something on it that he can’t use yet."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Look at the chunk at the front of each one.",
+    "Tap See if you cracked it.",
+    "Play the game: tap a prefix, then the word it finishes.",
+    "In Show What You Know, tell about one prefix."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out snared.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the six sentences.",
+    "Tap a sentence, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, name the four kinds of sentences."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look at the middle of each word.",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, tell the rule for double letters."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 13 and 14.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Wonder list boxes.",
+    "After you read, do the Perseverance Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write two or three sentences that open your story.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his opening",
+   "doc": "It was a sunny Saturday. I was inside.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first try. It’s true, but it’s kind of sleepy."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Skip the weather. What did you yell when he got out?",
+     "find": "It was a sunny Saturday."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I yelled his name, really loud.",
+     "find": "It was a sunny Saturday.",
+     "text": "“BINGO!” I shouted at the empty street."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Whoa. Now I’m listening. Were you still inside?",
+     "find": "I was inside."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No, I was out in the grass, and I had no shoes on.",
+     "find": "I was inside.",
+     "text": "My socks were already wet from the dewy grass."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And this is the part I felt bad about.",
+     "find": "dewy grass.",
+     "text": " I had only opened the door for one second."
+    }
+   ],
+   "end": "Now it’s your turn. Start right where it gets good.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you start your story?",
+    "opts": [
+     {
+      "t": "With somebody talking",
+      "reply": "What did they say? Write the exact words."
+     },
+     {
+      "t": "With a sound",
+      "reply": "Good. Spell it the way it sounds, and make it loud."
+     },
+     {
+      "t": "With a question",
+      "reply": "Ask one your reader will want to answer."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your plan. Start with the moment the trouble started."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-3-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-3-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-3-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-3-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-3-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-3-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-3-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which opening makes you want to keep reading?",
+    "opts": [
+     {
+      "t": "“Don’t look down,” my sister whispered.",
+      "ok": true,
+      "why": "Yes! Where are they? What’s down there? I have to find out."
+     },
+     {
+      "t": "This is a story about a ladder.",
+      "ok": false,
+      "why": "That tells me the topic, but nothing is happening yet."
+     },
+     {
+      "t": "It was a nice day.",
+      "ok": false,
+      "why": "Nice days don’t make me wonder. What went wrong?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My opening",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My opening",
+   "items": [
+    "I started where something is happening.",
+    "My opening makes the reader wonder.",
+    "It really happened."
+   ],
+   "next": "Next time, you’ll show the reader who you are.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.1",
+    "title": "My beginning"
+   }
+  ],
+  "carryTitle": "Your writing from last time",
+  "exampleClip": "assets/audio/guide/ww/g4ela-3-1-ww-goal-example.mp3"
+ }
+}

@@ -2158,7 +2158,7 @@ body {
    "label": "Before the word work"
   },
   "morphology": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-19-1-morphology",
    "label": "About the candles"
   },
@@ -2459,10 +2459,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your conclusion.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your conclusion in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2475,6 +2477,170 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his ending",
+   "doc": "So that’s why Annemarie is brave. The end.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is how my essay ends right now."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can see that it ended. But what do you want me to remember?",
+     "find": "The end."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Okay. The end has to go.",
+     "find": " The end."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Move one. I say my claim in new words. Annemarie didn’t set out to be a hero.",
+     "find": "So that’s why Annemarie is brave.",
+     "text": "Annemarie didn’t set out to be a hero."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move two. I tell how she changed. She became someone she didn’t plan to be.",
+     "find": "to be a hero.",
+     "text": " She was a ten-year-old who kept her voice steady and protected her sister. She became someone she didn’t plan to be."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move three. I look forward, to real people. Real Danes showed the same kind of courage in 1943.",
+     "find": "plan to be.",
+     "text": " Real Danes showed the same kind of courage in 1943. They were ordinary people doing the right thing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I remember people like that. They were ordinary, just as you say. That’s a good thing to leave me with.",
+     "find": "ordinary people doing the right thing"
+    }
+   ],
+   "end": "Now it’s your turn. Write your three moves in order.",
+   "ask": {
+    "who": "writer",
+    "q": "Which move do you want to start with?",
+    "opts": [
+     {
+      "t": "Say my claim in new words",
+      "reply": "Cover up your claim. Then say it again without looking."
+     },
+     {
+      "t": "Tell how my character changed",
+      "reply": "Think about the first chapter and the one you just read. What’s different?"
+     },
+     {
+      "t": "Look forward",
+      "reply": "Ask what real people could learn from your character."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go in order. Start with: My character didn’t set out to."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-19-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-19-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The tortoise is determined. Which sentence looks forward?",
+    "opts": [
+     {
+      "t": "The next time something feels too hard, take one more slow step.",
+      "ok": true,
+      "why": "Yes! It leaves the story and tells readers something they can use."
+     },
+     {
+      "t": "The tortoise is determined.",
+      "ok": false,
+      "why": "That’s the claim again, word for word."
+     },
+     {
+      "t": "The hare took a nap under a tree.",
+      "ok": false,
+      "why": "That goes back into the story. A look forward goes past it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My conclusion",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My conclusion",
+   "items": [
+    "I said my claim in new words.",
+    "I told how my character changed.",
+    "I looked forward, past the book."
+   ],
+   "next": "Next time, you’ll read your essay aloud and fix the bumpy parts.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-19-1-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2733,7 +2899,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3243,49 +3409,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Evidence + Drafting</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Elaborate + Explain</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> This is publish week. Today: draft your CONCLUSION paragraph. A strong conclusion does three things: restates your claim, names the change/growth, and looks forward.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his intro, body 1, and body 2. Today he writes the conclusion paragraph that ties everything together.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s flat ending: <em>So that&rsquo;s why Annemarie is brave. The end.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s strong conclusion: <em>Annemarie didn&rsquo;t set out to be a hero. She was a ten-year-old who answered the door, who picked up the basket, who kept her voice steady when she had every reason to shake. That is what real courage looks like. And it&rsquo;s the same kind of courage real Danes showed in 1943 &mdash; ordinary people, doing the right thing in their own moment. Annemarie is brave. Real people were braver still.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s conclusion does 3 moves: RESTATE the claim (Annemarie was brave); NAME the change (she became someone she didn&rsquo;t plan to be); LOOK FORWARD (connects to real Danes and the reader).</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write a conclusion with 3 moves</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Say your claim in new words. Tell what changed. Then look forward. For example: The third pig never wanted to meet a wolf. But he learned to get ready. We can all build with bricks.</p></div>
+        <p class="g4w-arc-k">This week: finish and publish your essay</p><ol class="g4w-arc"><li class="now">Ending</li><li>Revise</li><li>Edit</li><li>Publish</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: 3-Move Conclusion</div>
-        <p style="font-size:14px;">Three sentences: RESTATE → NAME the change → LOOK FORWARD.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s 3 moves (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>RESTATE:</strong></div><div>Annemarie didn&rsquo;t set out to be a hero.</div><div><strong>NAME CHANGE:</strong></div><div>She became someone she didn&rsquo;t plan to be.</div><div><strong>LOOK FORWARD:</strong></div><div>Real Danes did the same thing. Ordinary people, brave moments.</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; draft YOUR conclusion:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>RESTATE your claim (in fresh words):</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>NAME the change in your character:</strong> ____________________________________</p><p style="margin:0;"><strong>LOOK FORWARD (connect to real history, or to readers):</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam writes his ending</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the look forward</h3>
+      <p class="g4w-ww-say">A look forward goes past the story. Tap the sentence that does that.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your conclusion</h3>
+      <p class="g4w-ww-say">Read your claim one more time. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Draft your CONCLUSION paragraph: 3 sentences minimum, using RESTATE → NAME CHANGE → LOOK FORWARD.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Restate: ___. Name change: ___. Look forward: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;___ didn&rsquo;t set out to ___. ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;That is what ___ looks like.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Real ___ did the same thing.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Draft your CONCLUSION paragraph: 3 sentences minimum, using RESTATE → NAME CHANGE → LOOK FORWARD.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Restate: ___. Name change: ___. Look forward: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3317,7 +3468,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3673,7 +3824,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4648,6 +4799,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

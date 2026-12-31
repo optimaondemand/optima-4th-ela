@@ -1,0 +1,428 @@
+{
+ "connector": "Mrs. Frisby found the door. There’s just one problem. The rat standing next to it is huge, and he isn’t moving. She’s come a long way, and she has nobody else to ask. Read on, and see what gets her past him.",
+ "writingFocus": "Plan",
+ "dol": {
+  "a": {
+   "raw": "he walked into the library and then gasped at the shelves",
+   "fixed": "<strong>He</strong> walked into the library and then gasped at the <strong>shelves.</strong>",
+   "why": "The sentence starts with a capital H and ends with a period. One person does both actions, walked and gasped, so there’s no comma before “and then.”"
+  },
+  "b": {
+   "raw": "she pushed the branch aside and then walked into the dark",
+   "fixed": "<strong>She</strong> pushed the branch aside and then walked into the <strong>dark.</strong>",
+   "why": "The sentence starts with a capital S and ends with a period. One person does both actions, pushed and walked, so there’s no comma before “and then.”"
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell what Brutus is supposed to be doing.",
+  "journal-q2": "… and tell what else in the colony surprised you.",
+  "journal-q3": "… and tell which question matters most right now."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 24
+ },
+ "hints": {
+  "fill1": {
+   "h1": "Which prefix means not?",
+   "why": "un- means not: un + safe."
+  },
+  "fill2": {
+   "h1": "You tell the story one more time. Which prefix means again?",
+   "why": "re- means again: re + tell."
+  },
+  "fill3": {
+   "h1": "You look at the movie before everyone else does. Which prefix means before?",
+   "why": "pre- means before: pre + view."
+  },
+  "fill4": {
+   "h1": "It means not, but it isn’t un-. Say each prefix with honest and listen.",
+   "why": "dis- means not or the opposite of: dis + honest."
+  }
+ },
+ "wordgame": {
+  "type": "way",
+  "strand": "Morphology",
+  "kicker": "The Way to the Rats",
+  "voice": "Tap a prefix, then the word it finishes. Or drag the prefix onto the word. Say the whole word out loud to check it.",
+  "h": "Into the rosebush",
+  "meanings": {
+   "un": "not",
+   "re": "again",
+   "pre": "before",
+   "dis": "opposite of"
+  },
+  "why": {
+   "icon": "🌹",
+   "q": "Why a rosebush?",
+   "t": "In Chapter 9, the way in is hidden behind a branch. Push it aside, and you can see where the path goes. A prefix works like that. Look past it, and you’ll find a word you know. Each right word moves one branch out of the way."
+  },
+  "win": "The path is clear, all the way to the stone doorway. You can read eight long words by looking at the front first."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Who’s in charge?",
+   "intro": "As you read, write down who decides what happens next.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "At the entrance",
+     "hint": "Who says no? Who changes that?",
+     "rows": 3
+    },
+    {
+     "label": "Inside the colony",
+     "hint": "Who leads the way? Who is the leader?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "Is she safer now than she was outside? Why?",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1"
+  ]
+ },
+ "notes": {
+  "wgrd": "Notice who has the power in each scene. When that changes, the danger changes, too.",
+  "vocab": [
+   [
+    "eavesdrop",
+    "To secretly listen to a conversation you weren’t meant to hear."
+   ],
+   [
+    "muscular",
+    "Having strong, well-developed muscles."
+   ],
+   [
+    "recessed",
+    "Set back into a wall or surface so it doesn’t stick out."
+   ],
+   [
+    "deserted",
+    "Empty, with no people there."
+   ]
+  ],
+  "wordParts": "A prefix goes at the front of a word and changes its meaning: re- means again, pre- means before, un- means not, and dis- means not or the opposite of.",
+  "grammar": "An action verb tells what someone or something does. The predicate is everything the sentence says about its subject, and the action verb is the heart of it.",
+  "spelling": "When two consonants sit between two vowels, split between the consonants: gar·den, win·ter. Never split two letters that make one sound, like the ch in teacher."
+ },
+ "virtue": {
+  "kind": "log",
+  "title": "Service log",
+  "intro": "Which moment from Chapters 10 and 11 helps Mrs. Frisby the most? Tap one.",
+  "options": [
+   {
+    "t": "Mr. Ages has a broken leg, but he walks back to the entrance with her to talk to Brutus."
+   },
+   {
+    "t": "Justin tells her what to expect in the dark tunnel, so she isn’t so afraid."
+   },
+   {
+    "t": "Justin reaches out a hand to steady her when the elevator starts to drop."
+   },
+   {
+    "t": "Nicodemus says the rats will help her if they can, before he knows what her problem is."
+   }
+  ],
+  "line": "Finish the sentence: This helps her most because…",
+  "placeholder": "This helps her most because…",
+  "kicker": "Service Watch · after you read",
+  "icon": "🐭",
+  "name": "service"
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-3-welcome",
+   "label": "June’s welcome"
+  },
+  "spelling": {
+   "kind": "video",
+   "path": "guide/june/g4ela-2-3-spelling",
+   "label": "June · where to split a word"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-3-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Has anybody ever told you that you couldn’t come in, when you really needed to? That’s where Mrs. Frisby is today. See who helps her. Then count how many things surprise you once she’s inside. I lost count.",
+  "spelling": "When my grandpa splits firewood, he looks for the crack first. Long words have a place to split, too. Find two vowels. If two consonants sit between them, split in the middle, one on each side. Say both halves out loud and see if they sound right.",
+  "read": "Somebody different is in charge every few pages. First it’s the rat at the door. Then it isn’t. Write down who gets to decide. And think about Mrs. Frisby’s husband. Watch what happens when these rats hear his name. What didn’t he tell her?"
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each prefix means.",
+    "Play the game: tap a prefix, then the word it finishes."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read the word bank.",
+    "Type the missing word in each sentence. Then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the verbs in the word bank.",
+    "Type the action in each sentence. Then tap Check My Work.",
+    "In the box, write your own sentence with a strong verb."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Say each word out loud.",
+    "Type its first syllable. Then tap Check My Work.",
+    "In the box, split a word from Chapter 11."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 10 and 11.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Who’s in charge boxes.",
+    "After you read, do the Service Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write three things that happened, in order.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans his middle",
+   "doc": "He ran. I went after him. I saw him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my middle. It’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Slow down. What did you do first?",
+     "find": "He ran."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I yelled his name, but he kept going.",
+     "find": "He ran.",
+     "text": "First, I called him, but he didn’t come."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then I chased him. I didn’t even have shoes on.",
+     "find": "I went after him.",
+     "text": "Then I ran down the street in my socks."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Where was he? Was he okay?",
+     "find": "I saw him."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That was the scary part. There was a bike.",
+     "find": "I saw him.",
+     "text": "Finally, I saw him chasing a squirrel, and a bike almost hit him."
+    }
+   ],
+   "end": "Now it’s your turn. First, then, finally.",
+   "ask": {
+    "who": "writer",
+    "q": "What happened right after your trouble started?",
+    "opts": [
+     {
+      "t": "I tried to fix it",
+      "reply": "What did you try? Did it work?"
+     },
+     {
+      "t": "I asked for help",
+      "reply": "Who did you ask? What did that person do?"
+     },
+     {
+      "t": "It got worse",
+      "reply": "Good for a story! How did it get worse?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell it out loud to somebody. Write down the three biggest parts."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-2-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-2-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-2-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-2-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-2-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-2-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-2-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one happened first?",
+    "opts": [
+     {
+      "t": "I climbed up to the diving board.",
+      "ok": true,
+      "why": "Yes! You have to climb up before you can jump."
+     },
+     {
+      "t": "I hit the water with a splash.",
+      "ok": false,
+      "why": "That’s in the middle. What did you have to do before the splash?"
+     },
+     {
+      "t": "I swam to the side, and my dad cheered.",
+      "ok": false,
+      "why": "That comes at the end, after the jump."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My middle",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My middle",
+   "items": [
+    "I wrote three things that happened.",
+    "They’re in the right order.",
+    "I used first, then and finally."
+   ],
+   "next": "Next time, you’ll plan the end.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.2",
+    "title": "The place in my story"
+   }
+  ],
+  "carryTitle": "Your writing from last time",
+  "exampleClip": "assets/audio/guide/ww/g4ela-2-3-ww-goal-example.mp3"
+ },
+ "plate": {
+  "src": "plates/frisby-2-3.jpg",
+  "alt": "A long hall with a curved ceiling. Light pours in through windows in the roof.",
+  "credit": "Project for the Grande Galerie of the Louvre (detail), Hubert Robert, 1796. Public domain, via Wikimedia Commons."
+ }
+}

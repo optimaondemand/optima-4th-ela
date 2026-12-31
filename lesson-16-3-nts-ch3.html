@@ -2173,7 +2173,7 @@ body {
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-16-3-spelling",
    "label": "About today’s spelling"
   },
@@ -2400,6 +2400,159 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds three reasons",
+   "doc": "Annemarie shows real courage because she didn’t run.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have one big reason. She didn’t run."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That tells me what she didn’t do. What did she do?",
+     "find": "she didn’t run"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She stayed polite with the soldier, even though she was trembling.",
+     "find": " because she didn’t run.",
+     "text": ".\nReason 1: She stayed polite with the soldier, even though she was trembling."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She answered his question without lying or panicking.",
+     "find": "even though she was trembling.",
+     "text": "\nReason 2: She answered his question without lying or panicking."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she protected Kirsti. She grabbed her hand and hurried her home.",
+     "find": "lying or panicking.",
+     "text": "\nReason 3: She protected Kirsti by grabbing her hand and hurrying her home."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She’s polite, she’s honest, and she looks after her sister. Those are three different things.",
+     "find": "She protected Kirsti"
+    }
+   ],
+   "end": "Now it’s your turn. Find three different things.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your reasons?",
+    "opts": [
+     {
+      "t": "Look at what the character does",
+      "reply": "Good. List every action in your moment."
+     },
+     {
+      "t": "Look at what the character says",
+      "reply": "Nice. The words can be a reason, too."
+     },
+     {
+      "t": "Say because three times",
+      "reply": "I like that one. Finish it a new way each time."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Reread your moment slowly. Stop at every verb. Could that be a reason?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-16-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-16-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The third pig is wise. Reason 1: He built with bricks. Which is a new reason?",
+    "opts": [
+     {
+      "t": "He kept a fire ready in case the wolf came down the chimney.",
+      "ok": true,
+      "why": "Yes! That’s a different smart thing he did."
+     },
+     {
+      "t": "His house was made of bricks.",
+      "ok": false,
+      "why": "That’s Reason 1 again, in new words."
+     },
+     {
+      "t": "The wolf was hungry.",
+      "ok": false,
+      "why": "That’s about the wolf. What did the pig do?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My three reasons",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My three reasons",
+   "items": [
+    "I wrote three reasons.",
+    "Each reason is something different.",
+    "Each reason fits my claim."
+   ],
+   "next": "Next time, you’ll find proof in the book.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "16.1",
+    "title": "My moment"
+   },
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   }
+  ],
+  "carryTitle": "Your plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-16-3-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2645,7 +2798,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.2</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.K12.EE.3.1</span></div>
     </div>
     <div class="standards-group">
@@ -3087,49 +3240,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Evidence</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: REASONS. Your claim says WHAT. Reasons say WHY. Three good reasons make any claim stronger. Today you take your novel-linked claim and add three reasons that back it up.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his claim about Annemarie&rsquo;s courage. Today he adds three SPECIFIC reasons that support it.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s one big reason: She didn&rsquo;t run.</div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s three reasons:<br>1. She stayed polite with the soldier, even though she was trembling.<br>2. She answered the soldier&rsquo;s question without lying or panicking.<br>3. She protected Kirsti by grabbing her hand and hurrying her home.</div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Three specific reasons is much stronger than one big one. Each reason names a DIFFERENT thing Annemarie did. Together they prove the claim.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>give three different reasons for your claim</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Each reason needs to be different. For example: The third pig is wise. He chose bricks. He took his time. He kept a fire ready. If I said bricks three ways, that would still be one reason.</p></div>
+        <p class="g4w-arc-k">This week: plan your opinion essay</p><ol class="g4w-arc"><li class="done">Moment</li><li class="done">Claim</li><li class="now">Three reasons</li><li>Evidence</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Three Reasons Map</div>
-        <p style="font-size:14px;">Take your claim, then write 3 specific reasons. Each reason should name a different thing.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s reasons (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:8px;"><strong>CLAIM:</strong> Annemarie shows real courage in Ch. 1 because she stays calm under fear.</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px;"><div style="background:#E8F1E8;border-radius:6px;padding:8px;"><strong style="color:#4A7C2E;">Reason 1</strong><br>She stayed polite with the soldier, even though she was trembling.</div><div style="background:#E8F1E8;border-radius:6px;padding:8px;"><strong style="color:#4A7C2E;">Reason 2</strong><br>She answered without lying or panicking.</div><div style="background:#E8F1E8;border-radius:6px;padding:8px;"><strong style="color:#4A7C2E;">Reason 3</strong><br>She protected Kirsti by grabbing her hand and hurrying her home.</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; map YOUR claim + 3 reasons:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>CLAIM:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>Reason 1:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>Reason 2:</strong> ____________________________________</p><p style="margin:0;"><strong>Reason 3:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam finds three reasons</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find a new reason</h3>
+      <p class="g4w-ww-say">It has to be different from the first one. Tap it.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write three reasons</h3>
+      <p class="g4w-ww-say">Look at your claim. Then write three reasons that are all different.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Take YOUR claim from the last lesson. List THREE specific reasons that support it. Each reason should be a clear sentence about a different detail.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Claim: ___. Reason 1: ___. Reason 2: ___. Reason 3: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;One reason ___ is ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;___ also ___ because ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Most importantly, ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Take YOUR claim from the last lesson. List THREE specific reasons that support it. Each reason should be a clear sentence about a different detail.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Claim: ___. Reason 1: ___. Reason 2: ___. Reason 3: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3161,7 +3299,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3517,7 +3655,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4493,6 +4631,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

@@ -262,10 +262,183 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Think about your theme in real life.",
-    "Write two or three sentences.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what your theme means to you in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes his theme home",
+   "doc": "Helping is important.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My theme this week is helping. This is what I have so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Hoo, that’s short! What does it look like at your house?",
+     "find": "important"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "To me, helping means doing something before anyone asks.",
+     "find": "Helping is important.",
+     "text": "To me, helping means doing something before anyone asks."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I have an example. When my grandpa hurt his knee, I carried in his groceries.",
+     "find": "before anyone asks.",
+     "text": " When my grandpa hurt his knee, I carried in his groceries."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And why it matters. Some people have a hard time asking for help.",
+     "find": "his groceries.",
+     "text": " It matters because some people have a hard time asking for help."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can see you with those grocery bags. That’s real life!",
+     "find": "I carried in his groceries"
+    }
+   ],
+   "end": "Now it’s your turn. Think about your own life.",
+   "ask": {
+    "who": "writer",
+    "q": "Where do you see your theme?",
+    "opts": [
+     {
+      "t": "At home",
+      "reply": "Good. Who does it? Tell one thing they did."
+     },
+     {
+      "t": "With my friends",
+      "reply": "Nice. Tell about one day it happened."
+     },
+     {
+      "t": "In me",
+      "reply": "That’s brave. Tell about a time you did it, or wish you had."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Say your theme out loud. Who’s the first person you think of?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-31-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-31-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Theme: sharing. Which sentence is about real life?",
+    "opts": [
+     {
+      "t": "Sharing means giving my brother the bigger half.",
+      "ok": true,
+      "why": "Yes! That could happen at anybody’s table."
+     },
+     {
+      "t": "Sharing is a theme in a lot of books.",
+      "ok": false,
+      "why": "That’s still about books. Where do you see it?"
+     },
+     {
+      "t": "Sharing is good.",
+      "ok": false,
+      "why": "I agree, but what does it look like?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My theme in real life",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme in real life",
+   "items": [
+    "I named my theme.",
+    "I gave an example from real life.",
+    "I told why it matters to me."
+   ],
+   "next": "In Lesson 31.4, you’ll put your theme into one strong sentence.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "29.4",
+    "title": "My theme paragraph"
+   },
+   {
+    "lid": "30.4",
+    "title": "My final response"
+   }
+  ],
+  "carryTitle": "Themes you already wrote about",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-31-1-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "struct": "Think of a construction crew. What do they do all day?",
+   "rupt": "Think of a volcano erupting. What happens to the top of the mountain?",
+   "port": "Think of a porter at a train station. What does he do with your bags?",
+   "scrib/script": "Think of a scribe with a pen. What is he doing?",
+   "domin": "Think of a team that dominates the game. Who’s in charge?",
+   "voc/vok": "Think of a vocal singer. What does she use?",
+   "solemnly": "Think of how people talk at a funeral or when they make a promise. Are they joking?",
+   "allegiance": "You pledge it to the flag. What are you promising?",
+   "indignant": "Think of Anne when Mrs. Lynde made fun of her hair. How did she feel?",
+   "conductor": "Harriet Tubman was one on the Underground Railroad. What did she do for people?"
+  }
+ }
 }

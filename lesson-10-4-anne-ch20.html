@@ -2163,7 +2163,7 @@ body {
    "label": "Marilla · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/marilla/g4ela-10-4-grammar",
    "label": "Marilla · about today’s grammar"
   },
@@ -2309,6 +2309,167 @@ body {
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds Mateo’s gift",
+   "doc": "Gift: Mateo is nice.\nProblem: He is scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my two scenes. They’re 94 words. Now I’m thinking about Mateo."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nice is what people say when they can’t think of anything. What’s he truly good at?",
+     "find": "Mateo is nice."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He cares. He cares more than anybody else on that field.",
+     "find": "Mateo is nice.",
+     "text": "Mateo cares more than anyone else on that field."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And how does caring make trouble for him?",
+     "find": "He is scared."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It matters so much to him that quitting feels safer than failing.",
+     "find": "He is scared.",
+     "text": "Caring that much makes quitting feel safer than failing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So it’s one thing, with two sides. I know a child like that. I live with her.",
+     "find": "Caring that much"
+    }
+   ],
+   "end": "Now it’s your turn. Name the gift first.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your kid’s gift?",
+    "opts": [
+     {
+      "t": "Being brave",
+      "reply": "Good. When would being brave be a bad idea?"
+     },
+     {
+      "t": "Being funny",
+      "reply": "Nice. When would a joke make things worse?"
+     },
+     {
+      "t": "Being kind",
+      "reply": "I like that. When could your kid be too kind?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "What would your kid’s best friend say? That’s the gift."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-10-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-10-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-10-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-10-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-10-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-10-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-10-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack is curious. How could that become a problem?",
+    "opts": [
+     {
+      "t": "He climbs the beanstalk without asking who lives at the top.",
+      "ok": true,
+      "why": "Yes! Being curious is what gets him into trouble."
+     },
+     {
+      "t": "He likes to learn new things.",
+      "ok": false,
+      "why": "That’s the good side. When does it cause trouble?"
+     },
+     {
+      "t": "The beanstalk is tall.",
+      "ok": false,
+      "why": "That’s about the beanstalk. What does Jack do because he’s curious?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s gift and problem",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s gift and problem",
+   "items": [
+    "I named my kid’s gift.",
+    "I told how it could become a problem.",
+    "I wrote my word count."
+   ],
+   "next": "Next week, you’ll write the middle of your story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "9.2",
+    "title": "My two walls"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-10-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "il-": "All four of these mean not. Check the words in the parentheses. Which ones start with il-?",
+   "ir-": "All four of these mean not. Check the words in the parentheses. Which ones start with ir-?",
+   "im-": "All four of these mean not. Check the words in the parentheses. Which ones start with im-?",
+   "in-": "All four of these mean not. Check the words in the parentheses. Which ones start with in-?"
+  }
  }
 }
 </script>
@@ -2567,7 +2728,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2994,58 +3155,43 @@ I am the captain of my soul.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Two scenes are on the page. Read them from the top, out loud if you can. Check the word count under My Story — most stories are around 80–120 words right now. Then think about the thing that makes your kid special, because next week it’s going to cause trouble.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 20: Anne’s imagination, the thing we love her for, is exactly what gets her stuck in the Haunted Wood. A gift and a problem can be the same thing.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam reads his two scenes back and counts: 94 words. Then he thinks about Mateo’s gift.</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;"><b>Gift:</b> Mateo cares more than anyone else on that field.</p><p style="margin:0 0 6px 0;"><b>Problem:</b> Caring that much makes quitting feel safer than failing.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The gift and the problem are the same thing, seen from two sides. Next week, that’s what Scene 3 is made of.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Gift → problem</div>
-        <p style="font-size:15px;">Name your kid’s best quality. Then name how it could hurt them.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">Gift: the thing people like about them, or the thing they’re good at</li><li style="margin-bottom:4px;">Problem: the moment that same thing makes the wall taller</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">My kid’s gift is ____. It becomes a problem when ____.</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">My kid’s gift is ___.</li>
-<li style="margin-bottom:4px;">It becomes a problem when ___.</li>
-<li style="margin-bottom:4px;">Right now my story has ___ words and ___ scenes.</li>
-<li style="margin-bottom:4px;">The sentence I like best so far is ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>read your two scenes, then find how a gift can be a problem</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A good thing can cause trouble. For example: Tom is generous. He gives away his lunch, his mittens and his brother’s sled. Being generous is his gift, and that sled is his problem.</p></div>
+        <p class="g4w-arc-k">This week: start writing your story</p><ol class="g4w-arc"><li class="done">First sentence</li><li class="done">Scene 1</li><li class="done">Scene 2</li><li class="now">Read and count</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam finds Mateo’s gift</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: gift or problem?</h3>
+      <p class="g4w-ww-say">Tap how the gift turns into a problem.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Read My Story out loud</h3>
+      <p class="g4w-ww-say">Read both scenes. Fix any sentence that made you stumble.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 10, Day 4.</strong> Today, just read your story over. Fix any sentence that made you stumble when you read it out loud.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: write the gift and the problem</h3>
+      <p class="g4w-ww-say">Name the gift. Then tell when it becomes a problem. Add your word count.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">What is your kid’s greatest gift, and how could that same gift become a problem? Two or three sentences. Then write your word count.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My kid&#x27;s gift is ___. It could become a problem when ___. Word count: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">My kid’s gift is ___.</li>
+<li style="margin-bottom:4px;">It becomes a problem when ___.</li>
+<li style="margin-bottom:4px;">Right now my story has ___ words and ___ scenes.</li>
+<li style="margin-bottom:4px;">The sentence I like best so far is ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3053,7 +3199,7 @@ I am the captain of my soul.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3412,7 +3558,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4390,6 +4536,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-vocab journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

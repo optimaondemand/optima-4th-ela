@@ -2168,7 +2168,7 @@ body {
    "label": "About today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-19-2-grammar",
    "label": "About today’s grammar"
   },
@@ -2448,10 +2448,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Revise your draft.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your changes in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2491,6 +2493,161 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam reads his essay aloud",
+   "doc": "She did what she did even though she was scared at the moment when she did it. She was calm. She was very calm.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to read this part out loud. She did what she did even though she was scared at the moment when she did it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I heard you trip. And I heard the word did three times.",
+     "find": "She did what she did"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "What do I really mean? She acted while she was still scared.",
+     "find": "She did what she did even though she was scared at the moment when she did it.",
+     "text": "She acted while she was still scared."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read the next part, too. Does it say anything new the second time?",
+     "find": "She was very calm."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It just repeats. I’ll cut it.",
+     "find": " She was very calm."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Seven words. It’s easy to say, and I understand it right away.",
+     "find": "She acted while she was still scared."
+    }
+   ],
+   "end": "Now it’s your turn. Read your whole essay out loud, slowly.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you listen for first?",
+    "opts": [
+     {
+      "t": "Places where I trip",
+      "reply": "Put a mark there and keep reading. Fix it when you’re done."
+     },
+     {
+      "t": "Words I repeat",
+      "reply": "Good. Swap one, or cut one."
+     },
+     {
+      "t": "Flat sentences",
+      "reply": "Look at the verb. Is there a stronger one?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it to a person or a pet. You’ll hear the bumps."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-19-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-19-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-19-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-19-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-19-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-19-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-19-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise was slow but he was slow and he kept going. Which fix is best?",
+    "opts": [
+     {
+      "t": "The tortoise was slow, but he kept going.",
+      "ok": true,
+      "why": "Yes! It says slow once, and nothing important is gone."
+     },
+     {
+      "t": "The tortoise was slow and slow but he was slow and kept going.",
+      "ok": false,
+      "why": "That says slow even more times. Read it out loud and you’ll hear it."
+     },
+     {
+      "t": "The tortoise.",
+      "ok": false,
+      "why": "That’s short, but it isn’t a whole sentence."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My revisions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My revisions",
+   "items": [
+    "I read my essay out loud.",
+    "I listed 2 or 3 changes.",
+    "I told why I made each change."
+   ],
+   "next": "Next time, you’ll check your spelling, apostrophes and capitals.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-19-2-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2749,7 +2906,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3211,49 +3368,35 @@ While follow eyes the steady keel, the vessel grim and daring;</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Evidence + Drafting</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Elaborate + Explain</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: REVISION. You read your essay out loud and listen. If a sentence makes you stumble or sounds bumpy, fix it. Revising is for sound, not spelling. (Spelling comes in the next lesson.)</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam reads his essay aloud. He hears a few spots that sound off and fixes them.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s rough sentence (heard aloud, sounded bumpy): <em>She did what she did even though she was scared at the moment when she did it.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s revised: <em>She acted while she was still scared.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam cut a long sentence down to a short, clean one. Read aloud. If your tongue trips, the sentence is too long or repeats itself. Cut it.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>read your essay aloud and fix the bumpy parts</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Your ears can catch what your eyes miss. For example, I read this aloud: The pig went out and went to get bricks and went home. I hear went three times. So I fix it: The pig hauled bricks home.</p></div>
+        <p class="g4w-arc-k">This week: finish and publish your essay</p><ol class="g4w-arc"><li class="done">Ending</li><li class="now">Revise</li><li>Edit</li><li>Publish</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Read-Aloud Revision Checklist</div>
-        <p style="font-size:14px;">Three things to listen for while you read your essay out loud.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>What to listen for (Sam&rsquo;s 3 checks):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>1. TRIP:</strong></div><div>Did my tongue trip on a sentence? Probably too long. Cut it.</div><div><strong>2. REPEAT:</strong></div><div>Did I say the same word three times in a row? Pick a different word.</div><div><strong>3. BLAH:</strong></div><div>Did a sentence feel boring or flat? Use a stronger verb.</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; revise YOUR draft:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>Read your essay aloud. Then list 2-3 changes you made.</strong></p><p style="margin:0 0 4px 0;"><strong>Change 1:</strong> Was ___ &rarr; Now ___</p><p style="margin:0 0 4px 0;"><strong>Change 2:</strong> Was ___ &rarr; Now ___</p><p style="margin:0;"><strong>Change 3:</strong> Was ___ &rarr; Now ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam reads his essay aloud</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: fix the bump</h3>
+      <p class="g4w-ww-say">Read the sentence out loud. Then tap the best fix.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: revise your essay</h3>
+      <p class="g4w-ww-say">Open your essay draft and read it out loud. Use the list to help you listen.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <ul class="g4w-moves"><li><b>Trip:</b> Did you trip on a sentence? Make it shorter.</li><li><b>Repeat:</b> Did you say one word three times? Swap one.</li><li><b>Blah:</b> Does a sentence sound flat? Use a stronger verb.</li></ul>
+      <div class="textbox-prompt">Revise your essay by reading it aloud. List 2-3 sentence-level changes you made and why. (Update your cumulative draft below with the revisions.)</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Revision 1: was ___, now ___. Revision 2: was ___, now ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;I changed ___ to ___ because it ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;A stronger word for ___ is ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;I cut the line ___ because ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Revise your essay by reading it aloud. List 2-3 sentence-level changes you made and why. (Update your cumulative draft below with the revisions.)</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Revision 1: was ___, now ___. Revision 2: was ___, now ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3285,7 +3428,7 @@ While follow eyes the steady keel, the vessel grim and daring;</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3642,7 +3785,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4621,6 +4764,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

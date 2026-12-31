@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mrs. Frisby Unit Guide · 4th Grade ELA · Optima Academy Online</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green-bg:#E3F8ED; --plum-bg:#F1ECFA; --rose-bg:#FDEEEE;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+a{color:#1F6FA8;font-weight:700;}
+
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:250px;}
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+.small{font-size:16px;color:var(--muted);}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.b-rose{background:var(--rose-bg);} .b-rose .box-label{color:#A8434A;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:14px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* rhythm */
+.rhythm{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;}
+.rhythm div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-size:16px;}
+.rhythm b{display:block;font-family:"Lora",Georgia,serif;font-size:19px;color:var(--navy);}
+.routines{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;}
+.routines li{padding-left:30px;position:relative;font-size:17px;}
+.routines li span{position:absolute;left:0;top:0;}
+
+/* week map */
+.weeks{display:grid;gap:12px;}
+.wk{display:grid;grid-template-columns:96px 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.wk-n{background:var(--navy);color:#fff;text-align:center;padding:14px 6px;display:flex;flex-direction:column;justify-content:center;}
+.wk-n b{font-family:"Lora",Georgia,serif;font-size:30px;line-height:1;}
+.wk-n span{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-top:4px;}
+.wk-body{padding:14px 18px;}
+.wk-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:4px;}
+.wk-ch{font-weight:900;color:var(--navy);font-size:18px;}
+.theme{font-size:14px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#1F8452;background:var(--green-bg);border-radius:999px;padding:2px 10px;}
+.wk-sum{margin:2px 0 8px;}
+.skills{display:flex;flex-wrap:wrap;gap:6px;}
+.sk{font-size:15px;font-weight:700;border-radius:8px;padding:3px 9px;background:var(--paper);border:1px solid var(--line);}
+.sk i{font-style:normal;color:var(--muted);font-weight:800;margin-right:4px;}
+.wk-link{display:inline-block;margin-top:8px;font-size:16px;}
+.wk-soon{display:inline-block;margin-top:8px;font-size:15px;color:var(--muted);font-weight:700;}
+
+/* writing path */
+.path{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:6px;}
+.step{text-align:center;border-radius:10px;padding:10px 4px;background:var(--plum-bg);font-size:15px;}
+.step b{display:block;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#6A4FA3;}
+.step.draft{background:var(--gold-bg);} .step.draft b{color:#9A6C14;}
+.step.pub{background:var(--green-bg);} .step.pub b{color:#1F8452;}
+
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:#34B76F;font-weight:900;font-size:19px;}
+.dont li::before{content:"✗";color:#C0545C;}
+
+.books{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.book{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.book b{font-family:"Lora",Georgia,serif;font-size:19px;color:var(--navy);display:block;}
+.book span{font-size:16px;}
+
+.pending{border:2px dashed var(--gold);background:var(--cream);}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .grid2,.grid3,.books,.routines{grid-template-columns:1fr;}
+  .rhythm{grid-template-columns:1fr 1fr;}
+  .path{grid-template-columns:repeat(4,1fr);}
+  .wk{grid-template-columns:72px 1fr;}
+  .wk-n b{font-size:24px;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card,.wk{break-inside:avoid;}
+  .card{margin-top:12px;padding:14px 16px;}
+  .hero,.wk-n{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+
+.path5{grid-template-columns:repeat(5,1fr);}
+.path6{grid-template-columns:repeat(6,1fr);}
+@media (max-width:760px){.path6{grid-template-columns:repeat(3,1fr);} .path6 .step{font-size:13px;}}
+@media (max-width:760px){.path5{grid-template-columns:repeat(5,1fr);} .path5 .step{font-size:13px;}}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 4th Grade ELA</div>
+      <h1>Unit 1: Mrs. Frisby and the Rats of NIMH</h1>
+      <div class="sub">Weeks 1–6 · a novel by Robert C. O’Brien</div>
+      <div class="chips"><span class="chip">6 weeks</span><span class="chip">24 lessons</span><span class="chip">28 chapters</span><span class="chip">1 true story</span><span class="chip">1 poem learned by heart</span></div>
+      <button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+    </div>
+    <div class="hero-art" style="background-image:url('https://optimaondemand.github.io/optima-4th-ela/assets/covers/frisby.jpg');background-position:center 35%;" role="img" aria-label="Cover of Mrs. Frisby and the Rats of NIMH"></div>
+  </header>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
+     ═══════════════════════════════════════════════════════════════════════ -->
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+function _oaoSpotAll(word,sid){var s=document.getElementById(sid);
+if(!s||s.getAttribute('data-done')==='true')return;
+var res=document.getElementById(sid+'-result');
+if(word.classList.contains('correct-reveal'))return;
+if(word.getAttribute('data-correct')==='true'){word.classList.add('correct-reveal');
+var need=s.querySelectorAll('.spotter-word[data-correct="true"]').length;
+var got=s.querySelectorAll('.spotter-word.correct-reveal').length;
+if(got>=need){res.textContent='\u2705 That is all of them.';res.className='spotter-result show win';s.setAttribute('data-done','true');}
+else{res.textContent='\u2705 One down \u2014 keep looking.';res.className='spotter-result show win';}}
+else{word.classList.add('wrong-reveal');res.textContent='\uD83E\uDD14 Not that one \u2014 look again.';
+res.className='spotter-result show miss';setTimeout(function(){word.classList.remove('wrong-reveal');},600);}}
+</script>
+<script>
+function _oaoFbNear(g,sel){var all=[].slice.call(document.querySelectorAll(sel));
+for(var i=0;i<all.length;i++){if(g.compareDocumentPosition(all[i])&Node.DOCUMENT_POSITION_FOLLOWING)return all[i];}
+return all.length?all[all.length-1]:null;}
+</script>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+  <section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>▶️</span><strong>Start here:</strong> a gold drawer at the very top of every page holds a one-minute video on how to use the lesson.</li>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. A button at the bottom of each tab moves to the next.</li>
+      <li><span>👆</span><strong>One step at a time:</strong> the page shows one step, and your student taps 👆 Next to move on, or ◂ Back to look again.</li>
+      <li><span>🔍</span><strong>Reading lens:</strong> before reading, your student picks one of three lenses to read through. One line at the end of the questions asks what it helped them notice.</li>
+      <li><span>🔊</span><strong>Two buttons at the top:</strong> <strong>Read aloud</strong> opens the page reader (with a speed control), and <strong>Lesson details</strong> shows the unit, week, chapter and standards.</li>
+      <li><span>💾</span><strong>Answers save as you type</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+      <li><span>📬</span><strong>To turn in a lesson:</strong> on the Assignment tab, tap <strong>Copy my work</strong>, go back to the lesson’s assignment in Canvas, paste it in the box, and tap Submit. Five answers get turned in. The rest is practice.</li>
+      <li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module, because recording doesn’t work inside a lesson. Keep the book nearby.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📕</span><h2>About the Book</h2></div>
+    <p><em>Mrs. Frisby and the Rats of NIMH</em> (1971) won the Newbery Medal in 1972. Mrs. Frisby is a field mouse whose husband has died. She lives in a farmer’s garden with her four children. When her youngest son is too sick to move and the farmer is about to plow, she has to ask for help from animals she has always been afraid of: the rats in the rosebush.</p>
+    <p>The rats have a secret. They were once in a laboratory called NIMH, where scientists changed them, and they learned to read. (NIMH is a real place, the National Institute of Mental Health. The story is made up.) We read this book first because it’s hard to put down, and because it gives fourth graders big questions to talk about: what courage is, what we owe each other, and how to live honestly.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🗓️</span><h2>How a Week Works</h2></div>
+    <p>Most weeks have four lessons, one fluency reading, and a Check-In quiz. Each lesson follows the same path, so your student always knows what comes next. Across the four days, the skills build:</p>
+    <div class="rhythm"><div><b>Day 1</b>Learn it: define and explain</div><div><b>Day 2</b>Find it: identify and sort</div><div><b>Day 3</b>Use it: write and apply</div><div><b>Day 4</b>Prove it: revise and explain</div></div>
+    <ul class="routines"><li><span>📚</span><strong>What Good Readers Do:</strong> one reading habit to practice in the chapter</li><li><span>✏️</span><strong>Daily Oral Language:</strong> fix a sentence by looking at a correct one</li><li><span>🔤</span><strong>Word Study:</strong> word parts, spelling patterns, grammar and vocabulary</li><li><span>🐭</span><strong>A virtue for each week:</strong> courage, service, perseverance, self-governance, then honesty and hope</li><li><span>🎧</span><strong>June, the guide:</strong> a twelve-year-old farm kid who introduces each lesson (she is made up for our lessons and isn’t in the book)</li><li><span>🎙️</span><strong>Fluency:</strong> a short passage read three times, then recorded</li><li><span>✍️</span><strong>Writer’s Workshop:</strong> one true story, built across the unit</li></ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🗺️</span><h2>The Unit, Week by Week</h2></div>
+    <div class="weeks"><div class="wk"><div class="wk-n"><b>1</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Chapters 1–6</span><span class="theme">Courage</span></div><p class="wk-sum">Timothy is sick, the farmer will soon plow, and Mrs. Frisby saves a crow who offers to help her.</p><div class="skills"><span class="sk"><i>Reading</i>place, people and trouble</span><span class="sk"><i>Grammar</i>nouns and subjects</span><span class="sk"><i>Spelling</i>closed and open syllables</span><span class="sk"><i>Word parts</i>prefix, base, suffix</span></div><a class="wk-link" href="parent-guide-week-1.html">Open the Week 1 guide →</a></div></div>
+<div class="wk"><div class="wk-n"><b>2</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Chapters 7–12</span><span class="theme">Service</span></div><p class="wk-sum">An old owl sends Mrs. Frisby to the rats, and she finds out how much there is under the rosebush.</p><div class="skills"><span class="sk"><i>Reading</i>rising action</span><span class="sk"><i>Grammar</i>action verbs and predicates</span><span class="sk"><i>Spelling</i>dividing words between consonants</span><span class="sk"><i>Word parts</i>prefixes</span></div><a class="wk-link" href="parent-guide-week-2.html">Open the Week 2 guide →</a></div></div>
+<div class="wk"><div class="wk-n"><b>3</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Chapters 13–18</span><span class="theme">Perseverance</span></div><p class="wk-sum">Nicodemus, the rats’ leader, tells how they were caught, taken to a laboratory, taught to read, and how they got out.</p><div class="skills"><span class="sk"><i>Reading</i>asking questions and predicting</span><span class="sk"><i>Grammar</i>kinds of sentences</span><span class="sk"><i>Spelling</i>double consonants</span><span class="sk"><i>Word parts</i>prefixes</span></div><a class="wk-link" href="parent-guide-week-3.html">Open the Week 3 guide →</a></div></div>
+<div class="wk"><div class="wk-n"><b>4</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Chapters 19–24</span><span class="theme">Self-governance</span></div><p class="wk-sum">The rats explain their plan to stop living on what belongs to others. Mrs. Frisby is caught, and hears news that puts the rats in danger.</p><div class="skills"><span class="sk"><i>Reading</i>why characters do what they do</span><span class="sk"><i>Grammar</i>complete sentences</span><span class="sk"><i>Spelling</i>the three sounds of -ed</span><span class="sk"><i>Word parts</i>suffixes</span></div><a class="wk-link" href="parent-guide-week-4.html">Open the Week 4 guide →</a></div></div>
+<div class="wk"><div class="wk-n"><b>5</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Chapters 25–28</span><span class="theme">Honesty and hope</span></div><p class="wk-sum">Mrs. Frisby races to warn the rats, and the book comes to its end. Day 4 looks back over the whole story.</p><div class="skills"><span class="sk"><i>Reading</i>theme</span><span class="sk"><i>Grammar</i>proper nouns</span><span class="sk"><i>Spelling</i>doubling the final consonant</span><span class="sk"><i>Word parts</i>suffixes</span></div><a class="wk-link" href="parent-guide-week-5.html">Open the Week 5 guide →</a></div></div>
+<div class="wk"><div class="wk-n"><b>6</b><span>Week</span></div><div class="wk-body"><div class="wk-top"><span class="wk-ch">Writing week</span><span class="theme">Finish and share</span></div><p class="wk-sum">No new chapters. Your student revises, edits, types and shares their true story.</p><div class="skills"><span class="sk"><i>Reading</i>rereading to revise</span><span class="sk"><i>Grammar</i>singular and plural nouns</span><span class="sk"><i>Spelling</i>dropping the final e</span><span class="sk"><i>Word parts</i>prefix, base and suffix</span></div><a class="wk-link" href="parent-guide-week-6.html">Open the Week 6 guide →</a></div></div>
+</div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✍️</span><h2>Your Student’s True Story</h2><span class="tag">Writer’s Workshop</span></div>
+    <p>Across the unit, your student writes one <strong>personal narrative</strong>: a true story about one small moment in their life. Each week adds one step. An example writer named Sam works on his own story, about the day his dog got out, to show how it’s done.</p>
+    <div class="path path6"><div class="step"><b>Wk 1</b>Find a story</div><div class="step"><b>Wk 2</b>Plan</div><div class="step draft"><b>Wk 3</b>Draft the beginning</div><div class="step draft"><b>Wk 4</b>Add craft</div><div class="step draft"><b>Wk 5</b>Revise and edit</div><div class="step pub"><b>Wk 6</b>Publish</div></div>
+    <p class="small" style="margin-top:12px;">Writing saves in the browser on the computer your student uses, so <strong>if your student switches computers, help them keep a copy somewhere else too</strong> (a document or a printout).</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🪶</span><h2>By Heart: The Unit Poem</h2></div>
+    <div class="grid2" style="align-items:center;"><div class="poem">Hope is the thing with feathers<br>That perches in the soul,<br>And sings the tune without the words,<br>And never stops at all,<small>Emily Dickinson, “Hope Is the Thing with Feathers,” the first stanza</small></div><div><p>Dickinson says hope is like a bird that keeps singing. Mrs. Frisby would know what she means. Each time the poem comes up, a few more words fade from the screen.</p><p><strong>How to help:</strong> Ask to hear it now and then. By the end of the book, your student should be able to say all four lines to you.</p></div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📋</span><h2>How Learning Is Checked</h2></div>
+    <div class="grid3"><div class="box b-sky"><div class="box-label">Every lesson</div>Five answers turned in through Canvas: chapter questions, one Word Study answer, and the day’s writing.</div><div class="box b-gold"><div class="box-label">Every week</div>A fluency recording and a <strong>Check-In</strong> quiz in Canvas on word parts, grammar, spelling and reading.</div><div class="box b-green"><div class="box-label">End of unit</div>The finished <strong>true story</strong>, shared with someone.</div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">💛</span><h2>Good to Know Ahead of Time</h2></div>
+    <p class="small">This part gives away some of the story, so you may want to read it without your student.</p>
+    <div class="grid2"><div class="box b-rose"><div class="box-label">The whole book · a parent has died</div>The children’s father died the summer before the story starts. The book is gentle about it, and Mrs. Frisby slowly learns more about who he was. In Chapter 13 she finds out how he died: he was helping the rats, and the farm cat was there.</div><div class="box b-plum"><div class="box-label">Week 1 · Chapter 1</div>Timothy is very sick with a high fever. He gets better, but it’s a worrying few pages.</div><div class="box b-plum"><div class="box-label">Week 3 · Chapters 14–18</div>Rats and mice are caught, kept in cages, and given injections in a laboratory. During the escape, some of the mice are blown away by a strong wind in the air pipes.</div><div class="box b-plum"><div class="box-label">Week 4 · Chapters 23–24</div>Mrs. Frisby is caught and put in a birdcage. She hears that several rats were killed by electricity.</div><div class="box b-plum"><div class="box-label">Week 5 · Chapters 27–28</div>Men pump poison gas into the rats’ home. Most of the rats are safe, but two die. The book never says for sure who they were, and some students find that sad.</div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🤝</span><h2>How to Help (Without Doing It for Them)</h2></div>
+    <div class="grid2"><div><h3 style="font-size:19px;margin-bottom:6px;">Try this</h3>    <ul class="check"><li>Ask “How do you know?” and let your student find the page.</li><li>Read a chapter out loud together, or take turns.</li><li>Tell a true story from your own childhood. It helps more than advice does.</li><li>Be the audience for the fluency reading, the poem, and the finished story.</li></ul></div><div><h3 style="font-size:19px;margin-bottom:6px;">Try to avoid</h3>    <ul class="check dont"><li>Typing or wording answers for them. Teachers need to see your student’s own thinking.</li><li>Fixing every mistake in the first draft. Editing comes in Weeks 5 and 6.</li><li>Telling them what happens next.</li></ul></div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📚</span><h2>Family Bookshelf</h2><span class="tag">Optional</span></div>
+    <p class="small">For students who want more, or for reading aloud together.</p>
+    <div class="books"><div class="book"><b>Racso and the Rats of NIMH</b><span>Jane Leslie Conly, the author’s daughter. What happens after this book ends.</span></div><div class="book"><b>The Tale of Despereaux</b><span>Kate DiCamillo. A very small mouse who is braver than he looks. Newbery Medal.</span></div><div class="book"><b>Poppy</b><span>Avi. A deer mouse has to stand up to an owl.</span></div><div class="book"><b>Abel’s Island</b><span>William Steig. A mouse is stranded and has to take care of himself. Newbery Honor.</span></div><div class="book"><b>Stuart Little</b><span>E. B. White. Short, funny, and good for reading aloud.</span></div></div>
+  </section>
+
+  <p class="foot">Optima Academy Online · 4th Grade ELA · Unit 1 Family Guide<br>Questions? Reach out to your student’s teacher anytime.</p>
+</div>
+</body>
+</html>

@@ -85,7 +85,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Chapter 4 ended with Harriet badly hurt, struck by an iron weight that was meant for a runaway. Chapter 5 is called Not Worth a Sixpence. When I first read that title, it made me angry, because somebody says those words about Harriet. Today’s question: what do they miss about her? And who is she becoming while nobody is paying attention?",
   "guide2": "Freedom Watch: the strength nobody planned for. Master and the men who come to look at Harriet only see her worth in dollars. But during the long months in the cabin, something changes inside her that nobody can measure. In my research, this is the part I keep coming back to. Watch for the moment Sterling tells you how Harriet sees herself now.",
-  "read": "Chapter 5 covers a lot of time, so watch the time words: holidays, seasons, even a year. Track how Harriet’s strength comes back, one step at a time. Notice where she keeps her money, and count it as it grows. Later you’ll meet someone new on the courthouse steps in Cambridge. I’ve walked those Cambridge streets. Read that part closely."
+  "read": "Chapter 5 covers a lot of time, so watch the time words: holidays, seasons, even a year. Track how Harriet’s strength comes back, one step at a time. Notice where she keeps her money, and count it as it grows. Later you’ll meet someone new on the courthouse steps in Cambridge. I’ve walked those Cambridge streets. Read that part closely.",
+  "morphology": "One front part this week means far, and one means self. For example, my camera has a telephoto lens, so I can take pictures from far away. It has autofocus, too, so it focuses by itself. Read the meaning and ask, is it about far, or about self? Then choose."
  },
  "media": {
   "welcome": {
@@ -114,6 +115,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-21-1-morphology",
+   "label": "Marcus · far or self"
   }
  },
  "wordgame": {
@@ -254,10 +260,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from this week’s chapters.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -270,5 +278,167 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes book notes",
+   "doc": "The chapter says some stuff about songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first note from Chapter 5."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "If you read this next week, will you know what you meant? What did she sing, and when?",
+     "find": "some stuff"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Let me find it. Page 49. She sang a forbidden song when the overseer turned away.",
+     "find": "The chapter says some stuff about songs.",
+     "text": "• p. 49: sang a forbidden song when the overseer turned away"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now you can find that page again when you need it.",
+     "find": "p. 49"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Page 53. She sang the song of Moses on the road at night.",
+     "find": "turned away",
+     "text": "\n• p. 53: sang the song of Moses on the road at night"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Page 55. With John, she sang lullabies, not freedom songs.",
+     "find": "road at night",
+     "text": "\n• p. 55: sang lullabies with John, not freedom songs"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One fact for each bullet, and no extra words. That’s all a note needs.",
+     "find": "sang lullabies with John"
+    }
+   ],
+   "end": "Now it’s your turn. Take your own notes from the book.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find facts for your question?",
+    "opts": [
+     {
+      "t": "Look for my key word",
+      "reply": "That’s what I do. I look for song, sing and sang."
+     },
+     {
+      "t": "Reread Chapter 5",
+      "reply": "Good. Stop each time you see something that fits your question."
+     },
+     {
+      "t": "Look back at earlier chapters",
+      "reply": "Yes! You can use those, too. Write down the page."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your question out loud first. Then start on the first page of Chapter 5."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-21-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-21-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-21-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-21-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-21-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-21-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-21-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a good note?",
+    "opts": [
+     {
+      "t": "p. 20: a queen bee lays the eggs",
+      "ok": true,
+      "why": "Yes! It’s short, it has one fact, and it has a page number."
+     },
+     {
+      "t": "Bees are amazing!",
+      "ok": false,
+      "why": "That’s a feeling. A note needs a fact and a page."
+     },
+     {
+      "t": "p. 20: it talks about queen bees",
+      "ok": false,
+      "why": "It has a page. But what does the page say about queen bees?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My book notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My book notes",
+   "items": [
+    "I wrote at least 5 notes.",
+    "Every note has a page number.",
+    "Each note has one fact."
+   ],
+   "next": "Next time, you’ll take notes from a website.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "20.4",
+    "title": "My source plan"
+   }
+  ],
+  "carryTitle": "Your question and plan",
+  "exampleClip": "assets/audio/guide/ww/g4ela-21-1-ww-goal-example.mp3"
  }
 }

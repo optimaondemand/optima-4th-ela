@@ -77,7 +77,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Chapter 1 ended with Harriet in a peck of trouble, and Chapter 2 is named for it. When I started my research, I thought her story would begin with an escape. It doesn’t. It begins with a girl who won’t give in, even in small ways. Today’s question: what kind of trouble is Harriet in, and what does it tell us about her?",
   "guide2": "Today’s Freedom Watch is about small rebellions. Harriet can’t escape, and she can’t fight back. But there’s one thing she will not do, no matter who asks her, not even her own mother. Watch for it. This chapter has a hard part in it, so take it slowly. Then ask yourself: is saying no quietly still a kind of freedom? And what does it cost her?",
-  "read": "Chapter 2 starts in the cabin where Harriet’s family lives. Pay attention to the cabin itself: the fireplace, the beds, and one thing her mother made by hand. Then listen to what her mother and her father each say about smiling. They don’t agree. Watch where Harriet stands. That handmade thing shows up in your word game, too."
+  "read": "Chapter 2 starts in the cabin where Harriet’s family lives. Pay attention to the cabin itself: the fireplace, the beds, and one thing her mother made by hand. Then listen to what her mother and her father each say about smiling. They don’t agree. Watch where Harriet stands. That handmade thing shows up in your word game, too.",
+  "grammar": "When I lead a tour, I don’t just say, look at the river. I say, look at the wide river. Wide describes the river, so I’d tap them both. Do the same thing here. Find a describing word, and then ask what it’s describing. That’s your pair."
  },
  "media": {
   "welcome": {
@@ -106,6 +107,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "grammar": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-20-2-grammar",
+   "label": "Marcus · finding the pair"
   }
  },
  "wordgame": {
@@ -245,10 +251,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Brainstorm 5-10 questions.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your questions in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -288,5 +296,156 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam lists his questions",
+   "doc": "Was Harriet brave?\nDid she like dogs?",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here are my first two questions."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can answer that with yes, and then we’re done. Try a question that starts with how.",
+     "find": "Was Harriet brave?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. How did she avoid getting caught?",
+     "find": "Was Harriet brave?",
+     "text": "How did she avoid getting caught?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I don’t think a book will tell me about the dogs. What did the Civil War have to do with her?",
+     "find": "Did she like dogs?",
+     "text": "What did the Civil War have to do with her?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I can’t stop! How did she use songs? What happened to her family? Where is St. Catharines, Canada?",
+     "find": "to do with her?",
+     "text": "\nHow did she use songs?\nWhat happened to her family?\nWhere is St. Catharines, Canada?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s five questions, and a book could help with every one. You don’t have to pick yet.",
+     "find": "How did she use songs?"
+    }
+   ],
+   "end": "Now it’s your turn. List everything you wonder about.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you wonder about most?",
+    "opts": [
+     {
+      "t": "Harriet’s family",
+      "reply": "Good. Try starting with: What happened to."
+     },
+     {
+      "t": "How people escaped",
+      "reply": "Start with how. How did they, or how did she."
+     },
+     {
+      "t": "Life in Maryland back then",
+      "reply": "You could ask what a day was like for someone Harriet’s age."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Flip back through Chapters 1 and 2. What made you stop and think?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-20-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-20-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-20-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-20-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which question could a book answer?",
+    "opts": [
+     {
+      "t": "How do honeybees tell each other where the flowers are?",
+      "ok": true,
+      "why": "Yes! It starts with how, and books about bees explain it."
+     },
+     {
+      "t": "Are honeybees nice?",
+      "ok": false,
+      "why": "Nice is an opinion. Two books could disagree."
+     },
+     {
+      "t": "Do I like honey?",
+      "ok": false,
+      "why": "Only you know that one. A book can’t tell you."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My questions",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My questions",
+   "items": [
+    "I wrote at least 5 questions.",
+    "A book or a website could answer them.",
+    "Most of them start with how, why, what or where."
+   ],
+   "next": "Next time, you’ll choose one question to research.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.1",
+    "title": "My opinion and research sentences"
+   }
+  ],
+  "carryTitle": "Your page from last time",
+  "exampleClip": "assets/audio/guide/ww/g4ela-20-2-ww-goal-example.mp3"
  }
 }

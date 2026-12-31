@@ -218,5 +218,154 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam slows down the fall",
+   "doc": "Halfway down the field, Mateo’s left cleat caught his right one, and he went down in front of everyone. He lay there and thought about the gate.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Scene 3. Mateo falls, and it’s over in a second."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Poor Mateo! But I didn’t feel it. What was it like right before he fell?",
+     "find": "Halfway down the field"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Sweat ran down his neck. He could hear his heart in his ears.",
+     "find": "Halfway down the field",
+     "text": "Sweat ran down Mateo’s neck. He could hear his heart in his ears. Halfway down the field"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And when he’s lying there? What does he notice?",
+     "find": "He lay there"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He has grass in his mouth.",
+     "find": "He lay there",
+     "text": "He lay there with grass in his mouth"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Ugh, grass! Now I’m right down there beside him.",
+     "find": "with grass in his mouth"
+    }
+   ],
+   "end": "Now it’s your turn. Find the place that goes too fast.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you add?",
+    "opts": [
+     {
+      "t": "Something my kid feels",
+      "reply": "Good. Try skin, stomach or hands."
+     },
+     {
+      "t": "Something my kid hears",
+      "reply": "Nice. Sometimes it’s very quiet. That counts."
+     },
+     {
+      "t": "Something somebody says",
+      "reply": "Okay. Keep it to one short line."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go to Scene 3. Read one sentence. Then ask: what did that feel like?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-12-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-12-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-12-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-12-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "“Goldilocks sat in the chair. It broke.” What could you add between them?",
+    "opts": [
+     {
+      "t": "One leg creaked, and then it leaned.",
+      "ok": true,
+      "why": "Yes! Now you can hear it coming."
+     },
+     {
+      "t": "She went home later.",
+      "ok": false,
+      "why": "That skips ahead. We want to slow down right here."
+     },
+     {
+      "t": "The bears had three chairs.",
+      "ok": false,
+      "why": "That’s true, but it doesn’t help us feel the chair break."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What I added",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What I added",
+   "items": [
+    "I found a place that goes too fast.",
+    "I added 1 to 3 sentences there.",
+    "I found a part that’s too slow."
+   ],
+   "next": "Next time, you’ll cut one sentence and move another.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "11.4",
+    "title": "How the trouble grew"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-12-1-ww-goal-example.mp3"
  }
 }

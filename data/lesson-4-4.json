@@ -1,0 +1,397 @@
+{
+ "connector": "A swallow got stuck in our barn once. It wouldn’t eat a thing until we got the big doors open. Mrs. Frisby doesn’t feel like eating, either. She’s stuck in a kitchen full of people, and they don’t know that she understands every word. Listen when she listens.",
+ "writingFocus": "Add Craft",
+ "dol": {
+  "a": {
+   "raw": "its martin can you hear me",
+   "fixed": "<strong>“It’s</strong> <strong>Martin.</strong> <strong>Can</strong> you hear <strong>me?”</strong>",
+   "why": "Quotation marks go around everything he says. It’s needs a capital I and an apostrophe. Martin needs a capital, and a period ends the first sentence. Can starts a new sentence, so it needs a capital C. The question mark goes inside the last quotation mark."
+  },
+  "b": {
+   "raw": "its justin are you ready",
+   "fixed": "<strong>“It’s</strong> <strong>Justin.</strong> <strong>Are</strong> you <strong>ready?”</strong>",
+   "why": "Quotation marks go around everything he says. It’s needs a capital I and an apostrophe. Justin needs a capital, and a period ends the first sentence. Are starts a new sentence, so it needs a capital A. The question mark goes inside the last quotation mark."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell what the family thinks the men are looking for.",
+  "journal-q2": "… and use one thing she did in Chapter 1 or 2.",
+  "journal-q3": "… and tell what changed her the most."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 32,
+  "journal-q3": 32
+ },
+ "miss": {
+  "match": {
+   "-ful": "Your cup can be full to the top. Look for the meaning about being full.",
+   "-less": "A cloudless sky doesn’t have any clouds. Look for the meaning about not having something.",
+   "-ness": "Kind tells what somebody is like. Kindness is the name for it. Look for the meaning with darkness in it.",
+   "-ly": "This ending tells how somebody does something. Look for the meaning with softly in it."
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "What she hears",
+   "intro": "As you read, write down each piece of news.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "The news",
+     "hint": "What does Mr. Fitzgibbon tell his family?",
+     "rows": 3
+    },
+    {
+     "label": "What it means for the rats",
+     "hint": "Why is it dangerous for them?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "What Mrs. Frisby wants most right now:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q2"
+  ]
+ },
+ "notes": {
+  "wgrd": "To find out what a character cares about most, find the choice that cost them the most. Then say what made it worth it.",
+  "vocab": [
+   [
+    "permanently",
+    "In a way that lasts a long time or forever."
+   ],
+   [
+    "electrocuted",
+    "Killed or badly hurt by an electric shock."
+   ],
+   [
+    "assorted",
+    "Of many different kinds mixed together."
+   ],
+   [
+    "indignantly",
+    "In an angry, offended way, because something seems unfair."
+   ]
+  ],
+  "wordParts": "A suffix goes at the end of a word. -ful means full of, -less means without, -ness means the state of being, and -ly means in this way: hopeful, hopeless, kindness, quietly.",
+  "grammar": "A complete sentence has a subject (who or what) and a predicate (what they do), and it finishes its thought. A fragment is missing one of those, so it leaves you waiting: Running toward the rosebush.",
+  "spelling": "The ending -ed has three sounds. After a t or a d, it adds a beat: plant·ed, need·ed. After other sounds, it sounds like t (walked) or d (moved) and adds no beat. The spelling is always -ed."
+ },
+ "virtue": {
+  "kind": "meter",
+  "title": "In the birdcage",
+  "intro": "Think about the end of Chapter 24.",
+  "moment": "Mrs. Frisby is locked in a cage. Her foot hurts, and her children are home alone. Then she hears that men are coming to the rosebush with poison gas. She knows she has to warn Nicodemus.",
+  "ask": "How much self-governance does it take to think about the rats right now? Slide to show.",
+  "line": "Tell why in one sentence.",
+  "placeholder": "I think it takes this much because…",
+  "take": "One way to see it: Mrs. Frisby has plenty of troubles of her own. But the rats said yes when she needed them, and now they need her.",
+  "kicker": "Self-Governance Watch · after you read",
+  "icon": "🐭",
+  "name": "self-governance"
+ },
+ "plate": {
+  "src": "plates/frisby-4-4.jpg",
+  "alt": "A small bird sits on its perch, held there by a thin chain.",
+  "credit": "The Goldfinch, Carel Fabritius, 1654. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-4-welcome",
+   "label": "June’s welcome"
+  },
+  "vocabulary": {
+   "kind": "video",
+   "path": "guide/june/g4ela-4-4-vocabulary",
+   "label": "June · picking your word"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-4-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Mrs. Frisby is stuck, and her kids are waiting for her at home. But the family is eating dinner, and people say a lot at dinner. After you read, you’ll think back to the start of the book. Is she still the same mouse?",
+  "vocabulary": "Pick the word you’d have the most trouble explaining. I tried one on my grandpa, and he told me to use it in a sentence about the farm. So I did, and then I really knew it. Put your word someplace you know well.",
+  "read": "You and Mrs. Frisby get the news at the same time. After each new thing Mr. Fitzgibbon says, stop and ask what it means for the rats. She knows something that he doesn’t. And keep an eye on the cat. What’s he doing at the end of the chapter?"
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each suffix means.",
+    "Tap a suffix, then tap its meaning. The words in the parentheses help."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read the five choices.",
+    "Pick one.",
+    "Write your answer in the box."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read each line out loud.",
+    "Tap the lines that are not complete sentences.",
+    "In the box, fix one and tell how you knew."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the six words.",
+    "Tap the ones that are spelled wrong.",
+    "In the box, fix one and tell why."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 24.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the What she hears boxes.",
+    "After you read, do the Self-Governance Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Type the line you changed or added.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam wakes up two lines",
+   "doc": "I ran fast. I was scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my draft out loud. These two lines sound tired."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You were in wet socks, right? Let me hear them.",
+     "find": "I ran fast."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They made a slapping noise. And I wasn’t just running.",
+     "find": "I ran fast.",
+     "text": "I sprinted, my wet socks slapping the sidewalk."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How could you tell you were scared? What did your body do?",
+     "find": "I was scared."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "My heart was pounding so hard it hurt.",
+     "find": "I was scared.",
+     "text": "My heart punched my ribs."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You never said scared, and I felt it anyway.",
+     "find": "My heart punched my ribs."
+    }
+   ],
+   "end": "Now it’s your turn. Find one sleepy line.",
+   "ask": {
+    "who": "writer",
+    "q": "Which line in your draft sounds the sleepiest?",
+    "opts": [
+     {
+      "t": "One with a tired verb",
+      "reply": "Look for went, got or was. What really happened?"
+     },
+     {
+      "t": "One that names a feeling",
+      "reply": "What did your hands do? What about your stomach?"
+     },
+     {
+      "t": "One that’s hard to picture",
+      "reply": "Pick one thing in it, and tell what it looked like."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it to somebody. Which line makes them look away?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-4-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-4-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-4-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-4-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-4-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-4-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-4-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence shows a feeling without naming it?",
+    "opts": [
+     {
+      "t": "My hands shook so hard that I dropped the key.",
+      "ok": true,
+      "why": "Yes! Nobody had to tell me that person was nervous."
+     },
+     {
+      "t": "I was nervous.",
+      "ok": false,
+      "why": "That names the feeling. What would I see if I were there?"
+     },
+     {
+      "t": "I had a key.",
+      "ok": false,
+      "why": "I don’t know how you felt yet. What were your hands doing?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Wake up a sleepy line",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Wake up a sleepy line",
+   "items": [
+    "I read my draft out loud.",
+    "I changed or added one line.",
+    "My story is better because of it."
+   ],
+   "next": "Next week, you’ll check that your story makes sense and fix the mistakes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "4.1",
+    "title": "Somebody talks"
+   },
+   {
+    "lid": "4.2",
+    "title": "Let us see it"
+   },
+   {
+    "lid": "4.3",
+    "title": "Tell us when"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-4-4-ww-goal-example.mp3"
+ }
+}

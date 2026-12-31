@@ -2163,7 +2163,7 @@ body {
    "label": "About the candles"
   },
   "vocabulary": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-19-4-vocabulary",
    "label": "About today’s words"
   },
@@ -2446,10 +2446,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Write your reflection.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 3-sentence reflection in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2465,6 +2467,151 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam compares his essay to history",
+   "doc": "My claim was: Annemarie shows real courage because she stays calm under fear.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my claim. Now I’ll put it next to what Lois Lowry says in the Afterword."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Lowry writes about the courage and integrity of the Danish people.",
+     "find": "under fear.",
+     "text": "\nThe real history says: Lowry writes about “the courage and integrity of the Danish people.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s more than one girl. What does that do to your claim?",
+     "find": "the Danish people"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My claim is still true. But Annemarie’s story is one piece of a bigger truth.",
+     "find": "Danish people.”",
+     "text": "\nThe comparison teaches me: Annemarie’s story is one piece of a bigger truth."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You didn’t throw your claim away. You made it bigger. I was a girl there, and I think you’re right.",
+     "find": "one piece of a bigger truth"
+    }
+   ],
+   "end": "Now it’s your turn. Publish your essay. Then write your three sentences.",
+   "ask": {
+    "who": "writer",
+    "q": "What surprised you in the Afterword?",
+    "opts": [
+     {
+      "t": "How much of it really happened",
+      "reply": "Same here. Put one real thing in your second sentence."
+     },
+     {
+      "t": "Who the real people were",
+      "reply": "Good. Tell what they did."
+     },
+     {
+      "t": "Something was different from the story",
+      "reply": "That’s worth writing about. Tell what was different."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go back to the Afterword. Find one sentence that fits your claim."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-19-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-19-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-19-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-19-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-19-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-19-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-19-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-19-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-19-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-19-4-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-19-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "My claim: The tortoise wins because he keeps going. Real life: Marathon runners train a little every week. Which sentence compares them?",
+    "opts": [
+     {
+      "t": "Both show that small steps add up.",
+      "ok": true,
+      "why": "Yes! It puts the story and real life together and tells what they teach."
+     },
+     {
+      "t": "Marathons are 26.2 miles long.",
+      "ok": false,
+      "why": "That’s a fact about marathons. It doesn’t put the two together."
+     },
+     {
+      "t": "The tortoise wins because he keeps going.",
+      "ok": false,
+      "why": "That’s the claim again. What does real life add to it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My Novel + History reflection",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My Novel + History reflection",
+   "items": [
+    "I told what my claim was.",
+    "I told what the real history says.",
+    "I told what comparing them taught me."
+   ],
+   "next": "Next week, you’ll start a research essay.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-19-4-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2723,7 +2870,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3174,49 +3321,34 @@ While follow eyes the steady keel, the vessel grim and daring;</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Evidence + Drafting</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Elaborate + Explain</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: PUBLISH your final essay AND compare your claim about courage to what Lowry says in the Afterword. The novel meets the history.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam writes his publish reflection: he compares his essay&rsquo;s claim to what Lowry says about real Danes.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s essay claim: <em>Annemarie shows real courage because she stays calm under fear.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s reflection: <em>My essay focused on Annemarie. But the Afterword talks about &ldquo;the courage and integrity of the Danish people.&rdquo; So my claim is true &mdash; AND it&rsquo;s only one piece of a bigger truth. The real bravery was thousands of ordinary Danes, doing small things together. That makes Annemarie&rsquo;s story even more meaningful.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam doesn&rsquo;t throw away his claim. He DEEPENS it. The reflection compares novel and history, and finds that they don&rsquo;t contradict &mdash; they support each other.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>publish your essay, then compare it to the real history</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Put your claim next to something real. For example, my claim was that the third pig is wise to use bricks. In real life, some brick houses are hundreds of years old. So the story and real life teach the same thing: careful work lasts.</p></div>
+        <p class="g4w-arc-k">This week: finish and publish your essay</p><ol class="g4w-arc"><li class="done">Ending</li><li class="done">Revise</li><li class="done">Edit</li><li class="now">Publish</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Novel + History Reflection</div>
-        <p style="font-size:14px;">Three short sentences: (1) my claim was ___. (2) the real history says ___. (3) the comparison teaches me ___.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s reflection (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:8px;"><strong>MY CLAIM:</strong> Annemarie shows real courage because she stays calm under fear.</div><div style="background:#E8F1E8;border-radius:6px;padding:10px;margin-bottom:6px;"><strong style="color:#4A7C2E;">REAL HISTORY says:</strong> Lowry writes about &ldquo;the courage and integrity of the Danish people.&rdquo;</div><div style="background:#F0F7FF;border-radius:6px;padding:10px;"><strong style="color:#3D5285;">COMPARISON TEACHES ME:</strong> Annemarie&rsquo;s story is one piece of a bigger truth. Both can be true at once.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; write YOUR reflection:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>MY CLAIM was:</strong> ____________________________________</p><p style="margin:0 0 4px 0;"><strong>The REAL HISTORY says:</strong> ____________________________________</p><p style="margin:0;"><strong>The COMPARISON teaches me:</strong> ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam compares his essay to history</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the comparison</h3>
+      <p class="g4w-ww-say">Read both lines. Then tap the sentence that puts them together.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: publish and reflect</h3>
+      <p class="g4w-ww-say">Open your book to the Afterword. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">PUBLISH your final essay (paste it into your cumulative draft box). Then write your 3-sentence Novel + History reflection here.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ___. Real history: ___. Comparison teaches me: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;My claim was ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Lowry&rsquo;s Afterword says ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The comparison teaches me ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">PUBLISH your final essay (paste it into your cumulative draft box). Then write your 3-sentence Novel + History reflection here.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="My claim: ___. Real history: ___. Comparison teaches me: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3248,7 +3380,7 @@ While follow eyes the steady keel, the vessel grim and daring;</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3604,7 +3736,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4582,6 +4714,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

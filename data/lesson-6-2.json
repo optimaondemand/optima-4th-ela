@@ -1,0 +1,374 @@
+{
+ "connector": "My grandpa checks the fence every spring. He walks the whole thing, one post at a time, because he says you never see the broken one from the porch. That’s how I check my writing. One sentence at a time, slowly. Today, walk your fence.",
+ "writingFocus": "Publish",
+ "dol": {
+  "a": {
+   "raw": "shes ready said her mom",
+   "fixed": "<strong>“She’s</strong> <strong>ready,”</strong> said her <strong>mom.</strong>",
+   "why": "Quotation marks go around the words she says. She’s needs a capital S and an apostrophe, because it’s short for she is. A comma goes inside the last quotation mark, and a period ends the sentence."
+  },
+  "b": {
+   "raw": "hes late said his brother",
+   "fixed": "<strong>“He’s</strong> <strong>late,”</strong> said his <strong>brother.</strong>",
+   "why": "Quotation marks go around the words he says. He’s needs a capital H and an apostrophe, because it’s short for he is. A comma goes inside the last quotation mark, and a period ends the sentence."
+  }
+ },
+ "flags": {},
+ "scholar": {
+  "journal-q1": "… and tell the rule for that capital.",
+  "journal-q2": "… and tell who said it and how.",
+  "journal-q3": "… and tell why each end mark fits."
+ },
+ "counters": {
+  "journal-q1": 16,
+  "journal-q2": 8,
+  "journal-q3": 16
+ },
+ "miss": {
+  "match": {
+   "courage": "Think of a kid jumping off the high dive with her knees shaking.",
+   "perseverance": "Think of somebody trying to ride a bike and falling off nine times.",
+   "honesty": "Think of somebody saying, “I broke the lamp.”",
+   "courtesy": "Think of somebody holding the door for you.",
+   "unhelpful": "Cover the front and the back. What’s in the middle? Look for help.",
+   "rebuilding": "Cover the front and the back. What’s in the middle? Look for build.",
+   "disagreement": "Cover the front and the back. What’s in the middle? Look for agree.",
+   "unbreakable": "Cover the front and the back. What’s in the middle? Look for break."
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Look at how people talk",
+   "intro": "Find a page of Mrs. Frisby where two characters are talking.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "Where the comma goes",
+     "hint": "Look right before the last quotation mark",
+     "rows": 3
+    },
+    {
+     "label": "Where the capital goes",
+     "hint": "Look at the first word somebody says",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "One line in my story that I need to check:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q2"
+  ]
+ },
+ "notes": {
+  "wgrd": "When you reread, you can look at the punctuation instead of the story. See how the writer marks the places where people talk. Then check your own.",
+  "vocab": [
+   [
+    "courage",
+    "Choosing to act even when you are afraid."
+   ],
+   [
+    "perseverance",
+    "Not giving up, even when something is hard or takes a long time."
+   ],
+   [
+    "honesty",
+    "Telling the truth, even when it is hard to say."
+   ],
+   [
+    "courtesy",
+    "Treating others with kindness and respect."
+   ]
+  ],
+  "wordParts": "A long word can have three parts. The base in the middle carries the meaning. The prefix changes the meaning, and the suffix decides what kind of word it is: un + help + ful.",
+  "grammar": "Most plurals just add -s: gardens, plans. Add -es after x, and change y to i before -es: boxes, stories. A few change completely: mouse, mice.",
+  "spelling": "Drop the silent e before an ending that starts with a vowel: hope, hoping. Keep it before an ending that starts with a consonant: hope, hopeful."
+ },
+ "plate": {
+  "src": "plates/frisby-6-2.jpg",
+  "alt": "A girl with a braid writes carefully on a slate in her lap.",
+  "credit": "Schoolgirl Doing Homework, Albert Anker, 1879. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-2-welcome",
+   "label": "June’s welcome"
+  },
+  "grammar": {
+   "kind": "video",
+   "path": "guide/june/g4ela-6-2-grammar",
+   "label": "June · one mouse, two mice"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-6-2-chapter",
+   "label": "June · before you write"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. The last lesson was for big changes, and this one is for small ones. You’re hunting for mistakes. I always find more than I think I will, and it doesn’t bother me. Every one I catch is one my reader won’t trip over.",
+  "grammar": "We’ve got one goat, and if we had two, they’d be goats. That’s easy. But one calf and two calves? One goose and two geese? Some words just won’t follow the rule. You have to know them. See which ones fool you today.",
+  "chapter": "Check for one thing at a time. First, go through and look only at capitals. Then go back and look at the places where people talk. After that, check the ends of your sentences. It feels slower, but you’ll catch a lot more."
+ },
+ "navFixes": true,
+ "lens": false,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip.",
+    "Pick a page of your book to read again.",
+    "Fill in the note boxes."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words.",
+    "Tap a word, then tap its three parts."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every plural that is made the wrong way.",
+    "In the box, fix one and name the rule."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every word that dropped its silent e.",
+    "In the box, tell about one word you tapped."
+   ]
+  },
+  {
+   "find": "MICE",
+   "steps": [
+    "Open the draft you revised.",
+    "Do one letter at a time: M, I, C, E.",
+    "Fix each mistake in your own document."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Get out your own story.",
+    "Pick Explorer or Scholar.",
+    "Answer all three questions. Every answer comes from your story."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Type one sentence before and after you fixed it.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes a messy one",
+   "doc": "mom said be careful but i didnt listen.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This one’s a mess. Watch me fix it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Which words need capitals?",
+     "find": "mom"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Mom, because it’s the first word and I’m using it as her name.",
+     "find": "mom said",
+     "text": "Mom said"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And the word I. It’s always a capital.",
+     "find": "but i",
+     "text": "but I"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What did she say to you?",
+     "find": "be careful"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Be careful. So I need a comma and quotation marks.",
+     "find": "said be careful but",
+     "text": "said, “Be careful,” but"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Didn’t is short for did not. It needs an apostrophe.",
+     "find": "didnt",
+     "text": "didn’t"
+    }
+   ],
+   "end": "Now it’s your turn. Pick a sentence, and fix every part of it.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you look for mistakes first?",
+    "opts": [
+     {
+      "t": "The start of each sentence",
+      "reply": "Every first word needs a capital. Check the end marks while you’re there."
+     },
+     {
+      "t": "The parts where people talk",
+      "reply": "Put quotation marks around the words they said, and nothing else."
+     },
+     {
+      "t": "My longest sentences",
+      "reply": "Read them out loud. Is one of them really two sentences?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with the last sentence and go backward. Mistakes are easier to see."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-6-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-6-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-6-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-6-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-6-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-6-2-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-6-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is all fixed?",
+    "opts": [
+     {
+      "t": "“Wait for me!” Leo yelled.",
+      "ok": true,
+      "why": "Yes! The quotation marks hug his words, and his name has a capital."
+     },
+     {
+      "t": "“Wait for me! Leo yelled.",
+      "ok": false,
+      "why": "Where does Leo stop talking? Something is missing there."
+     },
+     {
+      "t": "“Wait for me!” leo yelled.",
+      "ok": false,
+      "why": "Leo is a name. What does it need?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Before and after",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Before and after",
+   "items": [
+    "I typed the sentence the old way.",
+    "I typed it again with every mistake fixed.",
+    "I checked the capitals, the punctuation and the spelling."
+   ],
+   "next": "Next time, you’ll type your final draft and give it a title.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "5.4",
+    "title": "Fix the small mistakes"
+   },
+   {
+    "lid": "6.1",
+    "title": "My strongest sentence"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-6-2-ww-goal-example.mp3"
+ }
+}

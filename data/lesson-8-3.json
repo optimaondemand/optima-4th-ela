@@ -148,7 +148,7 @@
    "label": "Mrs. Lynde · about today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/rachel/g4ela-8-3-spelling",
    "label": "Mrs. Lynde · about today’s spelling"
   },
@@ -241,5 +241,165 @@
   "journal-q1": 24,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mrs. Lynde"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes what came before",
+   "doc": "Mateo has moved a lot. His dad likes soccer. Diego is his friend.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is what I know about Mateo from before the story."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A lot? I like to know exactly. How many times has the boy moved?",
+     "find": "moved a lot"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Twice in three years.",
+     "find": "moved a lot",
+     "text": "moved twice in three years"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And his dad played soccer in Mexico. He never talks about it, so Mateo knows it mattered.",
+     "find": "His dad likes soccer.",
+     "text": "His dad played soccer in Mexico and never talks about it, which is how Mateo knows it mattered."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Friend, is he? I have friends I’d sooner not see before breakfast. What is he to Mateo?",
+     "find": "Diego is his friend."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Diego’s his best friend, and he’s better at soccer. Mateo can’t stand to look bad in front of him.",
+     "find": "Diego is his friend.",
+     "text": "The other person is Diego, his best friend. Diego is better at soccer, and Mateo can’t stand to look bad in front of him."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A best friend who’s better at it! Well, there’s your story, and no villain needed.",
+     "find": "better at soccer"
+    }
+   ],
+   "end": "Now it’s your turn. Start with where your kid comes from.",
+   "ask": {
+    "who": "writer",
+    "q": "Who’s the other person in your story?",
+    "opts": [
+     {
+      "t": "A friend",
+      "reply": "Good. How could a friend make things harder?"
+     },
+     {
+      "t": "A grown-up",
+      "reply": "Okay. What does that grown-up expect?"
+     },
+     {
+      "t": "A rival",
+      "reply": "Nice. Give the rival one good thing about them, too."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your kid’s fear. Who would be watching? That’s your person."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-8-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-8-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-8-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-8-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-8-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-8-3-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-8-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells about Cinderella before the ball?",
+    "opts": [
+     {
+      "t": "Since her father died, she had cooked and cleaned for her stepsisters.",
+      "ok": true,
+      "why": "Yes! That happened before, and it helps you understand her."
+     },
+     {
+      "t": "She danced with the prince.",
+      "ok": false,
+      "why": "That happens in the middle of the story. What came before?"
+     },
+     {
+      "t": "She lost her shoe on the stairs.",
+      "ok": false,
+      "why": "That’s near the end. What was her life like before the ball?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Before my story, and who else is in it",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Before my story, and who else is in it",
+   "items": [
+    "I told where my kid comes from.",
+    "I named the other person in my story.",
+    "I told what that person is to my kid."
+   ],
+   "next": "Next time, you’ll decide how your kid changes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "8.2",
+    "title": "My kid’s secret thoughts"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-8-3-ww-goal-example.mp3"
  }
 }

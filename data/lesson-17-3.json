@@ -37,7 +37,7 @@
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-17-3-spelling",
    "label": "About today’s spelling"
   },
@@ -365,10 +365,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your body paragraph 1.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write body paragraph 1 in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -395,5 +397,166 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes body paragraph 1",
+   "doc": "She kept her voice steady. The book says she did. So she was brave.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "These are my notes for my first body paragraph. They’re pretty rough."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, my reason. One reason Annemarie shows courage is that she kept her voice steady.",
+     "find": "She kept her voice steady.",
+     "text": "One reason Annemarie shows courage is that she kept her voice steady when the soldier questioned her."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Don’t just tell me the book says so. Show me the words.",
+     "find": "The book says she did."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Here’s my evidence. In Chapter 1, the narrator tells us she answered politely.",
+     "find": "The book says she did.",
+     "text": "In Ch. 1, the narrator tells us “she answered politely.” She didn’t cry or run."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And my link. That kind of calm under fear takes real courage.",
+     "find": "So she was brave.",
+     "text": "That kind of calm under fear takes real courage."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your claim says courage, too. So this sentence links back to it.",
+     "find": "takes real courage"
+    }
+   ],
+   "end": "Now it’s your turn. Write your reason, your evidence and your link.",
+   "ask": {
+    "who": "writer",
+    "q": "Which reason will you use?",
+    "opts": [
+     {
+      "t": "My strongest one",
+      "reply": "Good. Start with: One reason is that."
+     },
+     {
+      "t": "The one with the best quote",
+      "reply": "Smart. Strong evidence makes the paragraph easier to write."
+     },
+     {
+      "t": "The one I like most",
+      "reply": "That works, if you can find a quote for it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your three reasons out loud. Pick the one you could explain to a friend."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-17-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-17-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-17-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-17-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-17-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-17-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-17-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Reason: The tortoise is determined because he never stops. Which sentence is evidence?",
+    "opts": [
+     {
+      "t": "The story says he “kept walking, one slow step at a time.”",
+      "ok": true,
+      "why": "Yes! It gives words from the story that prove the reason."
+     },
+     {
+      "t": "I think the tortoise is great.",
+      "ok": false,
+      "why": "That’s how you feel. Evidence comes from the story."
+     },
+     {
+      "t": "Another reason is that he ignores the hare.",
+      "ok": false,
+      "why": "That’s a new reason. It needs its own paragraph."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Body paragraph 1",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1",
+   "items": [
+    "I started with my reason.",
+    "I used a quote from the book.",
+    "My last sentence goes back to my claim."
+   ],
+   "next": "Next time, you’ll write a second body paragraph with a new reason.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "16.3",
+    "title": "My three reasons"
+   },
+   {
+    "lid": "17.1",
+    "title": "My quote sandwich"
+   },
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-17-3-ww-goal-example.mp3"
  }
 }

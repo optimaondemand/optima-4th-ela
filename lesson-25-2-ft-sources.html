@@ -2056,13 +2056,184 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read the editing checklist.",
-    "Fix two errors in your essay.",
-    "In the box, write the two fixes and why.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 corrections in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam edits his essay",
+   "doc": "Tubman sang to warn guide and comfort people. Strangers heard each song, but they didn’t know it’s meaning.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My ideas stay the same today. I’m only looking for mistakes."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Here’s a list of three things, and it has no commas. Warn, guide, and comfort.",
+     "find": "warn guide and comfort",
+     "text": "warn, guide, and comfort"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Check this one. Say it is, and see if the sentence still works.",
+     "find": "it’s"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They didn’t know it is meaning. That’s wrong! I need its, with no apostrophe.",
+     "find": "it’s meaning",
+     "text": "its meaning"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll write it down. I changed it’s to its, because it’s means it is.",
+     "find": "its meaning.",
+     "text": "\nCorrection 1: I changed it’s to its, because it’s means it is."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your computer might not catch that one, because both are real words. You did.",
+     "find": "its meaning"
+    }
+   ],
+   "end": "Now it’s your turn. Read slowly, one sentence at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which mistake do you make the most?",
+    "opts": [
+     {
+      "t": "Capital letters",
+      "reply": "Touch the first word of every sentence. Then check names."
+     },
+     {
+      "t": "End marks",
+      "reply": "Read it aloud. When you stop, there should be a mark."
+     },
+     {
+      "t": "Commas in a list",
+      "reply": "Look for and. Then count the things before it."
+     },
+     {
+      "t": "Words that sound alike",
+      "reply": "Me too. Stop at each one and ask what it means."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-25-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-25-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees visit clover roses and apple trees. What’s wrong?",
+    "opts": [
+     {
+      "t": "The list needs commas.",
+      "ok": true,
+      "why": "Yes! Clover, roses, and apple trees are three things."
+     },
+     {
+      "t": "It needs a capital letter.",
+      "ok": false,
+      "why": "Look at the first word. Bees already has one."
+     },
+     {
+      "t": "It needs an end mark.",
+      "ok": false,
+      "why": "There’s a period at the end. Look in the middle."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My 2 corrections",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My 2 corrections",
+   "items": [
+    "I read my essay one sentence at a time.",
+    "I fixed 2 mistakes.",
+    "I told what was wrong in each one."
+   ],
+   "next": "Before Lesson 25.4, make a clean final copy of your essay. That’s publishing!",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   },
+   {
+    "lid": "25.1",
+    "title": "My 2 revisions"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-25-2-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "international": "Look at the front, inter-, and then at nation. How many countries are in it?",
+   "submarine": "Look at the front, sub-. Where would you go to find one?",
+   "superpower": "Look at the front, super-. Is this an ordinary kind of power?"
+  },
+  "sort": {
+   "contraband": "The Union army used this word in its camps. Is it a camp word, or a word that describes?",
+   "commissary": "Soldiers went here to get their food. Which group is that?",
+   "rebeldom": "It isn’t a rank or a supply. It’s a nickname. Which group fits better?",
+   "gallant": "Try it in front of a noun: a gallant soldier. What is it doing?"
+  }
+ }
 }
 </script>
 </head>
@@ -2370,7 +2541,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.2.1</span> · <span class="fl-code">ELA.4.R.2.4</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.1</span> · <span class="fl-code">ELA.4.C.1.4</span> · <span class="fl-code">ELA.4.C.2.1</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.C.4.1</span> · <span class="fl-code">ELA.4.C.5.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.1</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2845,21 +3016,19 @@ I know why the caged bird sings!</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#10003; Research Question</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#10003; Gather Notes</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#10003; Organize + Draft</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#10003; Elaborate w/ Facts</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#10003; Revise</span>
-        <span style="background:#2C3E6B;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Edit</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Publish + Present</span>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>find and fix 2 mistakes in your essay</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell what was wrong and how you fixed it. For example: I wrote, the hive was to hot. I changed to to too, because too means more than enough.</p></div>
+        <p class="g4w-arc-k">This week: polish and share your essay</p><ol class="g4w-arc"><li class="done">Revise</li><li class="now">Edit</li><li>Publish</li><li>Present</li></ol>
       </div>
-
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;">
-        <span class="callout-icon">🎯</span>
-        <p style="font-size:14px;"><strong>Today&rsquo;s focus: EDITING.</strong> Editing means fixing <strong>grammar, spelling, and punctuation</strong> &mdash; not changing your ideas. Read your essay slowly, one sentence at a time.</p>
-      </div>
-
+      <h3 class="chapter-section-title g4w-h">Sam edits his essay</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the mistake</h3>
+      <p class="g4w-ww-say">Read the sentence. Then tap what’s wrong.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">The editing checklist</h3>
+      <p class="g4w-ww-say">Check one kind of mistake at a time.</p>
       <div class="key-concept" style="background:#F0F4FF;border-color:#C8D4F0;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#2C3E6B;">📋 Editing Checklist</div>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:6px;">
@@ -2881,13 +3050,16 @@ I know why the caged bird sings!</div>
           </div>
         </div>
       </div>
-
-      <div class="callout callout-info" style="background:#E8EFF8;border-color:#C8D4F0;margin:0 0 10px 0;padding:10px 14px;">
-        <span class="callout-icon">📝</span>
-        <p style="font-size:14px;"><strong>Your turn.</strong> Read your essay slowly. Find and fix at least <strong>TWO errors</strong>. In the box below, write the two corrections you made and explain what was wrong.</p>
-      </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your 2 corrections</h3>
+      <p class="g4w-ww-say">Read your essay slowly. Fix at least 2 mistakes. Then write what was wrong.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Write the two corrections you made. For each one, explain what was wrong and how you fixed it.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Edit your essay" placeholder="Correction 1: I changed ___ to ___ because...&#10;Correction 2: I changed ___ to ___ because..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -2895,7 +3067,7 @@ I know why the caged bird sings!</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -4231,6 +4403,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q3 journal-q4 journal-grammar journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

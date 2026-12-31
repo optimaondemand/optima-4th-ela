@@ -27,7 +27,7 @@
    "label": "Miss Stacy · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/stacy/g4ela-11-3-grammar",
    "label": "Miss Stacy · about today’s grammar"
   },
@@ -229,5 +229,158 @@
   "journal-q1": 24,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Stacy"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 4",
+   "doc": "Diego helped Mateo up. Coach told him to try again. He got lucky.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Scene 4. Mateo doesn’t quit."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at who does something here. Diego does. Coach does. What does Mateo do?",
+     "find": "He got lucky."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then a hand came down in front of his face. Diego. Are you okay? But Mateo gets himself up.",
+     "find": "Diego helped Mateo up.",
+     "text": "Then a hand came down in front of his face. Diego. “Are you okay?” Diego said. Mateo got up."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Coach doesn’t tell him anything. Mateo walks back to the line by himself.",
+     "find": "Coach told him to try again.",
+     "text": "He walked back to the line."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And no luck. When Coach calls penalty kicks, he’s the first one there.",
+     "find": "He got lucky.",
+     "text": "When Coach called penalty kicks, he was the first one there."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Got up, walked back, first in line. I can count three things he did himself.",
+     "find": "he was the first one there"
+    }
+   ],
+   "end": "Now it’s your turn. Give your kid something to do.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your kid do first?",
+    "opts": [
+     {
+      "t": "Get up or walk back",
+      "reply": "Good. Small counts. It’s hard to get up."
+     },
+     {
+      "t": "Say something",
+      "reply": "Nice. Who hears it? What do they do?"
+     },
+     {
+      "t": "Ask for help",
+      "reply": "That counts, because your kid does the asking."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at where Scene 3 stopped. What’s the very next move your kid’s body makes?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-11-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-11-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-11-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-11-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-11-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-11-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-11-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Gretel is the main character. Which sentence shows her acting?",
+    "opts": [
+     {
+      "t": "Gretel pushed the oven door shut with both hands.",
+      "ok": true,
+      "why": "Yes! She does it herself."
+     },
+     {
+      "t": "The witch slipped by accident.",
+      "ok": false,
+      "why": "That’s luck. What does Gretel do?"
+     },
+     {
+      "t": "A hunter came and saved them.",
+      "ok": false,
+      "why": "Then the hunter is the one acting. We want Gretel to."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Three things my kid does",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Three things my kid does",
+   "items": [
+    "Scene 4 is in My Story.",
+    "My kid does three things.",
+    "Someone says one line out loud."
+   ],
+   "next": "Next time, you’ll finish your first draft!",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "11.2",
+    "title": "My kid’s hardest moment"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-11-3-ww-goal-example.mp3"
  }
 }

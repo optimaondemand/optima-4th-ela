@@ -2452,12 +2452,185 @@ body {
   {
    "find": "Writing Connection",
    "steps": [
-    "Think about your theme in real life.",
-    "Write two or three sentences.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what your theme means to you in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes his theme home",
+   "doc": "Helping is important.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My theme this week is helping. This is what I have so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Hoo, that’s short! What does it look like at your house?",
+     "find": "important"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "To me, helping means doing something before anyone asks.",
+     "find": "Helping is important.",
+     "text": "To me, helping means doing something before anyone asks."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I have an example. When my grandpa hurt his knee, I carried in his groceries.",
+     "find": "before anyone asks.",
+     "text": " When my grandpa hurt his knee, I carried in his groceries."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And why it matters. Some people have a hard time asking for help.",
+     "find": "his groceries.",
+     "text": " It matters because some people have a hard time asking for help."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can see you with those grocery bags. That’s real life!",
+     "find": "I carried in his groceries"
+    }
+   ],
+   "end": "Now it’s your turn. Think about your own life.",
+   "ask": {
+    "who": "writer",
+    "q": "Where do you see your theme?",
+    "opts": [
+     {
+      "t": "At home",
+      "reply": "Good. Who does it? Tell one thing they did."
+     },
+     {
+      "t": "With my friends",
+      "reply": "Nice. Tell about one day it happened."
+     },
+     {
+      "t": "In me",
+      "reply": "That’s brave. Tell about a time you did it, or wish you had."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Say your theme out loud. Who’s the first person you think of?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-31-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-31-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-31-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-31-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Theme: sharing. Which sentence is about real life?",
+    "opts": [
+     {
+      "t": "Sharing means giving my brother the bigger half.",
+      "ok": true,
+      "why": "Yes! That could happen at anybody’s table."
+     },
+     {
+      "t": "Sharing is a theme in a lot of books.",
+      "ok": false,
+      "why": "That’s still about books. Where do you see it?"
+     },
+     {
+      "t": "Sharing is good.",
+      "ok": false,
+      "why": "I agree, but what does it look like?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My theme in real life",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme in real life",
+   "items": [
+    "I named my theme.",
+    "I gave an example from real life.",
+    "I told why it matters to me."
+   ],
+   "next": "In Lesson 31.4, you’ll put your theme into one strong sentence.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "29.4",
+    "title": "My theme paragraph"
+   },
+   {
+    "lid": "30.4",
+    "title": "My final response"
+   }
+  ],
+  "carryTitle": "Themes you already wrote about",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-31-1-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "struct": "Think of a construction crew. What do they do all day?",
+   "rupt": "Think of a volcano erupting. What happens to the top of the mountain?",
+   "port": "Think of a porter at a train station. What does he do with your bags?",
+   "scrib/script": "Think of a scribe with a pen. What is he doing?",
+   "domin": "Think of a team that dominates the game. Who’s in charge?",
+   "voc/vok": "Think of a vocal singer. What does she use?",
+   "solemnly": "Think of how people talk at a funeral or when they make a promise. Are they joking?",
+   "allegiance": "You pledge it to the flag. What are you promising?",
+   "indignant": "Think of Anne when Mrs. Lynde made fun of her hair. How did she feel?",
+   "conductor": "Harriet Tubman was one on the Underground Railroad. What did she do for people?"
+  }
+ }
 }
 </script>
 </head>
@@ -2898,7 +3071,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.1</span> · <span class="fl-code">ELA.4.C.1.4</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.1</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.4.V.1.3</span></div>
     </div>
     <div class="standards-group">
@@ -3361,13 +3534,34 @@ return all.length?all[all.length-1]:null;}
   <div class="activity bl-gold" data-std="ELA.4.C.1.4" data-std-id="31.1-12">
     <div class="activity-head"><div class="activity-num" style="background:#F9A825;">B</div><div><div class="activity-title">✍️ Part B: Writing Connection</div><div class="activity-sub">Connect your theme to real life.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>tell what your theme means in your own life</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Use something that could really happen. For example, my theme is patience. In a story, it’s a tortoise who keeps walking. In real life, it’s waiting your turn when you really want to go first.</p></div>
+        <p class="g4w-arc-k">This week: compare your books</p><ol class="g4w-arc"><li class="now">Theme in real life</li><li>Two characters</li><li>Comparison paragraph</li><li>Final sentence</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam takes his theme home</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find real life</h3>
+      <p class="g4w-ww-say">Tap the sentence that takes the theme out of the story.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Think first</h3>
+      <p class="g4w-ww-say">Read this and think about it. You don’t write yet.</p>
       <div class="callout callout-think">
         <span class="callout-icon">💭</span>
         <p>You&rsquo;ve been reading about characters who show courage, loyalty, growth, and leadership. Now step outside the books. Think about what your chosen theme means in YOUR life.</p>
       </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write about your theme</h3>
+      <p class="g4w-ww-say">Use the theme you chose today. Then write 2 or 3 sentences.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="q-block"><div class="q-text"><span class="q-num">B</span>In <strong>2&ndash;3 sentences</strong>, explain what your chosen theme means to YOU &mdash; not just what it means in a book, but what it means in real life. Why does this theme matter?</div><div class="q-hint">Write 2&ndash;3 sentences connecting your theme to real life.</div></div>
       <div class="textbox-prompt">Explain what your theme means in real life, not just in a novel. Why does it matter to you?</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing: Theme in Real Life" placeholder="The theme of [courage/loyalty/etc.] matters because... In real life, this looks like... I think this theme is important because..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
   
@@ -3375,7 +3569,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3596,7 +3790,7 @@ function spotterClick(word,sentenceId){
   var result=document.getElementById(sentenceId+'-result');
   if(word.getAttribute('data-correct')==='true'){
     word.classList.add('correct-reveal');
-    if(result){result.textContent='✅ That\'s it! "'+word.textContent.replace(/[,!.]/g,'').trim()+'" is correct.';result.className='spotter-result show win';}
+    if(result){result.textContent='✅ That\'s it! "'+(/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim())+'" is correct.';result.className='spotter-result show win';}
     sentence.setAttribute('data-done','true');
     _spotterCount++; if(_spotterCount>=5) window._spotterDone=true;
   } else {
@@ -4432,6 +4626,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-swyk journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

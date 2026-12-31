@@ -271,9 +271,11 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Read Aslan’s words in the box.",
-    "Write three or four sentences about what he means.",
-    "Say what we can know, even if we can’t know what would have happened."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what you think Aslan means in the box.",
+    "Tap the three check lines."
    ]
   }
  ],
@@ -281,5 +283,158 @@
   "src": "plates/pc-ch10.jpg",
   "alt": "A girl in a white dress walks beside a great lion at the edge of a dark wood.",
   "credit": "Una and the Lion, Briton Rivière, 1880. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam explains a line",
+   "doc": "Anne says, “Kindred spirits are not so scarce as I used to think.” I agree with her.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Anne says this in Chapter 19 of Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You agree, but with what? Pretend I’ve never read the book.",
+     "find": "I agree with her."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Kindred spirits are people who understand you. Scarce means hard to find.",
+     "find": "I agree with her.",
+     "text": "I think she means that people who understand you aren’t as hard to find as they seem."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then I’ll tell what made her say it. She has just made friends with Miss Barry, who was angry with her at first.",
+     "find": "as they seem.",
+     "text": " She has just made friends with Miss Barry, who was angry with her at first."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And what I can learn from it. You can’t tell who will be your friend until you talk.",
+     "find": "at first.",
+     "text": " So you can’t always tell who will be your friend until you talk to them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those are your words, not Anne’s. That’s how I know you understand her.",
+     "find": "people who understand you"
+    }
+   ],
+   "end": "Now it’s your turn. Read Aslan’s words out loud first.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you figure out what he means?",
+    "opts": [
+     {
+      "t": "Say it in easier words",
+      "reply": "Good. Change one hard part at a time."
+     },
+     {
+      "t": "Look at what just happened",
+      "reply": "Smart. What did Lucy ask him right before that?"
+     },
+     {
+      "t": "Think of my own life",
+      "reply": "Nice. Have you ever wondered what if? Start there."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it two times. Then finish this: He’s telling Lucy that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-29-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-29-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-29-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-29-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-29-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-29-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-29-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "“Don’t count your chickens before they hatch.” Which sentence explains it?",
+    "opts": [
+     {
+      "t": "Don’t be sure of something until it really happens.",
+      "ok": true,
+      "why": "Yes! It tells what the saying means, and it doesn’t need chickens."
+     },
+     {
+      "t": "You shouldn’t count chickens before they hatch.",
+      "ok": false,
+      "why": "That’s the same saying again. What does it mean for people?"
+     },
+     {
+      "t": "Chickens hatch from eggs.",
+      "ok": false,
+      "why": "That’s true, but the saying isn’t really about chickens."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What Aslan means",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What Aslan means",
+   "items": [
+    "I used my own words.",
+    "I told why we can’t know what would have happened.",
+    "I told what we can know."
+   ],
+   "next": "In Lesson 29.4, you’ll write a paragraph about the theme.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-29-1-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "precipice": "Don’t get too close! Look for the meaning about a place where you could fall.",
+   "bivouac": "The army stops for the night, and nobody brought a tent. What do they make?",
+   "luminous": "Look at the first part, lumin. It’s in illuminate, too. That’s about light.",
+   "sentient": "A rock isn’t. A talking badger is. What can he do that a rock can’t?"
+  }
  }
 }

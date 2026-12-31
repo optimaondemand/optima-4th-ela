@@ -36,7 +36,11 @@
    "solemn": "Solemn is about how serious a moment is, with no joking in it. Look for the meaning about being serious.",
    "resolute": "Resolute has resolve inside it, the feeling of having made up your mind. Look for the meaning about being firm.",
    "enraptured": "Enraptured has rapt inside it, carried away. Look for the meaning about great joy.",
-   "vindictive": "Vindictive is about wanting to pay somebody back. Look for the meaning about revenge."
+   "vindictive": "Vindictive is about wanting to pay somebody back. Look for the meaning about revenge.",
+   "over-": "When you oversleep, you sleep too much. Look for the meaning with oversleep in it.",
+   "sub-": "This one is close to under-, so check the words in the parentheses. Which ones start with sub-?",
+   "under-": "This one is close to sub-, so check the words in the parentheses. Which ones start with under-?",
+   "-ground": "It’s what you stand on. Look for the meaning about the earth."
   }
  },
  "writingFocus": "Conflict",
@@ -89,7 +93,7 @@
    "label": "Diana · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/diana/g4ela-9-2-grammar",
    "label": "Diana · about today’s grammar"
   },
@@ -193,5 +197,151 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam sorts his walls",
+   "doc": "Main wall: Mateo is scared of looking silly.\nSmaller wall: Mateo is nervous.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I need two walls. This is what I have."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those sound like the same wall twice. Could the small one be a rule or a person?",
+     "find": "Mateo is nervous."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A rule! Tryouts are one day only. Coach doesn’t give second chances.",
+     "find": "Mateo is nervous.",
+     "text": "Tryouts are one day only, and Coach doesn’t give second chances."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll say what kind each one is. The main wall is a fear, and the smaller wall is a rule.",
+     "find": "second chances.",
+     "text": "\nMy main wall is a fear, and my smaller wall is a rule."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh dear. Now if he walks away, that’s the end of it for a whole year.",
+     "find": "one day only"
+    }
+   ],
+   "end": "Now it’s your turn. Pick your main wall first.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind is your main wall?",
+    "opts": [
+     {
+      "t": "A person",
+      "reply": "Check it. Is it really the person, or is your kid afraid of something?"
+     },
+     {
+      "t": "A rule",
+      "reply": "Good. Then try a fear for your smaller wall."
+     },
+     {
+      "t": "A fear",
+      "reply": "Same as mine. Then try a rule or a person for the smaller one."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at what you wrote last time. Did a person stop your kid, or did your kid stop?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-2-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack wants to climb the beanstalk, but his mother won’t let him. What kind of wall is his mother?",
+    "opts": [
+     {
+      "t": "A person",
+      "ok": true,
+      "why": "Yes! She’s someone who tries to stop him."
+     },
+     {
+      "t": "A fear",
+      "ok": false,
+      "why": "A fear would be inside Jack. This one is standing in the kitchen."
+     },
+     {
+      "t": "It isn’t a wall",
+      "ok": false,
+      "why": "It is, because it gets in the way of what he wants."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My two walls",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My two walls",
+   "items": [
+    "I named my main wall and its kind.",
+    "I named a smaller wall.",
+    "My two walls are different kinds."
+   ],
+   "next": "Next time, you’ll map your whole story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "9.1",
+    "title": "My kid’s want and wall"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-2-ww-goal-example.mp3"
  }
 }

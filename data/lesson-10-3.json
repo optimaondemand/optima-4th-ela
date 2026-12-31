@@ -242,5 +242,151 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Miss Barry",
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 2",
+   "doc": "At the field, twenty boys were kicking balls around. Mateo stopped at the edge of the grass. He was nervous.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the first thing that gets in Mateo’s way. Everybody looks better than he does."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nervous. A dull word, and it tells me nothing. What is the boy thinking?",
+     "find": "He was nervous."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, Diego sees him. You came, he says.",
+     "find": "He was nervous.",
+     "text": "Diego jogged over. “You came,” he said. Mateo nodded."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now the inside part. Don’t throw up. Don’t throw up. Don’t throw up.",
+     "find": "Mateo nodded.",
+     "text": " Inside, he thought: Don’t throw up. Don’t throw up. Don’t throw up."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Not elegant. But it’s true, and I’d sooner have true.",
+     "find": "Don’t throw up."
+    }
+   ],
+   "end": "Now it’s your turn. Let your kid try, and make it harder.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your kid think?",
+    "opts": [
+     {
+      "t": "One short thing, over and over",
+      "reply": "That’s what Mateo does. Use only a few words."
+     },
+     {
+      "t": "A question",
+      "reply": "Good. Make it one your kid would never ask out loud."
+     },
+     {
+      "t": "A wish",
+      "reply": "Nice. Start with please, or I wish."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your kid’s fear. Turn it into words inside your kid’s head."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-10-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-10-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-10-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-10-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-10-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-10-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-10-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-10-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-10-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-10-3-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-10-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a thought inside the character’s head?",
+    "opts": [
+     {
+      "t": "Please let the bridge hold, thought the smallest goat.",
+      "ok": true,
+      "why": "Yes! Only the goat knows it."
+     },
+     {
+      "t": "“Who’s on my bridge?” roared the troll.",
+      "ok": false,
+      "why": "He roared it, so everybody heard."
+     },
+     {
+      "t": "The goat walked across the bridge.",
+      "ok": false,
+      "why": "That’s what he did. What was he thinking?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What my kid thinks in Scene 2",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What my kid thinks in Scene 2",
+   "items": [
+    "Scene 2 is in My Story.",
+    "I copied the line my kid thinks.",
+    "I told what that line shows a reader."
+   ],
+   "next": "Next time, you’ll read your story from the top.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "8.2",
+    "title": "My kid’s secret thoughts"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-10-3-ww-goal-example.mp3"
  }
 }

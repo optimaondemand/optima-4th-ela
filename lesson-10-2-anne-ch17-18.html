@@ -2267,7 +2267,11 @@ body {
    "cordial": "Cordial has cor inside it, the Latin word for heart. Look for the meaning about being warm-hearted.",
    "relent": "Relent is what a hard person does when they finally soften. Look for the meaning about changing your mind.",
    "incapable": "Incapable starts with the “not” chunk and has capable inside it. Look for the meaning about not being able.",
-   "inexorable": "Inexorable also starts with the “not” chunk, and the rest means “able to be begged.” Look for the meaning about refusing to give in."
+   "inexorable": "Inexorable also starts with the “not” chunk, and the rest means “able to be begged.” Look for the meaning about refusing to give in.",
+   "il-": "All four of these mean not. Check the words in the parentheses. Which ones start with il-?",
+   "ir-": "All four of these mean not. Check the words in the parentheses. Which ones start with ir-?",
+   "im-": "All four of these mean not. Check the words in the parentheses. Which ones start with im-?",
+   "in-": "All four of these mean not. Check the words in the parentheses. Which ones start with in-?"
   }
  },
  "notes": {
@@ -2324,6 +2328,160 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 1",
+   "doc": "“You’re going to be late!” Mom shouted up the stairs. Mateo froze with one cleat on.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first sentence, and one more. Now I need the rest of Scene 1."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know where he is. I don’t know yet what he’s late for.",
+     "find": "You’re going to be late!"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Today was tryouts. He had wanted to make the team since he was seven.",
+     "find": "one cleat on.",
+     "text": " Today was tryouts. He had wanted to make the team since he was seven."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the want. Then why is he standing there with one shoe on?",
+     "find": "froze"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because he wants to skip it, too. That’s my hint.",
+     "find": "since he was seven.",
+     "text": " He had also wanted, every single day since, to skip it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One line, and you didn’t explain it. I wouldn’t either.",
+     "find": "to skip it"
+    }
+   ],
+   "end": "Now it’s your turn. Put your first sentence at the top.",
+   "ask": {
+    "who": "writer",
+    "q": "What comes after your first sentence?",
+    "opts": [
+     {
+      "t": "Where my kid is",
+      "reply": "Good. One detail is enough, like stairs or a bus seat."
+     },
+     {
+      "t": "What my kid wants",
+      "reply": "Look at your character card. Put the want in one sentence."
+     },
+     {
+      "t": "A hint of the wall",
+      "reply": "Nice. Save it for the end of the scene."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your first sentence out loud. What would you ask next? Answer that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-10-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-10-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Red Riding Hood sets off for Grandmother’s house. Which sentence hints at trouble?",
+    "opts": [
+     {
+      "t": "Behind her, a branch snapped.",
+      "ok": true,
+      "why": "Yes! Something’s there, and we don’t know what."
+     },
+     {
+      "t": "A wolf is planning to trick her and eat her.",
+      "ok": false,
+      "why": "That gives the whole thing away. A hint is smaller."
+     },
+     {
+      "t": "She carried a basket of cakes.",
+      "ok": false,
+      "why": "That’s a good detail, but there’s no trouble in it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What Scene 1 does",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What Scene 1 does",
+   "items": [
+    "Scene 1 is in My Story.",
+    "I told which kind of first sentence I used.",
+    "I told what my kid wants."
+   ],
+   "next": "Next time, something will get in your kid’s way.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My two first sentences"
+   },
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-10-2-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2582,7 +2740,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2994,7 +3152,7 @@ And yet don’t look too good, nor talk too wise—</div>
   
   <div class="callout callout-info" style="margin-bottom:20px;">
     <span class="callout-icon">📬</span>
-    <p><strong>This is the part you submit.</strong> Type your answers below — including your three RWM responses from the Reading tab. When you're done, copy or download your work at the bottom.</p>
+    <p><strong>This is the part you submit.</strong> Type your answers below. When you're done, copy or download your work at the bottom.</p>
   </div>
 
   <!-- Part A: Chapter Thinking -->
@@ -3033,58 +3191,43 @@ And yet don’t look too good, nor talk too wise—</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Today Scene 1 goes into My Story. Four to six sentences: your lead from the last lesson, then where your kid is, then what they want. Don’t explain the problem yet. Just make us want the same thing your kid wants.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 18: Minnie May is sick, the grown-ups are gone, and Anne knows what to do. Montgomery puts us in the room in two sentences and then lets Anne want something.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam’s Scene 1, written today:</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;">“You’re going to be late!” Mom shouted up the stairs. Mateo froze with one cleat on. Today was tryouts. He had wanted to make the team since he was seven. He had also wanted, every single day since, to skip it.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Five sentences. The lead. Where he is (the stairs, the cleat). What he wants (the team). And one sentence that hints at the wall (he also wants to skip it) without naming it. That’s all Scene 1 has to do.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Scene 1 recipe</div>
-        <p style="font-size:15px;">Lead → where and when → what your kid wants → one hint of the problem in the way (the wall).</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">Sam’s: Mom shouting · his room, morning · make the team · wants to skip it</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Lead: ____ · Where/when: ____ · Want: ____ · Hint of the wall: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">[Your lead].</li>
-<li style="margin-bottom:4px;">[Kid] was in ___, and it was ___.</li>
-<li style="margin-bottom:4px;">More than anything, [kid] wanted ___.</li>
-<li style="margin-bottom:4px;">But part of [kid] wanted to ___.</li>
-        </ul>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write Scene 1 of your story</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell where your kid is and what your kid wants, and give one hint of trouble. For example: June stood at the gate with a carrot. She wanted to ride the gray horse. The gray horse was looking at her hat.</p></div>
+        <p class="g4w-arc-k">This week: start writing your story</p><ol class="g4w-arc"><li class="done">First sentence</li><li class="now">Scene 1</li><li>Scene 2</li><li>Read and count</li></ol>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Sam writes Scene 1</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the hint</h3>
+      <p class="g4w-ww-say">A hint shows trouble but doesn’t explain it. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Write Scene 1 in My Story</h3>
+      <p class="g4w-ww-say">Write 4 to 6 sentences under your list of scenes.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 10, Day 2.</strong> Today: add Scene 1 (4–6 sentences) under your scene list. This box saves on this computer, in this browser. If you switch computers, keep a copy somewhere else too.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: tell about Scene 1</h3>
+      <p class="g4w-ww-say">Write Scene 1 in My Story first. Then answer here.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">After Scene 1 is in My Story, write here: which lead did you use, and what does your kid want? One or two sentences.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="I used a ___ lead. My kid wants ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">[Your lead].</li>
+<li style="margin-bottom:4px;">[Kid] was in ___, and it was ___.</li>
+<li style="margin-bottom:4px;">More than anything, [kid] wanted ___.</li>
+<li style="margin-bottom:4px;">But part of [kid] wanted to ___.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3092,7 +3235,7 @@ And yet don’t look too good, nor talk too wise—</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3452,7 +3595,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4430,6 +4573,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-grammar journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

@@ -278,11 +278,182 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read the editing checklist.",
-    "Fix two errors in your essay.",
-    "In the box, write the two fixes and why.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your 2 corrections in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam edits his essay",
+   "doc": "Tubman sang to warn guide and comfort people. Strangers heard each song, but they didn’t know it’s meaning.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My ideas stay the same today. I’m only looking for mistakes."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Here’s a list of three things, and it has no commas. Warn, guide, and comfort.",
+     "find": "warn guide and comfort",
+     "text": "warn, guide, and comfort"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Check this one. Say it is, and see if the sentence still works.",
+     "find": "it’s"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They didn’t know it is meaning. That’s wrong! I need its, with no apostrophe.",
+     "find": "it’s meaning",
+     "text": "its meaning"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll write it down. I changed it’s to its, because it’s means it is.",
+     "find": "its meaning.",
+     "text": "\nCorrection 1: I changed it’s to its, because it’s means it is."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your computer might not catch that one, because both are real words. You did.",
+     "find": "its meaning"
+    }
+   ],
+   "end": "Now it’s your turn. Read slowly, one sentence at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which mistake do you make the most?",
+    "opts": [
+     {
+      "t": "Capital letters",
+      "reply": "Touch the first word of every sentence. Then check names."
+     },
+     {
+      "t": "End marks",
+      "reply": "Read it aloud. When you stop, there should be a mark."
+     },
+     {
+      "t": "Commas in a list",
+      "reply": "Look for and. Then count the things before it."
+     },
+     {
+      "t": "Words that sound alike",
+      "reply": "Me too. Stop at each one and ask what it means."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-25-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-25-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-25-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-25-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees visit clover roses and apple trees. What’s wrong?",
+    "opts": [
+     {
+      "t": "The list needs commas.",
+      "ok": true,
+      "why": "Yes! Clover, roses, and apple trees are three things."
+     },
+     {
+      "t": "It needs a capital letter.",
+      "ok": false,
+      "why": "Look at the first word. Bees already has one."
+     },
+     {
+      "t": "It needs an end mark.",
+      "ok": false,
+      "why": "There’s a period at the end. Look in the middle."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My 2 corrections",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My 2 corrections",
+   "items": [
+    "I read my essay one sentence at a time.",
+    "I fixed 2 mistakes.",
+    "I told what was wrong in each one."
+   ],
+   "next": "Before Lesson 25.4, make a clean final copy of your essay. That’s publishing!",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "24.4",
+    "title": "My conclusion"
+   },
+   {
+    "lid": "25.1",
+    "title": "My 2 revisions"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-25-2-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "international": "Look at the front, inter-, and then at nation. How many countries are in it?",
+   "submarine": "Look at the front, sub-. Where would you go to find one?",
+   "superpower": "Look at the front, super-. Is this an ordinary kind of power?"
+  },
+  "sort": {
+   "contraband": "The Union army used this word in its camps. Is it a camp word, or a word that describes?",
+   "commissary": "Soldiers went here to get their food. Which group is that?",
+   "rebeldom": "It isn’t a rank or a supply. It’s a nickname. Which group fits better?",
+   "gallant": "Try it in front of a noun: a gallant soldier. What is it doing?"
+  }
+ }
 }

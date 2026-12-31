@@ -294,11 +294,168 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your quote sandwich.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Build your quote sandwich in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam adds a quote",
+   "doc": "Tubman used songs as signals. She promised the runaways she would sing if it was safe.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from body paragraph two. I want to add a quote from the book."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re telling me what she said. Can you let me hear it?",
+     "find": "She promised the runaways she would sing if it was safe."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Before she went to check the road, she told the runaways, if the coast is clear, I’ll sing.",
+     "find": "She promised the runaways she would sing if it was safe.",
+     "text": "Before she went to check the road, she told the runaways, “If the coast is clear, I’ll sing” (Sterling, p. 97)."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then I explain it. A song was safer than a shout. Anyone could hear it, but only her group knew what it meant.",
+     "find": "(Sterling, p. 97).",
+     "text": " A song was safer than a shout. Anyone could hear it, but only her group knew what it meant."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You didn’t stop at the quote. You told me why it matters.",
+     "find": "only her group knew what it meant"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one short quote and build your sandwich.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you choose your quote?",
+    "opts": [
+     {
+      "t": "Find a short one",
+      "reply": "Good. A few strong words are enough."
+     },
+     {
+      "t": "Find someone’s own words",
+      "reply": "Nice. Look for quotation marks in your source."
+     },
+     {
+      "t": "Find one that fits my paragraph",
+      "reply": "Smart. It should help prove your topic sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your notes. Which fact made you want to read it twice? Go find those words."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-23-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-23-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-23-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-23-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-23-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-23-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-23-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-23-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-23-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-23-3-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-23-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The beekeeper said, “A quiet hive is a happy hive.” Which sentence explains the quote?",
+    "opts": [
+     {
+      "t": "He means that calm bees don’t feel like they’re in danger.",
+      "ok": true,
+      "why": "Yes! It tells what the quote means."
+     },
+     {
+      "t": "The beekeeper said that.",
+      "ok": false,
+      "why": "That tells who said it. What does it mean?"
+     },
+     {
+      "t": "Bees make honey.",
+      "ok": false,
+      "why": "That’s true, but it has nothing to do with a quiet hive."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My quote sandwich",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My quote sandwich",
+   "items": [
+    "I set up my quote.",
+    "I copied it exactly and named the source.",
+    "I explained what it means."
+   ],
+   "next": "Next time, you’ll put everything into one strong paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   },
+   {
+    "lid": "21.3",
+    "title": "My third-source notes"
+   },
+   {
+    "lid": "22.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "23.1",
+    "title": "My new facts"
+   }
+  ],
+  "carryTitle": "Your notes and your essay",
+  "exampleClip": "assets/audio/guide/ww/g4ela-23-3-ww-goal-example.mp3"
+ }
 }

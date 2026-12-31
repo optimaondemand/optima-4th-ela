@@ -77,7 +77,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Chapter 5 ended with Master’s death, and with Harriet saying it out loud to John, one slow word at a time: I’m going to run away. He told her she’d never make it. In my research notes, Chapter 6 gets a whole page of its own. Today’s question: what does it take to step off the plantation, alone, toward a North you’ve never seen?",
   "guide2": "Freedom Watch: the moment of decision. On my tours, people asked me when Harriet made up her mind. I used to say it was one big moment. Now that I’ve read more, I’m not so sure. In this chapter, watch for every time she has a reason to stop, and what she does instead. The road she knows isn’t safe. The road north is a mystery. Which is scarier?",
-  "read": "Before you open Chapter 6, get your sequence notes ready. This chapter moves fast, and the order matters. Watch the Quaker lady, and how carefully Harriet speaks to her. Listen for the words thee and thy; that’s how Quakers talked. Keep an eye on what Harriet carries, and on one thing she gives away. Listen for a song, too. Sterling prints every word of it."
+  "read": "Before you open Chapter 6, get your sequence notes ready. This chapter moves fast, and the order matters. Watch the Quaker lady, and how carefully Harriet speaks to her. Listen for the words thee and thy; that’s how Quakers talked. Keep an eye on what Harriet carries, and on one thing she gives away. Listen for a song, too. Sterling prints every word of it.",
+  "grammar": "My brother is taller than I am. That compares two people. He’s also the tallest in our family, and that compares everybody. So when you find a comparing word, count. Is it two, or a whole group? Watch for a small helper word in front, too."
  },
  "media": {
   "welcome": {
@@ -106,6 +107,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "grammar": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-21-2-grammar",
+   "label": "Marcus · count who’s in it"
   }
  },
  "wordgame": {
@@ -262,10 +268,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Take notes from your website source.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Take 5 or more notes in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -305,5 +313,164 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam takes website notes",
+   "doc": "Cool article. Said lots about her songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read a page from the National Park Service. Here’s my note."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Lots of what? Read it again. Then look away and tell me one fact.",
+     "find": "Said lots"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. She made about 13 trips and led about 70 people to freedom.",
+     "find": "Cool article. Said lots about her songs.",
+     "text": "National Park Service\n• about 13 trips, about 70 people"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Two of her songs were Go Down, Moses and Bound for the Promised Land.",
+     "find": "about 70 people",
+     "text": "\n• sang “Go Down, Moses” and “Bound for the Promised Land”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "This one’s great for my question. She changed how fast she sang to show if it was safe.",
+     "find": "Promised Land”",
+     "text": "\n• changed how fast she sang to show if it was safe"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put the name of the site first. So anybody can check your facts.",
+     "find": "National Park Service"
+    }
+   ],
+   "end": "Now it’s your turn. Take notes from your website.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you write down first?",
+    "opts": [
+     {
+      "t": "The name of the website",
+      "reply": "Good. Do that before you read, so you don’t forget."
+     },
+     {
+      "t": "A fact",
+      "reply": "Okay. Then add the name of the site right away."
+     },
+     {
+      "t": "A whole sentence I like",
+      "reply": "Careful. If you copy it, you need quotation marks. Try your own words first."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with the name of the site. Then find one fact that fits your question."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-21-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-21-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-21-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-21-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-21-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-21-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-21-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The site says: Queen honeybees, which are larger than the other bees, lay all of the eggs. Which note is best?",
+    "opts": [
+     {
+      "t": "Bee site: the queen is the biggest bee and lays every egg",
+      "ok": true,
+      "why": "Yes! It keeps the facts, and the words are new."
+     },
+     {
+      "t": "Queen honeybees, which are larger than the other bees, lay all of the eggs",
+      "ok": false,
+      "why": "That copies the sentence word for word."
+     },
+     {
+      "t": "Queens are cool",
+      "ok": false,
+      "why": "That’s short, but the facts are gone."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My website notes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My website notes",
+   "items": [
+    "I named the website.",
+    "I wrote at least 5 notes.",
+    "I used my own words."
+   ],
+   "next": "Next time, you’ll use a third source.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   },
+   {
+    "lid": "20.4",
+    "title": "My source plan"
+   },
+   {
+    "lid": "21.1",
+    "title": "My book notes"
+   }
+  ],
+  "carryTitle": "Your research so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-21-2-ww-goal-example.mp3"
  }
 }

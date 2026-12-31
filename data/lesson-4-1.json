@@ -1,0 +1,452 @@
+{
+ "connector": "My grandpa has a whole wall of books, and I’m the only one who climbs up to get them. So when the rats find a room with books all the way to the ceiling, I knew just how they felt. Nobody makes them read. They do it anyway, all winter long. Watch what comes out of all that reading.",
+ "writingFocus": "Add Craft",
+ "dol": {
+  "a": {
+   "raw": "welcome to the main hall said justin",
+   "fixed": "<strong>“Welcome</strong> to the <strong>Main Hall,”</strong> said <strong>Justin.</strong>",
+   "why": "Quotation marks go around the words he says. Welcome needs a capital W. Main Hall is the name of a place, so it needs two capitals, and a comma goes inside the last quotation mark. Justin needs a capital, and a period ends the sentence."
+  },
+  "b": {
+   "raw": "that is mr fitzgibbon said justin",
+   "fixed": "<strong>“That</strong> is <strong>Mr. Fitzgibbon,”</strong> said <strong>Justin.</strong>",
+   "why": "Quotation marks go around the words he says. That needs a capital T. Mr. Fitzgibbon needs two capitals and a period after Mr., and a comma goes inside the last quotation mark. Justin needs a capital, and a period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell which thing they find matters most, and why.",
+  "journal-q2": "… and tell how they keep the caretaker from finding out.",
+  "journal-q3": "… and tell what Justin says about ants and bees."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 24
+ },
+ "hints": {
+  "fill1": {
+   "h1": "This person gives you a lot of help. Which ending means full of?",
+   "why": "-ful means full of: help + ful."
+  },
+  "fill2": {
+   "h1": "This person isn’t afraid of anything. Which ending means without?",
+   "why": "-less means without: fear + less."
+  },
+  "fill3": {
+   "h1": "It’s the name for being kind. Try each ending out loud with kind.",
+   "why": "-ness means the state of being: kind + ness."
+  },
+  "fill4": {
+   "h1": "It tells how you do something. Try each ending out loud with quiet.",
+   "why": "-ly means in this way: quiet + ly."
+  }
+ },
+ "miss": {
+  "match": {
+   "permanently": "A permanent marker doesn’t wash off. Look for the meaning about lasting.",
+   "electrocuted": "Look at the first part of the word: electr-. Which meaning has electricity in it?",
+   "assorted": "A box of assorted crayons has lots of colors in it. Look for the meaning about different kinds.",
+   "indignantly": "Think of Rosa and her drawing. How did she feel when she said it?"
+  },
+  "sort": {
+   "Mrs. Frisby climbed onto Jeremy’s back": "Ask who or what. Then ask what they did. This one tells you both.",
+   "The rats hauled the grain": "Ask who or what. Then ask what they did. This one tells you both.",
+   "Jeremy flew to the owl’s tree": "Ask who or what. Then ask what they did. This one tells you both.",
+   "Running toward the rosebush": "Who is running? It doesn’t say.",
+   "Under the farmer’s plow": "This tells where. Who is there, and what happened?",
+   "After the owl finally spoke": "After he spoke, what happened? It stops before it tells you.",
+   "planted": "Clap it: plant·ed. How many beats do you hear?",
+   "needed": "Clap it: need·ed. How many beats do you hear?",
+   "waited": "Clap it: wait·ed. How many beats do you hear?",
+   "walked": "Clap it. It’s just one beat, and it ends with the sound of t.",
+   "moved": "Clap it. It’s just one beat, and it ends with the sound of d.",
+   "rushed": "Clap it. It’s just one beat, and it ends with the sound of t."
+  }
+ },
+ "copia": {
+  "seed": "The rats <b data-verb>read</b> books in the study.",
+  "eg": [
+   "All winter long, the rats read books in the study.",
+   "The rats <i>gobbled up</i> books in the study.",
+   "The rats read thick, dusty books in the study."
+  ]
+ },
+ "wordgame": {
+  "type": "valley",
+  "strand": "Morphology",
+  "voice": "Tap an ending, then the word it finishes. Or drag the ending onto the word. Say the whole word out loud to check it.",
+  "kicker": "The Rats’ Workshop",
+  "h": "Build the plow",
+  "meanings": {
+   "ful": "full of",
+   "less": "without",
+   "ness": "the state of being",
+   "ly": "in this way"
+  },
+  "why": {
+   "icon": "🔧",
+   "q": "Why a plow?",
+   "t": "In Chapter 20, Justin shows Mrs. Frisby a plow that rats can pull. They built it one part at a time. You can build a word that way, too: start with a base word, and add an ending. Each right word adds one part to the plow."
+  },
+  "winDay": "The plow is finished, and it’s just the right size for a team of rats. In Lesson 4.3, you’ll take it to Thorn Valley and plant a field."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "What do they want?",
+   "intro": "As you read, collect clues about what the rats want.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "What they do",
+     "hint": "What do they choose to spend their time on?",
+     "rows": 3
+    },
+    {
+     "label": "What it costs them",
+     "hint": "What do they give up, or work hard for?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "What I think the rats want most, and why:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q2",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "A motivation is what a character wants and the reason behind it. To find it, look at what they choose to do and what they give up for it.",
+  "vocab": [
+   [
+    "permanently",
+    "In a way that lasts a long time or forever."
+   ],
+   [
+    "electrocuted",
+    "Killed or badly hurt by an electric shock."
+   ],
+   [
+    "assorted",
+    "Of many different kinds mixed together."
+   ],
+   [
+    "indignantly",
+    "In an angry, offended way, because something seems unfair."
+   ]
+  ],
+  "wordParts": "A suffix goes at the end of a word. -ful means full of, -less means without, -ness means the state of being, and -ly means in this way: hopeful, hopeless, kindness, quietly.",
+  "grammar": "A complete sentence has a subject (who or what) and a predicate (what they do), and it finishes its thought. A fragment is missing one of those, so it leaves you waiting: Running toward the rosebush.",
+  "spelling": "The ending -ed has three sounds. After a t or a d, it adds a beat: plant·ed, need·ed. After other sounds, it sounds like t (walked) or d (moved) and adds no beat. The spelling is always -ed."
+ },
+ "virtue": {
+  "kind": "line",
+  "title": "Nobody makes them",
+  "intro": "Self-governance means choosing the harder right thing, even when nobody is making you do it. At the Boniface Estate, the rats have a warm house and enough food for a year. Nobody tells them what to do. They could sleep all winter. They stay up late reading and practicing their writing.",
+  "line": "Write one sentence: Why do the rats work so hard when nobody makes them?",
+  "placeholder": "The rats work hard because…",
+  "kicker": "Self-Governance Watch · after you read",
+  "icon": "🐭",
+  "name": "self-governance"
+ },
+ "plate": {
+  "src": "plates/frisby-4-1.jpg",
+  "alt": "A big country house stands behind trees, across a wide lawn and a lake.",
+  "credit": "Wivenhoe Park, Essex, John Constable, 1816. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-1-welcome",
+   "label": "June’s welcome"
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/june/g4ela-4-1-morphology",
+   "label": "June · the ending changes everything"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-4-1-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. The rats are out, and now they need a place to live. They find a big empty house, and they stay all winter. Then Justin shows Mrs. Frisby a room I’d love to see. Listen to how the rats talk. It tells you who they are.",
+  "morphology": "Dad says to be careful with the pasture gate. My brother is careless with it. Those words start out the same, and the endings make them opposites. So don’t stop reading in the middle of a word. The end can change the whole thing.",
+  "read": "Keep asking what these rats want. They’ve got food, and they’ve got a warm house. So why are they up half the night with books? When you see what they’re building, ask it again. The last thing Justin says in Chapter 20 helped me the most."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Look at the chunk at the end of each one.",
+    "Tap See what was hiding.",
+    "Play the game: tap an ending, then the word it finishes.",
+    "In Show What You Know, tell about one suffix."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out indignantly.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the six lines out loud.",
+    "Tap a line, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, name the two groups."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Say each word out loud and count the beats.",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, tell about the three sounds."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 19 and 20.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the What do they want boxes.",
+    "After you read, do the Self-Governance Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write one line of dialogue for your story.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam lets you hear it",
+   "doc": "The bike was coming. I yelled at Bingo to stop.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the scariest part of my story."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What did you yell? Give me the exact words.",
+     "find": "I yelled at Bingo to stop."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I yelled his name, and then I yelled no.",
+     "find": "I yelled at Bingo to stop.",
+     "text": "“BINGO! NO!” I yelled."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I heard that! Which words get the quotation marks?",
+     "find": "“BINGO! NO!”"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Just the words that came out of my mouth."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And this part is true, too.",
+     "find": "I yelled.",
+     "text": " It was the loudest I’ve ever been."
+    }
+   ],
+   "end": "Now it’s your turn. Let us hear somebody.",
+   "ask": {
+    "who": "writer",
+    "q": "Who talks in your story?",
+    "opts": [
+     {
+      "t": "I do",
+      "reply": "What did you say? Write it just the way you said it."
+     },
+     {
+      "t": "Somebody else",
+      "reply": "Did they whisper it or yell it? Tell us that, too."
+     },
+     {
+      "t": "Nobody talks",
+      "reply": "What did you say afterward, when you told somebody about it?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Shut your eyes and go back there. What do you hear?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-4-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-4-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-4-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-4-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-4-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-4-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-4-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence lets you hear somebody talk?",
+    "opts": [
+     {
+      "t": "“Is it supposed to smoke like that?” Dad asked.",
+      "ok": true,
+      "why": "Yes! I can hear him, and now I’m worried."
+     },
+     {
+      "t": "Dad asked about the smoke.",
+      "ok": false,
+      "why": "That tells me he talked, but I can’t hear his words."
+     },
+     {
+      "t": "There was a lot of smoke.",
+      "ok": false,
+      "why": "Nobody is talking yet. What did somebody say about it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Somebody talks",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Somebody talks",
+   "items": [
+    "I wrote the words somebody really said.",
+    "I put quotation marks around those words.",
+    "I told who said it."
+   ],
+   "next": "Next time, you’ll describe one thing so well that your reader can see it.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.3",
+    "title": "When it got harder"
+   },
+   {
+    "lid": "3.4",
+    "title": "My most important moment"
+   }
+  ],
+  "carryTitle": "Your writing from last week",
+  "exampleClip": "assets/audio/guide/ww/g4ela-4-1-ww-goal-example.mp3"
+ }
+}

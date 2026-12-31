@@ -229,5 +229,151 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds the wall",
+   "doc": "Want: Mateo wants to make the team.\nWall: Soccer is hard.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got a want. I’m not sure about my wall."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Hard for whom? It isn’t hard for Diego. What stops this boy?",
+     "find": "Soccer is hard."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’s scared of looking bad in front of Diego.",
+     "find": "Soccer is hard.",
+     "text": "He’s scared of looking bad in front of Diego."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He’s so scared that he might not even try.",
+     "find": "in front of Diego.",
+     "text": " He’s so scared that he might not even try."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then the wall is inside him. That’s the kind you can’t walk around.",
+     "find": "he might not even try"
+    }
+   ],
+   "end": "Now it’s your turn. Write the want first.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s in your kid’s way?",
+    "opts": [
+     {
+      "t": "A person",
+      "reply": "Good. What does that person say or do to stop your kid?"
+     },
+     {
+      "t": "A rule",
+      "reply": "Okay. Who made the rule? What happens if your kid breaks it?"
+     },
+     {
+      "t": "A fear",
+      "reply": "That’s Mateo’s, too. Tell exactly what your kid is afraid will happen."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your want. Then ask: why doesn’t my kid just go get it?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-1-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Cinderella wants to go to the ball. What’s her wall?",
+    "opts": [
+     {
+      "t": "Her stepmother says she has to stay home and work.",
+      "ok": true,
+      "why": "Yes! That’s what stops her from going."
+     },
+     {
+      "t": "She wants to dance.",
+      "ok": false,
+      "why": "That’s more about what she wants. What stops her?"
+     },
+     {
+      "t": "The ball is at the palace.",
+      "ok": false,
+      "why": "That’s where it is. Who or what is in her way?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My kid’s want and wall",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My kid’s want and wall",
+   "items": [
+    "I named one thing my kid wants.",
+    "I named one thing that’s in the way.",
+    "I told exactly how it gets in the way."
+   ],
+   "next": "Next time, you’ll add a second, smaller wall.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "8.4",
+    "title": "How my kid changes"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-1-ww-goal-example.mp3"
  }
 }

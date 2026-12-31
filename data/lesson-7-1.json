@@ -1,340 +1,481 @@
 {
-  "dol": {
-    "a": {
-      "raw": "mrs rachel lynde walked through avonlea every morning",
-      "fixed": "<strong>Mrs. Rachel Lynde</strong> walked through <strong>Avonlea</strong> every <strong>morning.</strong>",
-      "why": "Capital letters on the title and names (Mrs. Rachel Lynde), a capital on the place name (Avonlea), a period at the end. Common nouns like \"morning\" stay lowercase."
-    },
-    "b": {
-      "raw": "the brook ran past mrs rachels door in lyndes hollow",
-      "fixed": "<strong>The</strong> brook ran past <strong>Mrs. Rachel’s</strong> door in <strong>Lynde’s Hollow.</strong>",
-      "why": "Capital at the start of the sentence, capitals on the title and names, apostrophes to show the door belongs to Mrs. Rachel and the hollow to the Lyndes, and a period at the end."
-    }
+ "dol": {
+  "a": {
+   "raw": "mrs rachel lynde walked through avonlea every morning",
+   "fixed": "<strong>Mrs. Rachel Lynde</strong> walked through <strong>Avonlea</strong> every <strong>morning.</strong>",
+   "why": "Capital letters on the title and names (Mrs. Rachel Lynde), a capital on the place name (Avonlea), a period at the end. Common nouns like \"morning\" stay lowercase."
   },
-  "scholar": {
-    "journal-q1": "… and name one thing the narrator tells you about Matthew that Mrs. Rachel does not know.",
-    "journal-q2": "… and for each detail, say what it makes you feel about living in Avonlea.",
-    "journal-q3": "… and quote the line that shows it most clearly."
+  "b": {
+   "raw": "the brook ran past mrs rachels door in lyndes hollow",
+   "fixed": "<strong>The</strong> brook ran past <strong>Mrs. Rachel’s</strong> door in <strong>Lynde’s Hollow.</strong>",
+   "why": "Capital at the start of the sentence, capitals on the title and names, apostrophes to show the door belongs to Mrs. Rachel and the hollow to the Lyndes, and a period at the end."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and name one thing the narrator tells you about Matthew that Mrs. Rachel does not know.",
+  "journal-q2": "… and for each detail, say what it makes you feel about living in Avonlea.",
+  "journal-q3": "… and quote the line that shows it most clearly."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 0
   },
-  "flags": {
-    "journal-q1": {
-      "quote": false,
-      "count": 0
-    },
-    "journal-q2": {
-      "quote": false,
-      "count": 2
-    },
-    "journal-q3": {
-      "quote": true,
-      "count": 0
-    }
+  "journal-q2": {
+   "quote": false,
+   "count": 2
   },
-  "hints": {
-    "fill1": {
-      "h1": "The word means to join things together. Which of the two prefixes is spelled with an n?",
-      "h2": "c _ _",
-      "why": "<b>con-</b> means \"with\" or \"together,\" so <b>connect</b> is to join one thing together with another."
-    },
-    "fill2": {
-      "h1": "Say it out loud: com-bine. Listen to the letter just before the b.",
-      "h2": "c _ _",
-      "why": "<b>com-</b> means \"together.\" To <b>combine</b> is to bring things together into one."
-    },
-    "fill3": {
-      "h1": "A company is a group of people together. It takes the same prefix as combine.",
-      "h2": "c _ _",
-      "why": "<b>com-</b> means \"together,\" so <b>company</b> is the people who go along together."
-    },
-    "fill4": {
-      "h1": "To continue is to keep going with what you started. Same prefix as connect.",
-      "h2": "c _ _",
-      "why": "<b>con-</b> means \"with,\" so <b>continue</b> is to keep going with the thing you began."
-    }
+  "journal-q3": {
+   "quote": true,
+   "count": 0
+  }
+ },
+ "hints": {
+  "fill1": {
+   "h1": "The word means to join things together. Which of the two prefixes is spelled with an n?",
+   "h2": "c _ _",
+   "why": "<b>con-</b> means \"with\" or \"together,\" so <b>connect</b> is to join one thing together with another."
   },
-  "miss": {
-    "match": {
-      "placid": "Placid is about calm, not about company.",
-      "imagine": "Imagining happens in your head — look for the meaning about pictures in the mind.",
-      "companion": "A companion is a person, so its meaning should describe a person.",
-      "delight": "Delight is a feeling. Look for the meaning that names a feeling."
-    },
-    "sort": {
-      "child → children": "Children does not end in -s at all — the whole middle of the word changed.",
-      "woman → women": "Listen to the vowel: woman, women. The change is inside the word, not on the end.",
-      "foot → feet": "No ending was added here — oo simply became ee.",
-      "road → roads": "Roads is the ordinary -s rule, nothing surprising.",
-      "gable → gables": "Gables just adds -s. Nothing inside the word moved.",
-      "window → windows": "Windows adds -s like most nouns do.",
-      "cats": "Cat takes a plain -s — nothing hisses at the end.",
-      "roads": "Road takes a plain -s.",
-      "trees": "Tree takes a plain -s.",
-      "boxes": "Try saying \"boxs.\" The x makes you need the extra -es.",
-      "brushes": "Try saying \"brushs.\" The sh makes you need the extra -es.",
-      "stories": "Story ends in consonant + y, so the y became an i before -es."
-    }
+  "fill2": {
+   "h1": "Say it out loud: com-bine. Listen to the letter just before the b.",
+   "h2": "c _ _",
+   "why": "<b>com-</b> means \"together.\" To <b>combine</b> is to bring things together into one."
   },
-  "copia": {
-    "seed": "Mrs. Rachel Lynde <b data-verb>sat</b> at her window and watched the road.",
-    "eg": [
-      "Every afternoon, Mrs. Rachel Lynde sat at her window and watched the road.",
-      "Mrs. Rachel Lynde <i>perched</i> at her window and watched the road.",
-      "Mrs. Rachel Lynde sat at her window in Lynde’s Hollow and watched the road carefully."
-    ]
+  "fill3": {
+   "h1": "A company is a group of people together. It takes the same prefix as combine.",
+   "h2": "c _ _",
+   "why": "<b>com-</b> means \"together,\" so <b>company</b> is the people who go along together."
   },
-  "writingFocus": "Voice",
-  "connector": "Well, I don’t mind telling you, I’ve had quite a shock. Matthew Cuthbert, the shyest man in Avonlea, drove right past my window in his best suit, and him never going anywhere. I’m Mrs. Rachel Lynde, and I intend to find out why. Come along with me. You’ll want to hear this, too.",
-  "transcripts": {
-    "welcome": "Hello, it’s Mrs. Rachel Lynde, and today I’ll be guiding you through your lesson. I live at the bottom of the hollow, and nothing in Avonlea gets past my window. Today’s question is how a writer makes a place feel real. By the end, you’ll be able to tell how the narrator describes Avonlea from how I see it. We’ll sort out some stubborn plurals, too.",
-    "wgrd": "Now, you’ll hear two voices telling you about me today. One is the narrator, who stands outside the story and sees everything. The other is me, and I’m generally right, of course. Keep the two of us apart as you read. When you meet a strong opinion, ask whose it is. You may find the narrator notices a thing or two about me that I’d never say myself.",
-    "dol": "Mind your capitals, that’s what I always say. A lady’s title, her name, and the name of her village all deserve a capital letter. The sentence you’re fixing has forgotten every one of them, and it’s forgotten how to stop, besides. Study the correct one first. Ordinary words stay small. Proper names stand up straight. Everybody in Avonlea knows that.",
-    "guide1": "Words are a good deal like the families of Avonlea. Once you know who belongs with whom, everything makes sense. Today’s word parts both mean with, or together, and I know a thing or two about together. I run the Sewing Circle, I help with the Sunday-school, and I keep an eye on everybody else besides. Work through these carefully. I’ll be watching.",
-    "morphology": "Look at the start of a word before you look at the end of it. Every word today begins with a little part that means together. Conversation is my specialty, as anyone in Avonlea will tell you. It means turning words over together with a neighbor, and I can’t think of a better use of a spare hour. Spot that first part, and the long words stop looking so grand.",
-    "vocabulary": "Four new words, and you’ll want them before the week is out. Placid means calm and still, like the brook by the time it reaches my house. It minds its manners there, you know. As for imagine, well, I’ve no great use for it myself. Plain sense serves me better. But try the three steps on every word, and see how close you get.",
-    "grammar": "Most words make more than one the sensible way. You add a letter and have done with it. But some words refuse to behave. One mouse, two mice. One goose, a whole yard of geese. You can’t reason those out. You simply have to know them, the way I know every family on this road. Sort them into two groups, and give each group a name of your own.",
-    "spelling": "Here’s something I’ve noticed about plurals, and I notice a great deal. Most words simply add their letter and carry on. But a word that ends in a hissing sound needs an extra bit, or you’d never get your tongue round it. And a y at the end, with a consonant in front of it, has to change its ways. Sort them, then work out what makes the difference.",
-    "guide2": "Open the book, and you’ll find me at my window. That’s where I do my best thinking. Now, I’m not one for imagination. I deal in plain facts. But when I saw Matthew Cuthbert drive off in his best suit, my mind went off in a dozen directions at once. Watch how much a person can imagine about a thing, just from looking out of a window.",
-    "read": "Take your time with this chapter. It starts slowly, the way Avonlea does, with the road and the brook and the orchards. Don’t hurry past them. They’re how you come to know the place. There are two spots to stop and think along the way. By the end, you’ll know exactly where Matthew was going. I found out, eventually. It took me a walk to Green Gables.",
-    "guide3": "Well. A boy from an orphan asylum, if you please. I told Marilla exactly what I thought of it, and I don’t take back a word. Now it’s your turn to say what you noticed. Don’t just tell me what happened. Point to the words in the book that show it. And mind you, the narrator may have noticed a thing or two about me as well.",
-    "chapter": "These questions are mostly about me, which is only right. But here’s the question underneath them. Can you trust what I think? I was very sure about Matthew, and very sure about that orphan. When you answer, sort out what I believed from what the narrator actually showed you. They aren’t always the same thing, though I’d never admit that to Marilla.",
-    "wordconn": "Your word parts answer is saved already, so here’s how it joins up. All week, you’re working with words that mean together. And that’s the whole of today’s chapter, when you think about it. A brother and sister who’ve lived alone at Green Gables for years, deciding to bring somebody new into the house. Company, you might call it. Whether it turns out well is another matter.",
-    "workshop": "You’re starting a story of your own, and every good story needs a question at the start of it. Mine was, where is Matthew Cuthbert going? I couldn’t rest until I knew. Give your character something they can’t leave alone. A worry, a wish, a mystery down the road. Then write your one sentence about who they are and what they’ll learn."
+  "fill4": {
+   "h1": "To continue is to keep going with what you started. Same prefix as connect.",
+   "h2": "c _ _",
+   "why": "<b>con-</b> means \"with,\" so <b>continue</b> is to keep going with the thing you began."
+  }
+ },
+ "miss": {
+  "match": {
+   "placid": "Placid is about calm, not about company.",
+   "imagine": "Imagining happens in your head — look for the meaning about pictures in the mind.",
+   "companion": "A companion is a person, so its meaning should describe a person.",
+   "delight": "Delight is a feeling. Look for the meaning that names a feeling."
   },
-  "media": {
-    "welcome": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-welcome",
-      "label": "Mrs. Lynde’s welcome"
-    },
-    "wgrd": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-wgrd",
-      "label": "Mrs. Lynde · about today’s reading move"
-    },
-    "dol": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-dol",
-      "label": "Mrs. Lynde · about today’s sentence"
-    },
-    "guide1": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-guide1",
-      "label": "Mrs. Lynde · before the word work"
-    },
-    "morphology": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-morphology",
-      "label": "Mrs. Lynde · about the word parts"
-    },
-    "vocabulary": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-vocabulary",
-      "label": "Mrs. Lynde · about today’s words"
-    },
-    "grammar": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-grammar",
-      "label": "Mrs. Lynde · about today’s grammar"
-    },
-    "spelling": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-spelling",
-      "label": "Mrs. Lynde · about today’s spelling"
-    },
-    "guide2": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-guide2",
-      "label": "Mrs. Lynde · before you open the book"
-    },
-    "read": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-read",
-      "label": "Mrs. Lynde · before you read"
-    },
-    "guide3": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-guide3",
-      "label": "Mrs. Lynde · before you write"
-    },
-    "chapter": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-chapter",
-      "label": "Mrs. Lynde · about the questions"
-    },
-    "wordconn": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-wordconn",
-      "label": "Mrs. Lynde · how it connects"
-    },
-    "workshop": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-workshop",
-      "label": "Mrs. Lynde · about today’s writing"
-    },
-    "rwm": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-rwm",
-      "label": "Mrs. Lynde · about Read like a Writer"
-    },
-    "copia": {
-      "kind": "audio",
-      "path": "guide/rachel/g4ela-7-1-copia",
-      "label": "Mrs. Lynde · about Say It Three Ways"
-    }
-  },
-  "notes": {
-    "wgrd": "Keep the narrator and the characters apart. The narrator tells the story; each character sees it their own way, and can be wrong.",
-    "vocab": [
-      [
-        "placid",
-        "calm and peaceful, without strong feeling or movement"
-      ],
-      [
-        "imagine",
-        "to make a picture in your mind of something that isn't in front of you"
-      ],
-      [
-        "companion",
-        "someone you spend time with, a friend or partner"
-      ],
-      [
-        "delight",
-        "a feeling of great pleasure or joy"
-      ]
-    ],
-    "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
-    "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
-    "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+  "sort": {
+   "child → children": "Children does not end in -s at all — the whole middle of the word changed.",
+   "woman → women": "Listen to the vowel: woman, women. The change is inside the word, not on the end.",
+   "foot → feet": "No ending was added here — oo simply became ee.",
+   "road → roads": "Roads is the ordinary -s rule, nothing surprising.",
+   "gable → gables": "Gables just adds -s. Nothing inside the word moved.",
+   "window → windows": "Windows adds -s like most nouns do.",
+   "cats": "Cat takes a plain -s — nothing hisses at the end.",
+   "roads": "Road takes a plain -s.",
+   "trees": "Tree takes a plain -s.",
+   "boxes": "Try saying \"boxs.\" The x makes you need the extra -es.",
+   "brushes": "Try saying \"brushs.\" The sh makes you need the extra -es.",
+   "stories": "Story ends in consonant + y, so the y became an i before -es.",
+   "box → boxes": "Try saying “boxs.” The x makes you need the extra -es.",
+   "story → stories": "Look at the y at the end of story. It changed to an i, and then -es was added.",
+   "brush → brushes": "Try saying “brushs.” The sh makes you need the extra -es."
+  }
+ },
+ "copia": {
+  "seed": "Mrs. Rachel Lynde <b data-verb>sat</b> at her window and watched the road.",
+  "eg": [
+   "Every afternoon, Mrs. Rachel Lynde sat at her window and watched the road.",
+   "Mrs. Rachel Lynde <i>perched</i> at her window and watched the road.",
+   "Mrs. Rachel Lynde sat at her window in Lynde’s Hollow and watched the road carefully."
+  ]
+ },
+ "writingFocus": "Voice",
+ "connector": "Well, I don’t mind telling you, I’ve had quite a shock. Matthew Cuthbert, the shyest man in Avonlea, drove right past my window in his best suit, and him never going anywhere. I’m Mrs. Rachel Lynde, and I intend to find out why. Come along with me. You’ll want to hear this, too.",
+ "transcripts": {
+  "welcome": "Hello, it’s Mrs. Rachel Lynde, and today I’ll be guiding you through your lesson. I live at the bottom of the hollow, and nothing in Avonlea gets past my window. Today’s question is how a writer makes a place feel real. By the end, you’ll be able to tell how the narrator describes Avonlea from how I see it. We’ll sort out some stubborn plurals, too.",
+  "wgrd": "Now, you’ll hear two voices telling you about me today. One is the narrator, who stands outside the story and sees everything. The other is me, and I’m generally right, of course. Keep the two of us apart as you read. When you meet a strong opinion, ask whose it is. You may find the narrator notices a thing or two about me that I’d never say myself.",
+  "dol": "Mind your capitals, that’s what I always say. A lady’s title, her name, and the name of her village all deserve a capital letter. The sentence you’re fixing has forgotten every one of them, and it’s forgotten how to stop, besides. Study the correct one first. Ordinary words stay small. Proper names stand up straight. Everybody in Avonlea knows that.",
+  "guide1": "Words are a good deal like the families of Avonlea. Once you know who belongs with whom, everything makes sense. Today’s word parts both mean with, or together, and I know a thing or two about together. I run the Sewing Circle, I help with the Sunday-school, and I keep an eye on everybody else besides. Work through these carefully. I’ll be watching.",
+  "morphology": "Look at the start of a word before you look at the end of it. Every word today begins with a little part that means together. Conversation is my specialty, as anyone in Avonlea will tell you. It means turning words over together with a neighbor, and I can’t think of a better use of a spare hour. Spot that first part, and the long words stop looking so grand.",
+  "vocabulary": "Four new words, and you’ll want them before the week is out. Placid means calm and still, like the brook by the time it reaches my house. It minds its manners there, you know. As for imagine, well, I’ve no great use for it myself. Plain sense serves me better. But try the three steps on every word, and see how close you get.",
+  "grammar": "Most words make more than one the sensible way. You add a letter and have done with it. But some words refuse to behave. One mouse, two mice. One goose, a whole yard of geese. You can’t reason those out. You simply have to know them, the way I know every family on this road. Sort them into two groups, and give each group a name of your own.",
+  "spelling": "Here’s something I’ve noticed about plurals, and I notice a great deal. Most words simply add their letter and carry on. But a word that ends in a hissing sound needs an extra bit, or you’d never get your tongue round it. And a y at the end, with a consonant in front of it, has to change its ways. Sort them, then work out what makes the difference.",
+  "guide2": "Open the book, and you’ll find me at my window. That’s where I do my best thinking. Now, I’m not one for imagination. I deal in plain facts. But when I saw Matthew Cuthbert drive off in his best suit, my mind went off in a dozen directions at once. Watch how much a person can imagine about a thing, just from looking out of a window.",
+  "read": "Take your time with this chapter. It starts slowly, the way Avonlea does, with the road and the brook and the orchards. Don’t hurry past them. They’re how you come to know the place. There are two spots to stop and think along the way. By the end, you’ll know exactly where Matthew was going. I found out, eventually. It took me a walk to Green Gables.",
+  "guide3": "Well. A boy from an orphan asylum, if you please. I told Marilla exactly what I thought of it, and I don’t take back a word. Now it’s your turn to say what you noticed. Don’t just tell me what happened. Point to the words in the book that show it. And mind you, the narrator may have noticed a thing or two about me as well.",
+  "chapter": "These questions are mostly about me, which is only right. But here’s the question underneath them. Can you trust what I think? I was very sure about Matthew, and very sure about that orphan. When you answer, sort out what I believed from what the narrator actually showed you. They aren’t always the same thing, though I’d never admit that to Marilla.",
+  "wordconn": "Your word parts answer is saved already, so here’s how it joins up. All week, you’re working with words that mean together. And that’s the whole of today’s chapter, when you think about it. A brother and sister who’ve lived alone at Green Gables for years, deciding to bring somebody new into the house. Company, you might call it. Whether it turns out well is another matter.",
+  "workshop": "You’re starting a story of your own, and every good story needs a question at the start of it. Mine was, where is Matthew Cuthbert going? I couldn’t rest until I knew. Give your character something they can’t leave alone. A worry, a wish, a mystery down the road. Then write your one sentence about who they are and what they’ll learn."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-welcome",
+   "label": "Mrs. Lynde’s welcome"
   },
   "wgrd": {
-    "catcher": {
-      "title": "Whose view is it?",
-      "intro": "As you read, put each judgment about someone in the right column. A few words is plenty.",
-      "layout": "row",
-      "fields": [
-        {
-          "label": "Mrs. Rachel thinks…",
-          "hint": "Matthew must be going for a doctor…",
-          "rows": 3
-        },
-        {
-          "label": "The narrator tells us straight…",
-          "hint": "Matthew was wearing his best suit…",
-          "rows": 3
-        }
-      ],
-      "end": {
-        "label": "One thing the narrator lets you see about Mrs. Rachel that she would never say about herself",
-        "hint": "She…"
-      }
-    },
-    "useAt": [
-      "journal-q2"
-    ]
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-wgrd",
+   "label": "Mrs. Lynde · about today’s reading move"
   },
-  "counters": {
-    "journal-q1": 16,
-    "journal-q2": 24,
-    "journal-q3": 16
+  "dol": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-dol",
+   "label": "Mrs. Lynde · about today’s sentence"
   },
-  "navFixes": true,
-  "todo": [
-    {
-      "find": "What Good Readers",
-      "steps": [
-        "Read the tip and the three lenses.",
-        "Tap the lens you will use today.",
-        "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
-      ]
-    },
-    {
-      "find": "Daily Oral",
-      "steps": [
-        "Tap each yellow part of the first sentence to see why it is correct.",
-        "Pick Sentence A or Sentence B.",
-        "Type it the right way in the box, then tap Check My Work."
-      ]
-    },
-    {
-      "find": "Morphology",
-      "steps": [
-        "Read the four words. Look at how each one starts.",
-        "Answer the Try these first questions in your head.",
-        "Tap See if you cracked it.",
-        "Type the missing prefix in each word, then tap Check My Work.",
-        "Use a con- or com- word in a sentence in the Show What You Know box."
-      ]
-    },
-    {
-      "find": "Vocabulary",
-      "steps": [
-        "Read how we figured out companion.",
-        "Read each sentence, guess what the word means, then tap the card to check.",
-        "Play Quick Match: tap a word, then tap its meaning."
-      ]
-    },
-    {
-      "find": "Grammar",
-      "steps": [
-        "Look at the six plurals. Some follow the -s rule and some don't.",
-        "Tap a word, then tap Group A or Group B to sort it.",
-        "Tap Now check your thinking.",
-        "Name both groups in the Show What You Know box."
-      ]
-    },
-    {
-      "find": "Spelling",
-      "steps": [
-        "Look at the six plurals and how each one ends.",
-        "Tap a word, then tap the group it belongs in.",
-        "Tap Now check your thinking.",
-        "Write the rule in the Show What You Know box."
-      ]
-    },
-    {
-      "find": "Copia",
-      "steps": [
-        "Read the sentence about Mrs. Rachel.",
-        "Write it three new ways, one box at a time.",
-        "Stuck? Tap Show one way."
-      ]
-    },
-    {
-      "find": "^\\s*\\S*\\s*Read:",
-      "steps": [
-        "Read the Pause & Think questions first.",
-        "Open your book and read Chapter 1.",
-        "Stop at each question and think of your answer.",
-        "As you read, fill in the Whose view is it? boxes.",
-        "After you read, do the Growing-Up Watch at the end of this tab."
-      ]
-    },
-    {
-      "find": "Chapter Thinking",
-      "steps": [
-        "Pick Explorer or Scholar.",
-        "Answer all three questions in full sentences.",
-        "Use a detail from the book in every answer. The hint under each question helps.",
-        "Last, write one or two sentences about your reading lens."
-      ]
-    },
-    {
-      "find": "Writer.s Workshop",
-      "steps": [
-        "Read Today's focus. Then read how Sam picked his idea.",
-        "Make your own list of three ideas, then pick one. Write the one sentence that starts your story.",
-        "Type it in the box.",
-        "Tap Copy today's writing and paste it into your own document."
-      ]
-    }
-  ],
-  "lens": true,
-  "virtue": {
-    "kind": "line",
-    "title": "I wonder…",
-    "intro": "In Chapter 1, Mrs. Rachel finds out Matthew and Marilla are getting an orphan from Nova Scotia. She is sure it will go badly. Wondering is where imagination starts.",
-    "line": "Write one “I wonder” question about the orphan who is coming.",
-    "placeholder": "I wonder…",
-    "name": "imagination"
+  "guide1": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-guide1",
+   "label": "Mrs. Lynde · before the word work"
+  },
+  "morphology": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-morphology",
+   "label": "Mrs. Lynde · about the word parts"
+  },
+  "vocabulary": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-vocabulary",
+   "label": "Mrs. Lynde · about today’s words"
+  },
+  "grammar": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-grammar",
+   "label": "Mrs. Lynde · about today’s grammar"
+  },
+  "spelling": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-spelling",
+   "label": "Mrs. Lynde · about today’s spelling"
+  },
+  "guide2": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-guide2",
+   "label": "Mrs. Lynde · before you open the book"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-read",
+   "label": "Mrs. Lynde · before you read"
+  },
+  "guide3": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-guide3",
+   "label": "Mrs. Lynde · before you write"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-chapter",
+   "label": "Mrs. Lynde · about the questions"
+  },
+  "wordconn": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-wordconn",
+   "label": "Mrs. Lynde · how it connects"
+  },
+  "workshop": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-workshop",
+   "label": "Mrs. Lynde · about today’s writing"
+  },
+  "rwm": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-rwm",
+   "label": "Mrs. Lynde · about Read like a Writer"
+  },
+  "copia": {
+   "kind": "audio",
+   "path": "guide/rachel/g4ela-7-1-copia",
+   "label": "Mrs. Lynde · about Say It Three Ways"
   }
+ },
+ "notes": {
+  "wgrd": "Keep the narrator and the characters apart. The narrator tells the story; each character sees it their own way, and can be wrong.",
+  "vocab": [
+   [
+    "placid",
+    "calm and peaceful, without strong feeling or movement"
+   ],
+   [
+    "imagine",
+    "to make a picture in your mind of something that isn't in front of you"
+   ],
+   [
+    "companion",
+    "someone you spend time with, a friend or partner"
+   ],
+   [
+    "delight",
+    "a feeling of great pleasure or joy"
+   ]
+  ],
+  "wordParts": "con- and com- mean “with” or “together”: connect, combine, company, conversation.",
+  "grammar": "Most nouns add -s to make more than one. Irregular plurals don’t follow that rule, so you have to know them: child → children, woman → women, foot → feet.",
+  "spelling": "Most words just add -s. Words ending in s, x, ch, sh or z add -es (box → boxes). A consonant + y changes y to i and adds -es (story → stories), but a vowel + y keeps the y (day → days)."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Whose view is it?",
+   "intro": "As you read, put each judgment about someone in the right column. A few words is plenty.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "Mrs. Rachel thinks…",
+     "hint": "Matthew must be going for a doctor…",
+     "rows": 3
+    },
+    {
+     "label": "The narrator tells us straight…",
+     "hint": "Matthew was wearing his best suit…",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "One thing the narrator lets you see about Mrs. Rachel that she would never say about herself",
+    "hint": "She…"
+   }
+  },
+  "useAt": [
+   "journal-q2"
+  ]
+ },
+ "counters": {
+  "journal-q1": 16,
+  "journal-q2": 24,
+  "journal-q3": 16
+ },
+ "navFixes": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the three lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Look at how each one starts.",
+    "Answer the Try these first questions in your head.",
+    "Tap See if you cracked it.",
+    "Type the missing prefix in each word, then tap Check My Work.",
+    "Use a con- or com- word in a sentence in the Show What You Know box."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out companion.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Look at the six plurals. Some follow the -s rule and some don't.",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "Name both groups in the Show What You Know box."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look at the six plurals and how each one ends.",
+    "Tap a word, then tap the group it belongs in.",
+    "Tap Now check your thinking.",
+    "Write the rule in the Show What You Know box."
+   ]
+  },
+  {
+   "find": "Copia",
+   "steps": [
+    "Read the sentence about Mrs. Rachel.",
+    "Write it three new ways, one box at a time.",
+    "Stuck? Tap Show one way."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 1.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Whose view is it? boxes.",
+    "After you read, do the Growing-Up Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your one story sentence in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
+   ]
+  }
+ ],
+ "lens": true,
+ "virtue": {
+  "kind": "line",
+  "title": "I wonder…",
+  "intro": "In Chapter 1, Mrs. Rachel finds out Matthew and Marilla are getting an orphan from Nova Scotia. She is sure it will go badly. Wondering is where imagination starts.",
+  "line": "Write one “I wonder” question about the orphan who is coming.",
+  "placeholder": "I wonder…",
+  "name": "imagination"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mrs. Lynde"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam picks his idea",
+   "doc": "Idea 1: Starting at a new school\nIdea 2: Losing a dog\nIdea 3: Trying out for a team",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here are three things a kid my age might really face."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Trying out? Plenty of people try out for things. What’s hard about it?",
+     "find": "Trying out for a team"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’s scared to try out. I know how that feels, because it happened to me.",
+     "find": "Trying out for a team",
+     "text": "Being scared to try out for the soccer team"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I pick number three. Now my one sentence. My story is about a kid who is scared of soccer tryouts and learns about being brave.",
+     "find": "the soccer team",
+     "text": "\nMy story is about a kid who is scared of soccer tryouts and learns about being brave."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’ve got questions, and I won’t rest until they’re answered. That’s a good beginning.",
+     "find": "scared of soccer tryouts"
+    }
+   ],
+   "end": "Now it’s your turn. List three ideas. Then pick one.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your kid have to face?",
+    "opts": [
+     {
+      "t": "Being new",
+      "reply": "Good one. Think of the first thing that would feel strange."
+     },
+     {
+      "t": "A friend problem",
+      "reply": "Everybody knows how that feels. Decide what went wrong."
+     },
+     {
+      "t": "A big mistake",
+      "reply": "Ooh, I want to know what it was. Pick one that’s hard to fix."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of a time your stomach hurt because you were nervous. Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-7-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-7-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-7-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-7-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-7-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-7-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-7-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-7-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-7-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-7-1-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-7-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which idea could happen to a real kid?",
+    "opts": [
+     {
+      "t": "A boy breaks his neighbor’s window and has to tell her.",
+      "ok": true,
+      "why": "Yes! It could happen on any street, and he has a hard thing to do."
+     },
+     {
+      "t": "A girl flies to the moon on a broom.",
+      "ok": false,
+      "why": "That’s a fun story, but nobody can fly on a broom."
+     },
+     {
+      "t": "A boy eats lunch.",
+      "ok": false,
+      "why": "That’s real, but nothing’s hard about it. What’s the problem?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My story idea",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My story idea",
+   "items": [
+    "My kid could be a real person.",
+    "My kid has something hard to face.",
+    "I told what my kid learns about."
+   ],
+   "next": "Next time, you’ll give your kid a name, a want and a fear.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "exampleClip": "assets/audio/guide/ww/g4ela-7-1-ww-goal-example.mp3"
+ }
 }

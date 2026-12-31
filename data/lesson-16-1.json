@@ -22,7 +22,7 @@
    "label": "Before the word work"
   },
   "morphology": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-16-1-morphology",
    "label": "About the stars"
   },
@@ -246,5 +246,158 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam picks a moment",
+   "doc": "Annemarie is brave.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I want to write about Annemarie, from Chapter 1."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I think so, too. But when? Take me to the place where you see it.",
+     "find": "is brave"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When the German soldier stops her.",
+     "find": "Annemarie is brave.",
+     "text": "When the German soldier stops Annemarie,"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What does she do? She stays calm and answers him carefully, even though she’s scared.",
+     "find": "stops Annemarie,",
+     "text": " she stays calm and answers him carefully even though she’s scared."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And that shows courage.",
+     "find": "she’s scared.",
+     "text": " That moment shows real courage."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can find it in the book, and so can anyone who wants to argue with you.",
+     "find": "she stays calm and answers him carefully"
+    }
+   ],
+   "end": "Now it’s your turn. Look in Chapter 1.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you look for?",
+    "opts": [
+     {
+      "t": "Courage",
+      "reply": "Good. Look for someone who’s scared and does it anyway."
+     },
+     {
+      "t": "Loyalty",
+      "reply": "Nice. Look for someone who stands by a friend or family."
+     },
+     {
+      "t": "A part I remember",
+      "reply": "Okay. Ask which one it shows, courage or loyalty."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go back to the street corner in Chapter 1. Three girls are there. What does each one do?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-16-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-16-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-16-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-16-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-16-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-16-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-16-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a moment?",
+    "opts": [
+     {
+      "t": "The smallest goat steps onto the bridge while the troll is watching.",
+      "ok": true,
+      "why": "Yes! You could draw a picture of it."
+     },
+     {
+      "t": "The smallest goat is brave.",
+      "ok": false,
+      "why": "That’s an idea about the goat. When do you see it?"
+     },
+     {
+      "t": "Goats like grass.",
+      "ok": false,
+      "why": "That’s a fact about goats. What happens in the story?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My moment",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My moment",
+   "items": [
+    "I picked one moment from Chapter 1.",
+    "I told what the character does.",
+    "I named courage or loyalty."
+   ],
+   "next": "Next time, you’ll turn your moment into a claim.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "15.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "15.4",
+    "title": "My two claims and my choice"
+   }
+  ],
+  "carryTitle": "Your opinion practice",
+  "exampleClip": "assets/audio/guide/ww/g4ela-16-1-ww-goal-example.mp3"
  }
 }

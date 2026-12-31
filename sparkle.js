@@ -1839,10 +1839,54 @@ window.matchClick = function (item) {
   if (after > before) { owlCorrect(); return r; }
   if (sel && sel !== item) {
     var wordEl = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
-    if (wordEl) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[wordEl.textContent.trim()]);
+    if (wordEl) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(wordEl)]);
   }
   return r;
 };
+/* The 🔊 Hear the word button sits inside the word tile, so its icon was part of the text and the line was
+   never found. Reads the word without it (all weeks, Bethany Dec 26 2026), and word-part matches get lines too
+   when a lesson's DATA has them. */
+function missWord(el) {
+  var c = el.cloneNode(true);
+  [].forEach.call(c.querySelectorAll('button, [role="button"]'), function (x) { x.parentNode.removeChild(x); });
+  return c.textContent.replace(/[\u{1F50A}\u{1F446}]/gu, '').trim();
+}
+if (typeof window.rootMatchClick === 'function') {
+  var _origRootMatch = window.rootMatchClick;
+  window.rootMatchClick = function (item) {
+    var grid = item.closest('.root-match-grid'), sel = grid ? grid.querySelector('.root-match-item.selected') : null;
+    var r = _origRootMatch.apply(this, arguments);
+    if (sel && sel !== item && !item.classList.contains('matched')) {
+      var w = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
+      if (w) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(w)]);
+    }
+    return r;
+  };
+}
+
+/* Weeks 24-32 have matching and sorting games with handlers of their own. They get the same lines (Dec 28 2026). */
+['vocabMatchClick', 'morphMatchClick'].forEach(function (fn) {
+  var orig = window[fn]; if (typeof orig !== 'function') return;
+  window[fn] = function (item) {
+    var grid = item.closest('.root-match-grid, .match-grid'), sel = grid ? grid.querySelector('.is-word.selected, .selected') : null;
+    var r = orig.apply(this, arguments);
+    if (sel && sel !== item && !item.classList.contains('matched')) {
+      var w = sel.classList.contains('is-word') ? sel : (item.classList.contains('is-word') ? item : null);
+      if (w) missLine(grid.parentNode, ((DATA.miss || {}).match || {})[missWord(w)]);
+    }
+    return r;
+  };
+});
+if (typeof window.dropVocabChip === 'function') {
+  var _origVocabDrop = window.dropVocabChip;
+  window.dropVocabChip = function (colDrop, colName) {
+    var g = colDrop.closest('.sort-game'), sel = window.vocabSortSelected;
+    var wrong = sel && sel.getAttribute('data-group') !== colName, label = sel ? missWord(sel) : '';
+    var r = _origVocabDrop.apply(this, arguments);
+    if (wrong && g) missLine(g, ((DATA.miss || {}).sort || {})[label]);
+    return r;
+  };
+}
 
 var _origDrop = window.dropSortChip;
 window.dropSortChip = function (colDrop, colName) {
@@ -3162,6 +3206,959 @@ WORDGAME.quilt = function (cfg, act, game, W) {
   if (placed.length === W.length) finish(true);
 };
 
+/* ── Stock the pantry (Mrs. Frisby, week 1): in Ch. 1 she finds eight ears of corn
+   in a hollow stump and carries them home to a pantry lined with small stones. Each
+   right word part sets one ear on a shelf: four in lesson 1.1, four in lesson 1.3.
+   Same tap-or-drag mechanics as the quilt. ── */
+WORDGAME.pantry = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* two shelves of four; lesson 1.1 fills the top one and lesson 1.3 the bottom one */
+  var PER = 4, base = day >= 3 ? PER : 0, last = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var CX = [212, 284, 356, 428], pts = '', st = '';
+  for (var k = 0; k < 8; k++) {
+    var ker = '';
+    for (var r = 0; r < 7; r++) for (var c = 0; c < 3; c++) ker += '<ellipse class="kn' + ((r + c) % 3 ? '' : ' b') + '" cx="' + f(-6 + c * 6) + '" cy="' + f(-19 + r * 6.4) + '" rx="' + (r === 0 || r === 6 ? 2.4 : 3) + '" ry="3"/>';
+    pts += '<g transform="translate(' + CX[k % 4] + ' ' + (k < 4 ? 82 : 178) + ')"><path class="gh" d="M0 -29 C10 -22 12 6 7 25 H-7 C-12 6 -10 -22 0 -29 Z"/>' +
+      '<g class="pt" data-k="' + k + '"><path class="cob" d="M0 -29 C10 -22 12 6 7 25 H-7 C-12 6 -10 -22 0 -29 Z"/>' + ker +
+      '<path class="hk" d="M0 27 C-16 24 -19 6 -15 -9 C-9 2 -4 14 0 27 Z"/><path class="hk d" d="M0 27 C16 24 19 6 15 -9 C9 2 4 14 0 27 Z"/></g></g>';
+  }
+  /* the pantry walls: small stones set in the earth (Ch. 1) */
+  for (var y = 0; y < 8; y++) for (var x = 0; x < 15; x++) {
+    var h = (x * 37 + y * 53) % 17;
+    st += '<ellipse class="sn s' + (h % 4) + '" cx="' + f(x * 46 + (y % 2 ? 23 : 0) + h % 5) + '" cy="' + f(y * 32 + 14 + h % 4) + '" rx="' + f(20 + h % 4) + '" ry="' + f(12.5 + h % 3) + '"/>';
+  }
+  var svg =
+    '<svg class="spk-pn-svg" viewBox="0 0 640 250" role="img" aria-label="A small pantry dug into the earth and lined with stones. Two wooden shelves wait for eight ears of corn.">' +
+    '<defs><radialGradient id="spkPnGlow" cx="50%" cy="46%" r="62%"><stop offset="0" stop-color="#FFE2A0" stop-opacity=".5"/><stop offset=".6" stop-color="#FFE2A0" stop-opacity="0"/><stop offset="1" stop-color="#1A120B" stop-opacity=".5"/></radialGradient></defs>' +
+    '<rect width="640" height="250" fill="#4B3828"/><g>' + st + '</g>' +
+    '<path class="nook" d="M150 226 V88 Q150 26 212 26 H428 Q490 26 490 88 V226 Z"/>' +
+    '<rect class="sh" x="150" y="109" width="340" height="11" rx="3"/><rect class="sh" x="150" y="205" width="340" height="11" rx="3"/>' +
+    '<g class="pts">' + pts + '</g>' +
+    '<g class="nuts"><ellipse cx="80" cy="218" rx="12" ry="9"/><ellipse cx="100" cy="222" rx="11" ry="8"/><ellipse cx="90" cy="207" rx="11" ry="8"/><ellipse cx="556" cy="220" rx="12" ry="9"/><ellipse cx="576" cy="218" rx="11" ry="9"/></g>' +
+    '<rect class="floor" y="228" width="640" height="22"/><rect class="glow" width="640" height="250" fill="url(#spkPnGlow)"/>' +
+    '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-pantry';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'Stock the Pantry') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One ear at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-pn-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ears on ' + (last ? 'the second' : 'this') + ' shelf.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = last ? (cfg.win || 'Both shelves are full.')
+                         : (cfg.winDay || 'The first shelf is full.');
+    box.classList.add('done'); if (last) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── The way to the rats (Mrs. Frisby, week 2): lesson 2.1 lights the way over the
+   forest to the old tree (Ch. 7); lesson 2.3 moves four thorny branches off the hidden
+   path to the stone doorway (Ch. 9). Places only, no characters. Same mechanics as the
+   pantry. ── */
+WORDGAME.way = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* lesson 1 of the week: the way over the forest, four lights. Lesson 3: the hidden path, four branches */
+  var PER = 4, base = 0, second = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var pts = '', bg = '', k, x;
+  if (!second) {
+    /* dusk from the air (Ch. 7): garden patch, the river like a snake, pines, and the old bare tree */
+    var P = [[170, 132], [286, 82], [402, 74], [500, 98]], seg = ['M92 196 Q118 158 170 132', 'M170 132 Q226 96 286 82', 'M286 82 Q344 66 402 74', 'M402 74 Q458 78 500 98'];
+    for (k = 0; k < 4; k++) pts += '<path class="gh" d="' + seg[k] + '"/><circle class="gh" cx="' + P[k][0] + '" cy="' + P[k][1] + '" r="8"/>' +
+      '<g class="pt lt" data-k="' + k + '"><path class="tr" d="' + seg[k] + '"/><circle class="ha" cx="' + P[k][0] + '" cy="' + P[k][1] + '" r="20"/><circle class="st" cx="' + P[k][0] + '" cy="' + P[k][1] + '" r="7"/></g>';
+    for (k = 0; k < 46; k++) { x = (k * 137) % 640; bg += '<circle class="tp t' + (k % 3) + '" cx="' + x + '" cy="' + f(176 + (k * 29) % 34 + (x > 420 ? 6 : 0)) + '" r="' + (15 + k % 7) + '"/>'; }
+    var svgIn = '<defs><linearGradient id="spkWySky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2550"/><stop offset=".6" stop-color="#5B4B7E"/><stop offset="1" stop-color="#D98B5F"/></linearGradient><radialGradient id="spkWyGl"><stop offset="0" stop-color="#FFE7AE" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD978" stop-opacity=".45"/><stop offset="1" stop-color="#FFD978" stop-opacity="0"/></radialGradient></defs>' +
+      '<rect width="640" height="250" fill="url(#spkWySky)"/><circle class="moon" cx="592" cy="40" r="15"/>' +
+      '<path class="hill" d="M0 150 L70 108 L140 142 L230 98 L330 146 L420 112 L520 148 L640 116 V250 H0 Z"/><g>' + bg + '</g>' +
+      '<path class="ground" d="M0 214 Q160 200 330 218 T640 214 V250 H0 Z"/><path class="river" d="M236 250 Q276 232 252 218 T300 196 Q330 184 306 172"/>' +
+      '<g class="patch"><rect x="46" y="196" width="66" height="30" rx="2"/><path d="M52 203 H106 M52 211 H106 M52 219 H106"/></g>' +
+      '<g class="pine"><path d="M470 214 L484 146 L498 214 Z"/><path d="M590 214 L606 140 L622 214 Z"/><path d="M560 218 L572 168 L584 218 Z"/></g>' +
+      '<g class="old"><path d="M520 222 C530 180 524 140 528 96 L518 66 L532 84 L538 48 L544 86 L562 62 L552 100 C556 146 548 184 562 222 Z"/><path class="lb" d="M530 128 L486 112 M550 132 L588 108 M530 160 L502 156"/></g>' +
+      '<ellipse class="glow" cx="540" cy="112" rx="38" ry="40"/><ellipse class="hole" cx="540" cy="112" rx="7" ry="9"/>';
+  } else {
+    /* inside the rosebush (Ch. 9): a trail, four thorny branches, and the arched doorway lined with stone */
+    var BX = [150, 250, 350, 446];
+    for (k = 0; k < 4; k++) {
+      var th = ''; for (var t = 0; t < 6; t++) th += '<path class="th" d="M' + (t % 2 ? 3 : -3) + ' ' + (28 + t * 28) + ' l' + (t % 2 ? 11 : -11) + ' -7 l' + (t % 2 ? -8 : 8) + ' 13 Z"/>';
+      pts += '<g transform="translate(' + BX[k] + ' 14)"><g class="pt br" data-k="' + k + '"><path class="bh" d="M0 0 C16 54 -14 108 4 196"/>' + th +
+        '<path class="lf" d="M4 52 q20 -14 26 4 q-16 10 -26 -4 M-2 118 q-22 -12 -26 6 q16 8 26 -6"/><circle class="ro" cx="2" cy="84" r="9"/><circle class="ri" cx="2" cy="84" r="4"/></g></g>';
+    }
+    for (k = 0; k < 60; k++) bg += '<ellipse class="lv v' + (k % 3) + '" cx="' + ((k * 107) % 640) + '" cy="' + f((k * k * 7 + k * 31) % 78) + '" rx="' + (22 + k % 9) + '" ry="' + (13 + k % 5) + '"/>';
+    var ar = ''; for (k = 0; k < 7; k++) { var an = Math.PI * (1 - k / 6); ar += '<rect class="ss" x="-8" y="-7" width="16" height="14" rx="3" transform="translate(' + f(560 + 36 * Math.cos(an)) + ' ' + f(158 - 36 * Math.sin(an)) + ') rotate(' + f(90 - an * 180 / Math.PI) + ')"/>'; }
+    var svgIn = '<defs><linearGradient id="spkWyIn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E2A1C"/><stop offset="1" stop-color="#4C6B38"/></linearGradient><radialGradient id="spkWyGl"><stop offset="0" stop-color="#FFE7AE" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD978" stop-opacity=".45"/><stop offset="1" stop-color="#FFD978" stop-opacity="0"/></radialGradient></defs>' +
+      '<rect width="640" height="250" fill="url(#spkWyIn)"/><g>' + bg + '</g><path class="moss" d="M0 212 Q200 198 420 206 T640 200 V250 H0 Z"/><path class="trail" d="M0 238 Q220 216 540 210 L586 210 Q300 226 60 250 H0 Z"/>' +
+      '<path class="mound" d="M492 212 Q500 108 560 104 Q622 108 632 212 Z"/><path class="door" d="M530 210 V160 Q530 130 560 130 Q590 130 590 160 V210 Z"/><ellipse class="glow" cx="560" cy="180" rx="74" ry="66"/>' +
+      '<g><rect class="ss" x="515" y="166" width="15" height="20" rx="3"/><rect class="ss" x="515" y="189" width="15" height="21" rx="3"/><rect class="ss" x="590" y="166" width="15" height="20" rx="3"/><rect class="ss" x="590" y="189" width="15" height="21" rx="3"/>' + ar + '</g>';
+  }
+  var svg = '<svg class="spk-wy-svg" viewBox="0 0 640 250" role="img" aria-label="' + (second ? 'A dark path under a rosebush. Four thorny branches hang across the way to a small stone doorway.' : 'A forest at dusk, seen from the air. A dotted line runs from a garden patch, over a river, to a tall old tree.') + '">' + svgIn + (second ? '<g class="pts">' + pts + '</g>' : pts) + '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-way';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'The Way to the Rats') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-wy-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + (second ? 'branches moved.' : 'lights lit.') : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = second ? (cfg.win || 'The path is clear.')
+                         : (cfg.winDay || 'The way is lit.');
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Nicodemus's map and the maze (Mrs. Frisby, week 3): in lesson 3.1 each right word
+   moves the house one step closer to the lee of the stone (Ch. 13); in lesson 3.3 each
+   right word opens one gate of the maze (Ch. 16). Places and objects only. Same
+   mechanics as the pantry. ── */
+WORDGAME.plan = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* lesson 1 of the week: Nicodemus's map, the house moves in four steps. Lesson 3: the maze, four gates */
+  var PER = 4, base = 0, second = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var pts = '', bg = '', k, x, y, POS, svgIn;
+  if (!second) {
+    /* the garden from above (Ch. 13): furrows curve around the big stone and leave a safe spot behind it */
+    POS = [[196, 176], [262, 200], [336, 202], [398, 172], [436, 126]];
+    for (k = 0; k < 13; k++) {
+      y = 28 + k * 16.4; var d = y - 126, push = Math.max(0, 62 - Math.abs(d)) * (d < 0 ? -1 : 1);
+      if (Math.abs(d) < 6) { bg += '<path class="fu" d="M44 ' + f(y) + ' H252"/><path class="fu" d="M508 ' + f(y) + ' H596"/>'; continue; }
+      bg += '<path class="fu" d="M44 ' + f(y) + ' H214 C260 ' + f(y) + ' 258 ' + f(y + push) + ' 312 ' + f(y + push) + ' H352 C430 ' + f(y + push) + ' 452 ' + f(y) + ' 506 ' + f(y) + ' H596"/>';
+    }
+    for (k = 1; k < 5; k++) pts += '<path class="gh" d="M' + POS[k - 1].join(' ') + ' L' + POS[k].join(' ') + '"/><g class="pt fp" data-k="' + (k - 1) + '"><circle cx="' + f((POS[k - 1][0] + POS[k][0]) / 2) + '" cy="' + f((POS[k - 1][1] + POS[k][1]) / 2) + '" r="4"/></g>';
+    svgIn = '<rect class="tb" width="640" height="250"/><path class="pp" d="M24 14 L618 9 L622 238 L20 243 Z"/><g>' + bg + '</g>' +
+      '<path class="safe" d="M368 88 Q440 100 486 126 Q440 154 368 166 Z"/><path class="stone" d="M262 126 Q258 78 312 74 Q372 66 384 104 Q396 146 352 168 Q292 184 262 126 Z"/><path class="crk" d="M296 98 L318 116 L312 140 M340 92 L352 112"/>' +
+      '<g class="pts">' + pts + '</g><g class="mv"><rect class="hs" x="-19" y="-13" width="38" height="26" rx="2"/><rect class="hh" x="-12" y="-7" width="10" height="14"/><rect class="hh" x="3" y="-7" width="10" height="14"/></g>' +
+      '<text class="lb" x="323" y="60">big stone</text><text class="lb" x="520" y="98">safe spot</text><path class="ar" d="M512 104 L478 118"/><path class="pen" d="M566 226 L606 188 L612 194 L572 232 L562 236 Z"/>';
+  } else {
+    /* the maze (Ch. 16) from above: a straight way with four gates, and wrong turns off it that go nowhere */
+    POS = [[52, 126], [160, 126], [268, 126], [376, 126], [498, 126]];
+    var GX = [106, 214, 322, 430];
+    for (k = 0; k < 4; k++) pts += '<g class="pt gt" data-k="' + k + '"><rect class="gb" x="' + (GX[k] - 5) + '" y="102" width="10" height="48" rx="3"/><path class="gz" d="M' + (GX[k] - 2) + ' 108 l5 8 h-6 l6 10 h-6 l6 10 h-6 l4 8"/></g>';
+    svgIn = '<rect class="fl" width="640" height="250"/><path class="hl" d="M18 102 H470 V150 H18 Z M60 30 H96 V102 H60 Z M60 30 H190 V60 H60 Z M136 150 H172 V222 H136 Z M136 194 H288 V222 H136 Z M246 34 H282 V102 H246 Z M246 34 H400 V62 H246 Z M352 150 H388 V222 H352 Z M352 194 H456 V222 H352 Z"/>' +
+      '<path class="wl" d="M18 102 H60 V30 H190 V60 H96 V102 H246 V34 H400 V62 H282 V102 H470 M18 150 H136 V222 H288 V194 H172 V150 H352 V222 H456 V194 H388 V150 H470 M18 102 V150"/>' +
+      '<rect class="sky" x="470" y="0" width="170" height="250"/><path class="lawn" d="M470 118 Q540 104 640 116 V250 H470 Z"/><g class="bush"><circle cx="566" cy="112" r="20"/><circle cx="592" cy="106" r="24"/><circle cx="618" cy="114" r="20"/></g><circle class="sun" cx="604" cy="42" r="17"/><path class="wl" d="M470 0 V102 M470 150 V250"/>' +
+      '<g class="pts">' + pts + '</g><g class="mv"><circle class="ha" r="17"/><circle class="st" r="8"/></g>';
+  }
+  var svg = '<svg class="spk-pl-svg" viewBox="0 0 640 250" role="img" aria-label="' + (second ? 'A maze seen from above. Four gates block the way to a green lawn.' : 'A pencil map of a garden. Plow lines curve around a big stone and leave a safe spot behind it. A small block sits in the way of the plow.') + '">' + svgIn + '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-plan';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'Nicodemus’s Map') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-pl-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    var mv = box.querySelector('.mv'), at = POS[Math.min(4, full)];
+    if (mv) mv.style.transform = 'translate(' + at[0] + 'px,' + at[1] + 'px)';
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + (second ? 'gates open.' : 'moves made.') : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = second ? (cfg.win || 'All four gates are open.')
+                         : (cfg.winDay || 'The house is safe behind the stone.');
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── The rats' plow and the first field (Mrs. Frisby, week 4): in lesson 4.1 each right word
+   adds one part to the plow (Ch. 20); in lesson 4.3 each right word plants one row in
+   Thorn Valley (Ch. 22). Places and objects only. Same mechanics as the pantry. ── */
+WORDGAME.valley = function (cfg, act, game, W) {
+  var day = dayNum(LESSON.day);
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* lesson 1 of the week: the workshop, four parts of the plow. Lesson 3: the clearing in the valley, four rows */
+  var PER = 4, base = 0, second = day >= 3, f = function (n) { return (+n).toFixed(1); };
+  var pts = '', bg = '', k, x, svgIn;
+  if (!second) {
+    /* the rats' workshop (Ch. 20): a cave with light bulbs, a bench, and a plow that comes together on it */
+    for (k = 0; k < 5; k++) { x = 80 + k * 120; bg += '<path class="wr" d="M' + x + ' 0 V' + (22 + (k % 2) * 8) + '"/><circle class="gl" cx="' + x + '" cy="' + (32 + (k % 2) * 8) + '" r="24"/><circle class="bu" cx="' + x + '" cy="' + (32 + (k % 2) * 8) + '" r="8"/>'; }
+    var BODY = 'M196 176 C226 116 300 92 398 96 L404 122 C326 122 270 144 246 182 Z', PT = 'M196 176 L246 182 L172 202 Z', RING = 'M318 92 a16 16 0 1 1 26 0', ROPE = 'M344 74 C404 46 470 88 520 132';
+    svgIn = '<rect class="rk" width="640" height="250"/><path class="cr" d="M0 70 L46 96 L30 140 M640 60 L590 92 L612 150 M150 60 L176 84"/>' + bg +
+      '<rect class="bn" x="96" y="202" width="452" height="16" rx="3"/><path class="bl" d="M128 218 V250 M516 218 V250"/>' +
+      '<g class="gh"><path d="' + BODY + '"/><path d="' + PT + '"/><path d="' + RING + '"/><path d="' + ROPE + '"/></g>' +
+      '<g class="pts"><g class="pt" data-k="0"><path class="wd" d="' + BODY + '"/><path class="wg" d="M240 160 C272 126 326 110 392 110 M258 164 C288 136 336 120 396 118"/></g>' +
+      '<g class="pt" data-k="1"><path class="mt" d="' + PT + '"/><circle class="rv" cx="214" cy="180" r="2.6"/><circle class="rv" cx="229" cy="182" r="2.6"/></g>' +
+      '<g class="pt" data-k="2"><path class="rg" d="' + RING + '"/></g>' +
+      '<g class="pt" data-k="3"><path class="ro" d="' + ROPE + '"/><path class="hr" d="M520 132 q-20 10 -14 34 q14 14 28 0 q8 -24 -14 -34 M520 132 q22 2 34 26 q-4 18 -22 14"/></g></g>';
+  } else {
+    /* the clearing in Thorn Valley (Ch. 22): cliffs all around, a pond, and four rows waiting for seeds */
+    for (k = 0; k < 4; k++) {
+      var y = 152 + k * 25, x0 = 92 - k * 16, x1 = 420 + k * 14, n = 9 + k; pts += '<g class="pt" data-k="' + k + '">';
+      for (x = 0; x < n; x++) { var cx = x0 + 14 + x * (x1 - x0 - 28) / (n - 1), h = 11 + k * 2.4; pts += '<path class="sp" d="M' + f(cx) + ' ' + y + ' V' + f(y - h) + ' M' + f(cx) + ' ' + f(y - h * .55) + ' q-8 -1 -9 -9 q8 0 9 9 M' + f(cx) + ' ' + f(y - h * .7) + ' q8 -1 9 -9 q-8 0 -9 9"/>'; }
+      pts += '</g>'; bg += '<path class="rw" d="M' + x0 + ' ' + y + ' H' + x1 + '"/>';
+    }
+    svgIn = '<rect class="sk" width="640" height="250"/><circle class="su" cx="520" cy="38" r="18"/><path class="m1" d="M0 96 L70 34 L132 78 L214 18 L300 82 L378 30 L462 86 L548 40 L640 98 V250 H0 Z"/><path class="m2" d="M0 118 L60 92 L150 112 L260 88 L360 110 L470 90 L560 112 L640 94 V250 H0 Z"/>' +
+      '<path class="tr" d="M8 128 l12 -30 l12 30 Z M34 130 l11 -26 l11 26 Z M566 128 l12 -32 l12 32 Z M592 130 l12 -28 l12 28 Z M540 128 l10 -22 l10 22 Z"/><rect class="gs" y="126" width="640" height="124"/><ellipse class="po" cx="560" cy="176" rx="66" ry="25"/><path class="rp" d="M526 172 h28 M556 184 h34"/>' +
+      '<path class="so" d="M96 134 H416 L484 238 H34 Z"/>' + bg + '<g class="pts">' + pts + '</g>';
+  }
+  var svg = '<svg class="spk-vl-svg" viewBox="0 0 640 250" role="img" aria-label="' + (second ? 'A green valley with steep mountains all around, a pond, and a dirt field with four empty rows.' : 'A workshop in a cave, lit by light bulbs. A small plow is being built on the workbench.') + '">' + svgIn + '</svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-valley';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'The Rats’ Workshop') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-vl-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + (second ? 'words planted.' : 'words built.') : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = second ? (cfg.win || 'All four rows are planted.')
+                         : (cfg.winDay || 'The plow is finished.');
+    box.classList.add('done'); if (second) box.classList.add('free');
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Move the house (Mrs. Frisby, week 5): in lesson 5.1 each right word is one step of moving the
+   cement block to its new hole behind the stone (Ch. 25): towers up, lift, roll, lower.
+   Things and places only. Same mechanics as the pantry. ── */
+WORDGAME.heave = function (cfg, act, game, W) {
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* a side view of the garden at night: the old hole, the big stone, and the new hole behind it (Ch. 25) */
+  var PER = 4, base = 0, second = false, POS = [[0, 0], [0, 0], [0, -62], [346, -62], [346, 0]], k;
+  function tower(x) { return '<path class="tw" d="M' + x + ' 152 V62 M' + (x + 122) + ' 152 V62"/><path class="ld" d="M' + (x - 5) + ' 84 h10 M' + (x - 5) + ' 106 h10 M' + (x - 5) + ' 128 h10 M' + (x + 117) + ' 84 h10 M' + (x + 117) + ' 106 h10 M' + (x + 117) + ' 128 h10"/><path class="br" d="M' + (x - 12) + ' 60 H' + (x + 134) + '"/><circle class="pu" cx="' + (x + 38) + '" cy="68" r="7"/><circle class="pu" cx="' + (x + 84) + '" cy="68" r="7"/>'; }
+  var stars = ''; [[40, 26], [118, 48], [196, 20], [262, 40], [330, 18], [408, 46], [470, 22], [612, 30], [590, 62], [24, 70]].forEach(function (q) { stars += '<circle class="st" cx="' + q[0] + '" cy="' + q[1] + '" r="1.8"/>'; });
+  var svg = '<svg class="spk-hv-svg" viewBox="0 0 640 250" role="img" aria-label="A garden at night. Mrs. Frisby’s house is a cement block sitting in a hole. A new hole is ready on the other side of a big stone.">' +
+    '<rect class="sk" width="640" height="250"/>' + stars + '<circle class="mo" cx="540" cy="38" r="20"/><path class="hl" d="M0 128 C120 104 220 122 320 112 C430 102 540 124 640 108 V160 H0 Z"/>' +
+    '<path class="bg" d="M262 154 C254 96 292 60 330 62 C374 64 402 104 396 154 Z"/><path class="bs" d="M286 142 C284 108 304 82 326 80"/>' +
+    '<rect class="so" y="150" width="640" height="100"/><path class="gr" d="M0 150 H640"/><path class="ho" d="M66 150 V216 H174 V150 Z M412 150 V216 H520 V150 Z"/>' +
+    '<g class="pt" data-k="0">' + tower(59) + '</g><g class="pt" data-k="2">' + tower(405) + '</g>' +
+    '<g class="mv"><g class="pt" data-k="1"><circle class="ro" cx="88" cy="219" r="6"/><circle class="ro" cx="120" cy="219" r="6"/><circle class="ro" cx="152" cy="219" r="6"/></g>' +
+    '<rect class="bk" x="74" y="158" width="92" height="54" rx="4"/><ellipse class="ov" cx="98" cy="185" rx="13" ry="17"/><ellipse class="ov" cx="142" cy="185" rx="13" ry="17"/></g>' +
+    '<g class="pt" data-k="3"><path class="tu" d="M540 150 q-4 -22 -14 -28 M540 150 q0 -26 2 -34 M540 150 q6 -20 16 -26 M548 150 q8 -14 18 -16"/><ellipse class="lt" cx="528" cy="150" rx="10" ry="6"/></g></svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-heave';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'One Night to Do It') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-hv-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    var mv = box.querySelector('.mv'), at = POS[Math.min(4, full)];
+    if (mv) mv.style.transform = 'translate(' + at[0] + 'px,' + at[1] + 'px)';
+    if (mv) mv.querySelectorAll('.ro').forEach(function (r) { r.style.opacity = full >= 4 ? 0 : 1; });   /* the rollers come out at the end */
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + 'steps done.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = cfg.winDay || cfg.win || 'The house is safe.';
+    box.classList.add('done'); 
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
+/* ── Put the book together (week 6, publishing week): in lesson 6.1 each right base word adds one part
+   to a book: pages, thread, cover, title. Same mechanics as the pantry. ── */
+WORDGAME.bindery = function (cfg, act, game, W) {
+  var KEY = 'oao.g4ela.wg.' + LID;
+  var placed = (Sparkle.get(KEY, []) || []).filter(function (i) { return i >= 0 && i < W.length; });
+  var M = cfg.meanings || {};
+  var stones = []; W.forEach(function (w) { if (stones.indexOf(w.a) < 0) stones.push(w.a); });
+  game.classList.add('spk-hide');
+  var lead = game.previousElementSibling;
+  if (lead && lead.classList.contains('callout')) lead.classList.add('spk-hide');
+
+  /* a workbench by a window, with a book that comes together on it: pages, thread, cover, title and ribbon */
+  var PER = 4, base = 0;
+  var svg = '<svg class="spk-bb-svg" viewBox="0 0 640 250" role="img" aria-label="A wooden workbench by a window. A book is being put together on it.">' +
+    '<rect class="wl" width="640" height="250"/><rect class="wn" x="42" y="22" width="132" height="112" rx="4"/><path class="hi" d="M44 112 C80 92 130 116 172 96 V132 H44 Z"/><path class="wf" d="M42 22 H174 V134 H42 Z M108 22 V134 M42 78 H174"/>' +
+    '<rect class="bn" y="204" width="640" height="46"/><path class="gn" d="M0 218 H640 M0 234 H640"/>' +
+    '<path class="jr" d="M516 160 h44 v44 h-44 Z"/><path class="pc" d="M526 160 L520 112 M538 160 V104 M550 160 L558 116"/><circle class="sp" cx="96" cy="190" r="14"/><circle class="sq" cx="96" cy="190" r="5"/>' +
+    '<g class="gh"><rect x="222" y="62" width="196" height="142" rx="6"/></g>' +
+    '<g class="pt" data-k="0"><rect class="pa" x="232" y="68" width="192" height="130" rx="3"/><path class="ln" d="M262 92 H400 M262 108 H392 M262 124 H400 M262 140 H380 M262 156 H398 M262 172 H350"/></g>' +
+    '<g class="pt" data-k="1"><path class="th" d="M242 76 V92 M242 100 V116 M242 124 V140 M242 148 V164 M242 172 V188"/></g>' +
+    '<g class="pt" data-k="2"><path class="cv" d="M222 68 q0 -8 8 -8 H424 q6 0 6 6 V198 q0 6 -6 6 H230 q-8 0 -8 -8 Z"/><path class="cs" d="M246 60 V204"/><rect class="ce" x="258" y="72" width="160" height="120" rx="4"/></g>' +
+    '<g class="pt" data-k="3"><rect class="lb" x="282" y="92" width="112" height="46" rx="4"/><text class="tx" x="338" y="112" text-anchor="middle">A True</text><text class="tx" x="338" y="130" text-anchor="middle">Story</text><path class="st" d="M338 150 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 Z"/><path class="rb" d="M396 60 V46 h12 V60 M396 204 v22 l6 -6 l6 6 v-22"/></g></svg>';
+
+  var box = document.createElement('div');
+  box.className = 'spk-wg spk-bindery';
+  box.innerHTML =
+    '<div class="spk-wg-head"><span class="spk-wg-kicker">' + esc(cfg.kicker || 'The Book Bench') + '</span>' +
+      '<span class="spk-wg-h">' + esc(cfg.h || 'One step at a time') + '</span></div>' +
+    wgWhy(cfg.why) +
+    (cfg.voice ? '<p class="spk-wg-voice">' + esc(cfg.voice) + '</p>' : '') +
+    '<div class="spk-bb-scene">' + svg + '</div>' +
+    '<p class="spk-wg-ct" aria-live="polite"></p>' +
+    '<div class="spk-br-stones" role="group" aria-label="Word parts">' +
+      stones.map(function (a) {
+        return '<button type="button" class="spk-br-stone" data-a="' + esc(a) + '"><b>' + esc(a) + '</b>' +
+               (M[a] ? '<small>' + esc(M[a]) + '</small>' : '') + '</button>';
+      }).join('') + '</div>' +
+    '<div class="spk-br-pile">' +
+      W.map(function (w, i) {
+        var pre = '', post = '', seen = false;
+        [].forEach.call(w.inp.parentNode.childNodes, function (n) {
+          if (n === w.inp) { seen = true; return; }
+          var t = n.textContent || ''; if (seen) post += t; else pre += t;
+        });
+        post = post.split(/\s+[—–-]\s+/)[0].trim(); pre = pre.trim();
+        return '<button type="button" class="spk-br-card" data-i="' + i + '">' +
+               '<span class="w">' + (pre ? '<b>' + esc(pre) + '</b>' : '') + '<span class="blank">?</span>' + (post ? '<b>' + esc(post) + '</b>' : '') + '</span>' +
+               '<small>' + esc(w.m) + '</small><span class="spk-wg-miss"></span></button>';
+      }).join('') + '</div>' +
+    '<div class="spk-wg-win" hidden></div>';
+  game.parentNode.insertBefore(box, game);
+
+  function paint(fresh) {
+    var full = base + (placed.length === W.length ? PER : Math.min(PER, placed.length));
+    box.querySelectorAll('.pt').forEach(function (el) {
+      var k = +el.getAttribute('data-k');
+      el.classList.toggle('on', k < full); el.classList.toggle('old', k < base);
+      if (fresh && k === full - 1 && !REDUCED) { el.classList.remove('pop'); void el.getBoundingClientRect(); el.classList.add('pop'); }
+    });
+  }
+  function count() {
+    var n = placed.length;
+    box.querySelector('.spk-wg-ct').innerHTML = n < W.length
+      ? '<b>' + n + ' of ' + W.length + '</b> ' + 'parts added.' : '';
+  }
+  function setCard(i) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    card.classList.add('placed'); card.disabled = true;
+    card.querySelector('.blank').textContent = w.a;
+    card.querySelector('.spk-wg-miss').innerHTML = '';
+  }
+  function finish(quiet) {
+    W.forEach(function (w) { w.inp.value = w.a; });
+    var btn = game.querySelector('.fillin-check-btn');
+    try { if (quiet) _origCheckFillIn(btn); else window.checkFillIn(btn); } catch (e) {}
+    var win = box.querySelector('.spk-wg-win');
+    win.hidden = false;
+    win.innerHTML = cfg.winDay || cfg.win || 'The book is finished.';
+    box.classList.add('done'); 
+    paint(false);
+    if (!quiet) setTimeout(function () { wgSfx('win'); }, 350);
+  }
+  function miss(i, a) {
+    var w = W[i], card = box.querySelector('.spk-br-card[data-i="' + i + '"]');
+    var line = (cfg.miss || {})[w.id] ||
+      ('Not quite. Try <b>' + esc(a) + '</b> in the blank and read the word out loud. Does it look like a word you know? Read the meaning again: <i>' + esc(w.m) + '</i>.');
+    card.querySelector('.spk-wg-miss').innerHTML = line;
+    card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope');
+    wgSfx('bonk');
+  }
+  var selStone = null, selCard = null;
+  function clearSel() { selStone = selCard = null; box.querySelectorAll('.sel').forEach(function (e) { e.classList.remove('sel'); }); }
+  function tryPlace(i, a) {
+    if (placed.indexOf(i) >= 0) return;
+    if (W[i].a === a) {
+      placed.push(i); Sparkle.set(KEY, placed);
+      setCard(i); paint(true); wgSfx('thud'); count();
+      if (placed.length === W.length) finish(false);
+    } else miss(i, a);
+    clearSel();
+  }
+  box.querySelectorAll('.spk-br-stone').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b._dragged) { b._dragged = false; return; }
+      var a = b.getAttribute('data-a');
+      if (selCard !== null) { tryPlace(selCard, a); return; }
+      var on = selStone !== a; clearSel(); if (on) { selStone = a; b.classList.add('sel'); }
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      var a = b.getAttribute('data-a'), sx = e.clientX, sy = e.clientY, ghost = null;
+      function move(ev) {
+        if (!ghost && Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 8) return;
+        if (!ghost) { ghost = b.cloneNode(true); ghost.className = 'spk-br-stone spk-br-ghost'; document.body.appendChild(ghost); }
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) c.classList.add('over');
+        ev.preventDefault();
+      }
+      function up(ev) {
+        document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up);
+        if (!ghost) return;
+        ghost.remove(); b._dragged = true; setTimeout(function () { b._dragged = false; }, 50);
+        box.querySelectorAll('.spk-br-card.over').forEach(function (c) { c.classList.remove('over'); });
+        var t = document.elementFromPoint(ev.clientX, ev.clientY), c = t && t.closest && t.closest('.spk-br-card');
+        if (c && !c.disabled) tryPlace(+c.getAttribute('data-i'), a);
+      }
+      document.addEventListener('pointermove', move, { passive: false });
+      document.addEventListener('pointerup', up);
+    });
+  });
+  box.querySelectorAll('.spk-br-card').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var i = +c.getAttribute('data-i');
+      if (selStone) { tryPlace(i, selStone); return; }
+      var on = selCard !== i; clearSel(); if (on) { selCard = i; c.classList.add('sel'); }
+    });
+  });
+  placed.forEach(setCard);
+  paint(false); count();
+  if (placed.length === W.length) finish(true);
+};
+
 /* ── Fill the Treasure Chamber (Prince Caspian, weeks 26–30; Bethany, Nov 19 2026).
    The children find the ruined castle's treasure chamber in Ch. 2: a dark vault with
    empty niches in its walls. Each right word part sets one treasure back in its niche,
@@ -3596,6 +4593,7 @@ var GUIDE_NOTE = null;   /* what the Watch block used to say */
    text-to-speech reader — two voices at once is the worst outcome */
 var _nowPlaying = null;
 function audioStopAll(except) {
+  if (typeof g4wHush === 'function') g4wHush();
   if (_nowPlaying && _nowPlaying !== except) { try { _nowPlaying.pause(); } catch (e) {} }
   try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
 }
@@ -3961,6 +4959,7 @@ var _GENERIC = /^(chapter|copia|copywork|dol|grammar|morph|poetry|read|rwm|shelf
 function speakerOf(slot) {
   var m = /(?:^|\/)guide\/([a-z-]+)\//.exec(mediaPath(slot) || slot.src || '');
   if (!m || _GENERIC.test(m[1])) return '';
+  if (m[1] === 'narrator') return 'Grete';   /* weeks 15-19: the folder says narrator, students know her as Grete */
   return m[1].charAt(0).toUpperCase() + m[1].slice(1);
 }
 
@@ -4272,13 +5271,13 @@ function hookGather() {
     var copia = ['journal-copia1', 'journal-copia2', 'journal-copia3']
       .map(function (id) { var e = document.getElementById(id); return e && e.value.trim() ? e.value.trim() : null; })
       .filter(Boolean);
-    if (copia.length) {
+    if (copia.length && !window.OAO_TURNIN) {
       extra += '\n✎ COPIA — SAY IT THREE WAYS\n────────────────\n';
       copia.forEach(function (c, i) { extra += (i + 1) + '. ' + c + '\n'; });
     }
     /* the boxes the layer added (the DOL fix, reading notes, other on-page
        answers) go into what the student copies and turns in */
-    var added = Array.prototype.filter.call(document.querySelectorAll('textarea.spk-onpage'), function (e) { return e.value.trim(); });
+    var added = window.OAO_TURNIN ? [] : Array.prototype.filter.call(document.querySelectorAll('textarea.spk-onpage'), function (e) { return e.value.trim(); });
     if (added.length) {
       extra += '\n📝 MORE OF MY WORK\n────────────────\n';
       added.forEach(function (e) { extra += (e.getAttribute('data-label') || e.id) + '\n' + e.value.trim() + '\n\n'; });
@@ -5168,7 +6167,7 @@ function buildLens4() {
   var _o = window.gatherAnswers;
   if (typeof _o === 'function') window.gatherAnswers = function () {
     var r = _o.apply(this, arguments), out = document.getElementById('gatheredOutput');
-    if (out && typeof pick === 'number') out.value += '\n🔍 MY READING LENS\n────────────────\nLens: ' + lenses[pick].name + '\n' + ((ta && ta.value.trim()) || '(no answer)') + '\n';
+    if (out && !window.OAO_TURNIN && typeof pick === 'number') out.value += '\n🔍 MY READING LENS\n────────────────\nLens: ' + lenses[pick].name + '\n' + ((ta && ta.value.trim()) || '(no answer)') + '\n';
     return r;
   };
   paint();
@@ -5254,7 +6253,7 @@ function buildVirtue4() {
   var _o = window.gatherAnswers;
   if (typeof _o === 'function') window.gatherAnswers = function () {
     var r = _o.apply(this, arguments), o = document.getElementById('gatheredOutput');
-    if (o) {
+    if (o && !window.OAO_TURNIN) {
       var t = '';
       if (V.kind === 'sort') V.items.forEach(function (it, i) { if (mine.sort && mine.sort[i] !== undefined) t += (mine.sort[i] === it.ok ? '✅ ' : '⬜ ') + it.t + '\n'; });
       else if (V.kind === 'pillars') { V.items.forEach(function (it, i) { if (mine.pil && mine.pil[i]) t += ((it.ok || []).indexOf(mine.pil[i]) >= 0 ? '✅ ' : '⬜ ') + mine.pil[i] + ': ' + it.t + '\n'; }); if (mine.why && mine.why.trim()) t += mine.why.trim() + '\n'; }
@@ -5263,6 +6262,513 @@ function buildVirtue4() {
     }
     return r;
   };
+}
+
+/* ══════════════════════════════════════════════════════════════
+   WRITER'S WORKSHOP ROUTINE (Dec 23 2026), ported from 3rd grade's approved version (g4w-sparkle.js, weeks 18-32).
+   On ONLY when a lesson's DATA has a "ww" block, so every other week is untouched. Built by tools/ww_g4/ww.py.
+     DATA.ww = { who: { guide: {name, pitch, rate}, writer: {...} },   the book's guide and the page's example writer
+                 demo: { title, doc, moves: [{who, act, say, find, text}], end, ask },
+                 guess: [{ id, q, opts: [{t, ok, why}] }],
+                 studio: { boxes, label, glasses, mic }, check: { box, title, items, next, min },
+                 carry: [{ lid, title }], carryTitle, carryNone }
+   Demo lines use the browser's voice until clips exist (demo.clips, demo.endClip, ask.clip, ask.clips).
+   Everything saved stays on this computer (keys oao.g4ela.ww.*).
+   ══════════════════════════════════════════════════════════════ */
+var G4W_WHO = { guide: { name: 'Grete', pitch: 0.95, rate: 0.9 }, writer: { name: 'Sam', pitch: 1.2, rate: 0.97 }, me: { name: 'You', pitch: 1, rate: 1 } };
+var G4W_NB = 'oao.g4ela.ww.nb';
+/* portraits from Bethany (Dec 28 2026). The letter stays underneath, so it shows if a picture can't load. */
+var G4W_PICS = { Sam: 'sam', June: 'june' };
+function g4wFace(who, size) {
+  var art = G4W_PICS[G4W_WHO[who].name], pic = art ? '<img src="assets/companions/' + art + '.jpg" alt="" onerror="this.remove()">' : '';
+  if (pic) size = Math.round(size * 1.3);
+  return '<span class="g4w-face g4w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' + esc(G4W_WHO[who].name.charAt(0)) + pic + '</span>';
+}
+function g4wSay(text, who, done) {
+  var w = G4W_WHO[who] || G4W_WHO.guide;
+  if (!('speechSynthesis' in window)) { if (done) done(); return; }
+  try {
+    var q = speechSynthesis; q.cancel();
+    var u = new SpeechSynthesisUtterance(text), v = q.getVoices().filter(function (x) { return /^en(-|_)US/i.test(x.lang); });
+    var want = who === 'writer' || w.male ? /Guy|Andrew|Brian|David|Mark|Alex|Fred|(^|\W)Male/i : /Aria|Jenny|Ava|Samantha|Zira|Google US English/i;
+    var pick = v.filter(function (x) { return want.test(x.name); })[0] || v[0];
+    if (pick) u.voice = pick; u.pitch = w.pitch; u.rate = w.rate;
+    u.onend = u.onerror = function () { if (done) done(); };
+    q.speak(u);
+  } catch (e) { if (done) done(); }
+}
+/* a recorded Workshop line (tools/ww_g4/attach_ww.py puts the paths in DATA). No file: the browser voice reads it.
+   g4wHush stops both kinds. */
+var _g4wAu = null;
+function g4wHush() {
+  var a = _g4wAu; _g4wAu = null; if (a) { try { a.pause(); } catch (e) {} }
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+}
+function g4wPlay(src, text, who, done) {
+  g4wHush(); if (_nowPlaying) { try { _nowPlaying.pause(); } catch (e) {} }
+  if (!src) { g4wSay(text, who, done); return; }
+  var a = new Audio(src), fell = false; _g4wAu = a;
+  var fall = function () { if (fell || _g4wAu !== a) return; fell = true; _g4wAu = null; if (text) g4wSay(text, who, done); else if (done) done(); };
+  a.onended = function () { if (_g4wAu === a) { _g4wAu = null; if (done) done(); } };
+  a.onerror = fall; var p = a.play(); if (p && p.catch) p.catch(fall);
+}
+function g4wSpeak(text, onWord, onEnd) {
+  if (!('speechSynthesis' in window)) { if (onEnd) onEnd(); return null; }
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  var vs = speechSynthesis.getVoices(), pref = [/Natural/i, /Aria/i, /Jenny/i, /Samantha/i, /Google US English/i, /Zira/i];
+  var en = vs.filter(function (v) { return /^en(-|_)US/i.test(v.lang); });
+  for (var i = 0; i < pref.length && !u.voice; i++) { var hit = en.filter(function (v) { return pref[i].test(v.name); })[0]; if (hit) u.voice = hit; }
+  if (!u.voice && en[0]) u.voice = en[0];
+  u.rate = 0.9; u.pitch = 1.05;
+  if (onWord) u.onboundary = function (e) { if (e.name === 'word' || e.name === undefined) onWord(e.charIndex); };
+  u.onend = u.onerror = function () { if (onEnd) onEnd(); };
+  speechSynthesis.speak(u);
+  return u;
+}
+function g4wWords(text) { var out = [], re = /\S+/g, m; while ((m = re.exec(text))) out.push({ w: m[0], i: m.index }); return out; }
+var G4W_TIRED = {
+  big: [['enormous', 'an enormous bulletin board'], ['huge', 'a huge wave'], ['giant', 'a giant pancake'], ['gigantic', 'a gigantic dog']],
+  small: [['tiny', 'a tiny bird'], ['little', 'a little nest'], ['teeny', 'a teeny bug']],
+  good: [['great', 'a great day'], ['wonderful', 'a wonderful surprise'], ['kind', 'a kind friend'], ['tasty', 'a tasty pancake']],
+  bad: [['awful', 'an awful smell'], ['terrible', 'a terrible storm'], ['scary', 'a scary noise']],
+  said: [['shouted', '“Look!” he shouted.'], ['whispered', 'She whispered a secret.'], ['asked', '“Why?” I asked.'], ['laughed', '“Ha!” Dad laughed.'], ['cried', '“Help!” she cried.']],
+  went: [['ran', 'I ran outside.'], ['hurried', 'We hurried home.'], ['walked', 'I walked to the door.'], ['raced', 'He raced down the hall.']],
+  got: [['grabbed', 'I grabbed my coat.'], ['found', 'I found a shell.'], ['picked up', 'I picked up the bird.']],
+  happy: [['glad', 'I was glad to see her.'], ['excited', 'I was excited to go.'], ['proud', 'I felt proud.'], ['thrilled', 'She was thrilled!']],
+  sad: [['upset', 'I was upset.'], ['gloomy', 'a gloomy day'], ['heartbroken', 'He was heartbroken.']],
+  scared: [['afraid', 'I was afraid of the dark.'], ['nervous', 'My hands felt nervous.'], ['frightened', 'The cat looked frightened.']],
+  nice: [['friendly', 'a friendly neighbor'], ['kind', 'a kind nurse'], ['gentle', 'a gentle voice']],
+  fun: [['exciting', 'an exciting ride'], ['silly', 'a silly game'], ['amazing', 'an amazing trip']],
+  looked: [['stared', 'I stared at the bird.'], ['peeked', 'I peeked under the bed.'], ['noticed', 'I noticed a crack.']],
+  very: [['really', 'really fast'], ['super', 'super loud']],
+  things: [['toys', 'my toys'], ['tools', 'Dad’s tools'], ['clothes', 'my clothes']],
+  stuff: [['toys', 'my toys'], ['snacks', 'our snacks'], ['books', 'my books']]
+};
+var G4W_GLASS_Q = {
+  capital: 'Does this sentence start with a capital letter?',
+  endmark: 'How does this sentence end? Does it need a period, a question mark or an exclamation point?',
+  i: 'When you write about yourself, how do you write the word I?',
+  andthen: 'You used “and then” a lot. Could some of these start new sentences?',
+  repeat: 'You used this word three times or more. Could you use a different word for one of them?',
+  samestart: 'These sentences start the same way. Could you start one a different way?',
+  long: 'This sentence is very long. Is it really two sentences?'
+};
+var G4W_STOP = /^(the|and|then|that|this|with|they|were|have|from|when|what|there|their|very|just|into|your|said|went|was|for|but|she|her|his|him|you|are|had|not|all|our|one|two|got|out|saw)$/i;
+function g4wGlasses(text, rules) {
+  var marks = [], on = {}; (rules || []).forEach(function (r) { on[r] = 1; });
+  var sents = [], re = /[^.!?\n]+[.!?]*["”’]?/g, m;
+  while ((m = re.exec(text))) { var s = m[0], lead = s.match(/^\s*/)[0].length; if (s.trim()) sents.push({ t: s.trim(), i: m.index + lead, end: m.index + s.replace(/\s+$/, '').length }); }
+  sents.forEach(function (s, k) {
+    var fw = s.t.match(/^["“‘(]*([A-Za-z]+)/);
+    if (on.capital && fw && /^[a-z]/.test(fw[1])) { var off = s.t.indexOf(fw[1]); marks.push({ a: s.i + off, b: s.i + off + fw[1].length, r: 'capital' }); }
+    if (on.endmark && !/[.!?]["”’]?$/.test(s.t)) { var lw = s.t.match(/(\S+)$/); if (lw) marks.push({ a: s.end - lw[1].length, b: s.end, r: 'endmark' }); }
+    if (on.long && s.t.split(/\s+/).length > 25) { var f = s.t.match(/^\S+/)[0]; marks.push({ a: s.i, b: s.i + f.length, r: 'long' }); }
+  });
+  if (on.i) { var ri = /(^|[^A-Za-z’'])(i)(?=$|[^A-Za-z’'])/g; while ((m = ri.exec(text))) marks.push({ a: m.index + m[1].length, b: m.index + m[1].length + 1, r: 'i' }); }
+  if (on.andthen) { var at = [], ra = /\band then\b/gi; while ((m = ra.exec(text))) at.push({ a: m.index, b: m.index + m[0].length, r: 'andthen' }); if (at.length >= 2) marks = marks.concat(at); }
+  if (on.repeat) {
+    var cnt = {}, rw = /[A-Za-z’']+/g, ws = [];
+    while ((m = rw.exec(text))) { var w = m[0].toLowerCase(); if (w.length < 4 || G4W_STOP.test(w)) continue; ws.push({ w: w, a: m.index, b: m.index + m[0].length }); cnt[w] = (cnt[w] || 0) + 1; }
+    ws.forEach(function (x) { if (cnt[x.w] >= 3) marks.push({ a: x.a, b: x.b, r: 'repeat', w: x.w }); });
+  }
+  if (on.samestart) {
+    for (var k = 0; k + 2 < sents.length; k++) {
+      var f0 = (sents[k].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase();
+      if (f0 && [1, 2].every(function (d) { return ((sents[k + d].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase() === f0); })) {
+        [0, 1, 2].forEach(function (d) { marks.push({ a: sents[k + d].i, b: sents[k + d].i + f0.length, r: 'samestart' }); });
+      }
+    }
+  }
+  marks.sort(function (x, y) { return x.a - y.a || y.b - x.b; });
+  var out = [], last = -1; marks.forEach(function (x) { if (x.a >= last) { out.push(x); last = x.b; } });
+  return out;
+}
+function g4wMarkHTML(text, marks, cls) {
+  var h = '', p = 0;
+  marks.forEach(function (x, n) { h += esc(text.slice(p, x.a)) + '<mark class="' + cls + '" data-n="' + n + '" tabindex="0" role="button">' + esc(text.slice(x.a, x.b)) + '</mark>'; p = x.b; });
+  return (h + esc(text.slice(p))).replace(/\n/g, '<br>');
+}
+function g4wDiff(a, b) {   /* word-level LCS: [{t, k:'same'|'del'|'add'}] */
+  var A = a.split(/(\s+)/).filter(Boolean), B = b.split(/(\s+)/).filter(Boolean), n = A.length, m = B.length;
+  if (n * m > 400000) return [{ t: a, k: 'del' }, { t: ' ', k: 'same' }, { t: b, k: 'add' }];
+  var L = []; for (var i = 0; i <= n; i++) { L.push(new Array(m + 1).fill(0)); }
+  for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  var out = []; i = 0; j = 0;
+  while (i < n && j < m) { if (A[i] === B[j]) { out.push({ t: A[i], k: 'same' }); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) { out.push({ t: A[i++], k: 'del' }); } else { out.push({ t: B[j++], k: 'add' }); } }
+  while (i < n) out.push({ t: A[i++], k: 'del' }); while (j < m) out.push({ t: B[j++], k: 'add' });
+  return out;
+}
+function g4wMountStudio(ta, cfg) {
+  if (!ta || ta._studio) return; ta._studio = 1; cfg = cfg || {};
+  var KEY = 'oao.g4ela.ww.st.' + LID + '.' + ta.id;
+  var wrap = document.createElement('div'); wrap.className = 'g4w-st';
+  var tools = [['bold', '<b>B</b>', 'Bold'], ['italic', '<i>I</i>', 'Italic'], ['underline', '<u>U</u>', 'Underline'], ['insertUnorderedList', '•&nbsp;List', 'Bulleted list'], ['undo', '↶', 'Undo'], ['redo', '↷', 'Redo']];
+  wrap.innerHTML = '<div class="g4w-st-bar" role="toolbar" aria-label="Writing tools">' +
+    tools.map(function (t) { return '<button type="button" class="g4w-st-b" data-cmd="' + t[0] + '" aria-label="' + t[2] + '" title="' + t[2] + '">' + t[1] + '</button>'; }).join('') +
+    '<button type="button" class="g4w-st-b g4w-st-size" aria-label="Make the words bigger" title="Bigger words">A<span>A</span></button>' +
+    '<span class="g4w-st-wc" aria-live="polite">0 words</span></div>' +
+    '<div class="g4w-st-ed" contenteditable="true" spellcheck="true" lang="en" role="textbox" aria-multiline="true" aria-label="' + esc(cfg.label || 'Your writing') + '" data-ph="' + esc(ta.getAttribute('placeholder') || 'Start writing here...') + '"></div>' +
+    '<div class="g4w-st-read" hidden aria-live="off"></div>' +
+    '<div class="g4w-st-row">' +
+      '<button type="button" class="g4w-st-act g4w-st-hear">🔊 Hear your writing</button>' +
+      (cfg.mic !== false && (window.SpeechRecognition || window.webkitSpeechRecognition) ? '<button type="button" class="g4w-st-act g4w-st-mic">🎤 Say it, then fix it</button>' : '') +
+      ((cfg.glasses || []).length ? '<button type="button" class="g4w-st-act g4w-st-gl">👓 Put on the editing glasses</button>' : '') +
+      (cfg.stronger ? '<button type="button" class="g4w-st-act g4w-st-sw">💪 Stronger words</button>' : '') +
+      (cfg.compare ? '<button type="button" class="g4w-st-act g4w-st-ba">↔ Before and after</button>' : '') +
+    '</div><p class="g4w-st-live" aria-live="polite"></p><div class="g4w-st-panel" hidden></div>';
+  ta.parentNode.insertBefore(wrap, ta); ta.classList.add('g4w-seed-hidden'); ta.hidden = true;
+  var ed = wrap.querySelector('.g4w-st-ed'), wc = wrap.querySelector('.g4w-st-wc'), rd = wrap.querySelector('.g4w-st-read'),
+      live = wrap.querySelector('.g4w-st-live'), panel = wrap.querySelector('.g4w-st-panel');
+  var saved = Sparkle.get(KEY, null);
+  if (saved && saved.html) ed.innerHTML = saved.html;
+  else if (cfg.startHTML) ed.innerHTML = cfg.startHTML;
+  else if (ta.value) ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>');
+  function text() {
+    var c = ed.cloneNode(true);
+    c.querySelectorAll('li').forEach(function (li) { li.insertBefore(document.createTextNode('• '), li.firstChild); li.appendChild(document.createTextNode('\n')); });
+    c.querySelectorAll('br').forEach(function (b) { b.replaceWith('\n'); });
+    c.querySelectorAll('div, p').forEach(function (d) { d.insertBefore(document.createTextNode('\n'), d.firstChild); });
+    return c.textContent.replace(/\u00a0/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+  }
+  function sync() {
+    var t = text(), n = t ? t.split(/\s+/).length : 0;
+    wc.textContent = n + (n === 1 ? ' word' : ' words');
+    ed.classList.toggle('empty', !t);
+    Sparkle.set(KEY, { html: ed.innerHTML, text: t, t: Date.now() });
+    if (ta.value !== t) { ta.value = t; ta.dispatchEvent(new Event('input', { bubbles: true })); }
+    if (!panel.hidden && panel._mode) paint(panel._mode);
+  }
+  ed.addEventListener('input', sync);
+  function pull() { if (ta.value.trim() && ta.value.trim() !== text()) { ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>'); sync(); } }
+  ta.addEventListener('input', pull);
+  [600, 1600].forEach(function (ms) { setTimeout(function () { if (!text()) pull(); }, ms); });
+  ed.addEventListener('paste', function (e) { e.preventDefault(); var t = (e.clipboardData || window.clipboardData).getData('text'); document.execCommand('insertText', false, t); });
+  wrap.querySelectorAll('.g4w-st-b[data-cmd]').forEach(function (b) {
+    b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    b.addEventListener('click', function () { ed.focus(); document.execCommand(b.getAttribute('data-cmd'), false, null); sync(); });
+  });
+  var sizes = ['', 'g4w-st-big', 'g4w-st-bigger'], si = 0;
+  wrap.querySelector('.g4w-st-size').addEventListener('click', function () { ed.classList.remove(sizes[si]); rd.classList.remove(sizes[si]); si = (si + 1) % 3; if (sizes[si]) { ed.classList.add(sizes[si]); rd.classList.add(sizes[si]); } });
+
+  /* Hear your writing: the browser's voice, each word lights up */
+  var hear = wrap.querySelector('.g4w-st-hear');
+  function stopHear() { if ('speechSynthesis' in window) speechSynthesis.cancel(); rd.hidden = true; ed.hidden = false; hear.textContent = '🔊 Hear your writing'; hear.classList.remove('on'); }
+  document.addEventListener('click', function (e) { if (hear.classList.contains('on') && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) stopHear(); });
+  hear.addEventListener('click', function () {
+    if (hear.classList.contains('on')) { stopHear(); return; }
+    var t = text(); if (!t) { live.textContent = 'Write something first. Then you can hear it.'; return; }
+    if (!('speechSynthesis' in window)) { live.textContent = 'This browser can’t read aloud. Try reading it to yourself in a whisper.'; return; }
+    var ws = g4wWords(t); rd.innerHTML = ''; var p = 0;
+    ws.forEach(function (x, k) { rd.appendChild(document.createTextNode(t.slice(p, x.i))); var s = document.createElement('span'); s.textContent = x.w; s.dataset.i = x.i; rd.appendChild(s); p = x.i + x.w.length; });
+    rd.innerHTML = rd.innerHTML.replace(/\n/g, '<br>');
+    var spans = rd.querySelectorAll('span');
+    ed.hidden = true; rd.hidden = false; hear.textContent = '⏹ Stop'; hear.classList.add('on');
+    g4wSpeak(t, function (ci) { spans.forEach(function (s) { var i = +s.dataset.i; s.classList.toggle('now', ci >= i && ci < i + s.textContent.length); }); }, stopHear);
+  });
+
+  /* Say it, then fix it: speech to text */
+  var micB = wrap.querySelector('.g4w-st-mic'), rec = null;
+  if (micB) micB.addEventListener('click', function () {
+    if (rec) { rec.stop(); return; }
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition; rec = new SR();
+    rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = true;
+    micB.textContent = '⏹ Stop talking'; micB.classList.add('on'); live.textContent = 'I’m listening. Say your sentence.';
+    rec.onresult = function (e) {
+      var fin = '', mid = '';
+      for (var i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript; else mid += e.results[i][0].transcript; }
+      if (mid) live.textContent = '… ' + mid;
+      if (fin) {
+        ed.focus(); var sel = window.getSelection();
+        if (!sel.rangeCount || !ed.contains(sel.anchorNode)) { var r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); sel.removeAllRanges(); sel.addRange(r); }
+        var before = text(); document.execCommand('insertText', false, (before && !/\s$/.test(before) ? ' ' : '') + fin.trim());
+        sync(); live.textContent = 'Got it. Now read it and fix anything that’s not right.';
+      }
+    };
+    rec.onerror = function (e) { live.textContent = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Ask a grown-up to allow it.' : 'I didn’t catch that. Try again.'; };
+    rec.onend = function () { rec = null; micB.textContent = '🎤 Say it, then fix it'; micB.classList.remove('on'); };
+    try { rec.start(); } catch (e) { rec = null; }
+  });
+
+  /* the three panels: glasses, stronger words, before and after */
+  function paint(mode) {
+    var t = text(); panel._mode = mode;
+    if (mode === 'gl') {
+      var mk = g4wGlasses(t, cfg.glasses);
+      panel.innerHTML = '<div class="g4w-st-ph">👓 Editing glasses</div>' +
+        (!t ? '<p>Write something first.</p>' : mk.length ? '<p class="g4w-st-pk">There ' + (mk.length > 1 ? 'are' : 'is') + ' <b>' + mk.length + '</b> thing' + (mk.length > 1 ? 's' : '') + ' to check. Tap each yellow part.</p><div class="g4w-st-view">' + g4wMarkHTML(t, mk, 'g4w-gl') + '</div><p class="g4w-st-q" hidden></p>'
+          : '<p class="g4w-st-pk">✓ Nothing to check here. Read it out loud one more time to be sure.</p>') +
+        '<button type="button" class="g4w-st-close">Back to my writing</button>';
+      panel.querySelectorAll('.g4w-gl').forEach(function (g) {
+        function show() { var x = mk[+g.dataset.n], q = panel.querySelector('.g4w-st-q'); panel.querySelectorAll('.g4w-gl').forEach(function (o) { o.classList.toggle('on', o === g); }); q.hidden = false; q.innerHTML = '' + esc(G4W_GLASS_Q[x.r] || ''); }
+        g.addEventListener('click', show); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+      });
+    } else if (mode === 'sw') {
+      var tired = Object.assign({}, G4W_TIRED), add = cfg.addWords || {};
+      Object.keys(add).forEach(function (k) { tired[k] = add[k].map(function (w) { return w; }).concat(tired[k] || []); });
+      var marks = [], re = new RegExp('\\b(' + Object.keys(tired).join('|') + ')\\b', 'gi'), m;
+      while ((m = re.exec(t))) marks.push({ a: m.index, b: m.index + m[0].length, w: m[0].toLowerCase(), occ: marks.filter(function (x) { return x.w === m[0].toLowerCase(); }).length });
+      panel.innerHTML = '<div class="g4w-st-ph">💪 Stronger words</div>' +
+        (marks.length ? '<p class="g4w-st-pk">Tap a dotted word to see stronger choices. You decide which word fits.</p><div class="g4w-st-view">' + g4wMarkHTML(t, marks, 'g4w-sw') + '</div><div class="g4w-st-choose" hidden></div>'
+          : '<p class="g4w-st-pk">No tired words found. Nice word choices!</p>') + '<button type="button" class="g4w-st-close">Back to my writing</button>';
+      panel.querySelectorAll('.g4w-sw').forEach(function (s) {
+        s.addEventListener('click', function () {
+          var x = marks[+s.dataset.n], box = panel.querySelector('.g4w-st-choose'), opts = tired[x.w] || [];
+          box.hidden = false;
+          box.innerHTML = '<p>Instead of <b>' + esc(t.slice(x.a, x.b)) + '</b>, you could try:</p><div class="g4w-st-opts">' +
+            opts.map(function (o, k) { var w = Array.isArray(o) ? o : [o, '']; return '<button type="button" class="g4w-st-opt" data-k="' + k + '"><b>' + esc(w[0]) + '</b>' + (w[1] ? '<small>' + esc(w[1]) + '</small>' : '') + '</button>'; }).join('') +
+            '<button type="button" class="g4w-st-opt keep">Keep my word</button></div>';
+          box.querySelectorAll('.g4w-st-opt').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (b.classList.contains('keep')) { box.hidden = true; return; }
+              var o = opts[+b.dataset.k], nw = Array.isArray(o) ? o[0] : o, orig = t.slice(x.a, x.b);
+              if (/^[A-Z]/.test(orig)) nw = nw.charAt(0).toUpperCase() + nw.slice(1);
+              replaceNth(x.w, x.occ, nw); sync(); paint('sw'); live.textContent = 'Swapped in “' + nw + '.” Read the sentence again to check it sounds right.';
+            });
+          });
+        });
+      });
+    } else if (mode === 'ba') {
+      var old = typeof cfg.compare === 'string' ? ((Sparkle.get(cfg.compare, null) || {}).text || '') : (cfg.compare.text || '');
+      panel.innerHTML = '<div class="g4w-st-ph">↔ Before and after</div>' +
+        (!old ? '<p class="g4w-st-pk">There’s no earlier draft on this computer to compare with.</p>' :
+        '<p class="g4w-st-pk"><span class="g4w-ba-add">Green</span> words are new. <span class="g4w-ba-del">Crossed-out</span> words you took away.</p><div class="g4w-ba"><div><b>Before</b><div class="g4w-st-view">' + esc(old).replace(/\n/g, '<br>') + '</div></div><div><b>After (now)</b><div class="g4w-st-view">' +
+          g4wDiff(old, t).map(function (d) { return d.k === 'same' ? esc(d.t) : d.k === 'add' ? '<ins>' + esc(d.t) + '</ins>' : '<del>' + esc(d.t) + '</del>'; }).join('').replace(/\n/g, '<br>') + '</div></div></div>') +
+        '<button type="button" class="g4w-st-close">Back to my writing</button>';
+    }
+    var cl = panel.querySelector('.g4w-st-close'); if (cl) cl.onclick = function () { panel.hidden = true; panel._mode = null; ed.hidden = false; ed.focus(); };
+  }
+  function replaceNth(word, nth, nw) {
+    var walker = document.createTreeWalker(ed, NodeFilter.SHOW_TEXT), node, seen = 0, re = new RegExp('\\b' + word + '\\b', 'gi'), m;
+    while ((node = walker.nextNode())) { re.lastIndex = 0; while ((m = re.exec(node.nodeValue))) { if (seen === nth) { node.nodeValue = node.nodeValue.slice(0, m.index) + nw + node.nodeValue.slice(m.index + m[0].length); return; } seen++; } }
+  }
+  [['.g4w-st-gl', 'gl'], ['.g4w-st-sw', 'sw'], ['.g4w-st-ba', 'ba']].forEach(function (p) {
+    var b = wrap.querySelector(p[0]); if (b) b.addEventListener('click', function () { stopHear(); panel.hidden = false; paint(p[1]); panel.scrollIntoView({ block: 'nearest' }); });
+  });
+  sync();
+  return { text: text, ed: ed };
+}
+function g4wStudio() {
+  var S = DATA.ww.studio; if (!S) return;
+  (S.boxes || ['journal-writing']).forEach(function (id) {
+    var ta = document.getElementById(id); if (!ta) return;
+    var cfg = Object.assign({}, S);
+    if (S.compareLid) cfg.compare = 'oao.g4ela.ww.st.' + S.compareLid + '.' + id;
+    g4wMountStudio(ta, cfg);
+  });
+}
+function g4wDemoApply(doc, mv) {
+  var i = mv.find ? doc.indexOf(mv.find) : -1;
+  if (mv.act === 'type') return mv.find && i >= 0 ? doc.slice(0, i + mv.find.length) + mv.text + doc.slice(i + mv.find.length) : doc + mv.text;
+  if (mv.act === 'replace' && i >= 0) return doc.slice(0, i) + mv.text + doc.slice(i + mv.find.length);
+  if (mv.act === 'strike' && i >= 0) return doc.slice(0, i) + doc.slice(i + mv.find.length);
+  return doc;
+}
+function g4wDemo(D) {
+  var host = document.querySelector(D.host || (D.id ? '.g4w-demo-host[data-demo="' + D.id + '"]' : '.g4w-demo-host:not([data-demo])'));
+  if (!host) return;
+  var states = [D.doc], crossed = [[]];
+  D.moves.forEach(function (mv) {
+    states.push(g4wDemoApply(states[states.length - 1], mv));
+    crossed.push(crossed[crossed.length - 1].concat(mv.act === 'cross' && mv.find ? [mv.find] : []));
+  });
+  var N = D.moves.length, cur = -1, playing = false, timer = null, token = 0;
+  var box = document.createElement('div'); box.className = 'g4w-demo g4w-demo-talk';
+  box.innerHTML = '<div class="g4w-demo-grid"><div class="g4w-demo-pagewrap"><div class="g4w-demo-pagek">' + (G4W_PICS[G4W_WHO.writer.name] ? g4wFace('writer', 40) : '') + esc(D.pageLabel || (G4W_WHO.writer.name + '’s page')) + '</div><div class="g4w-demo-paper" aria-live="polite"></div></div>' +
+    '<div class="g4w-demo-chat" aria-live="polite"></div></div>' +
+    '<div class="g4w-demo-ask" hidden></div>' +
+    '<div class="g4w-demo-ctl"><button type="button" class="g4w-demo-back" aria-label="Back one part">◀ Back</button>' +
+    '<button type="button" class="g4w-demo-play">▶ Play</button><button type="button" class="g4w-demo-next" aria-label="Next part">Next ▶</button><span class="g4w-demo-step"></span></div>';
+  host.appendChild(box);
+  var paper = box.querySelector('.g4w-demo-paper'), chat = box.querySelector('.g4w-demo-chat'),
+      stepL = box.querySelector('.g4w-demo-step'), playB = box.querySelector('.g4w-demo-play'), askB = box.querySelector('.g4w-demo-ask');
+  function bubble(who, text, now) {
+    var w = G4W_WHO[who] ? who : (who === 'me' ? 'me' : 'guide');
+    var name = w === 'me' ? ((typeof profile === 'function' && profile() && profile().name) || 'You') : G4W_WHO[w].name;
+    return '<div class="g4w-bub g4w-bub-' + w + (now ? ' now' : '') + '">' + (w === 'me' ? '' : g4wFace(w, 40)) + '<p><b>' + esc(name) + '</b>' + esc(text) + '</p></div>';
+  }
+  function paintChat(n) {
+    var h = '';
+    if (n < 0 && D.intro) h = '<p class="g4w-demo-hint">' + esc(D.intro) + '</p>';
+    for (var k = 0; k <= Math.min(n, N - 1); k++) h += bubble(D.moves[k].who || 'guide', D.moves[k].say || '', k === n);
+    if (n >= N) h += bubble(D.endWho || 'guide', D.end || 'Now it’s your turn.', true);
+    chat.innerHTML = h;
+    var last = chat.lastElementChild; if (last) chat.scrollTop = chat.scrollHeight;
+  }
+  function crossHTML(html, n) { (crossed[n] || []).forEach(function (c) { var e = esc(c); html = html.split(e).join('<s class="g4w-d-cross">' + e + '</s>'); }); return html; }
+  function render(doc, mv, phase, n) {
+    var ci = n === undefined ? cur + 1 : n;
+    if (!mv || !mv.find || doc.indexOf(mv.find) < 0 || phase === 'after' && mv.act !== 'highlight' && mv.act !== 'glasses') { paper.innerHTML = crossHTML(esc(doc), ci).replace(/\n/g, '<br>'); return; }
+    var i = doc.indexOf(mv.find), a = crossHTML(esc(doc.slice(0, i)), ci), f = esc(mv.find), z = crossHTML(esc(doc.slice(i + mv.find.length)), ci);
+    var cls = { highlight: 'g4w-d-hl', glasses: 'g4w-d-gl', replace: 'g4w-d-x', strike: 'g4w-d-x', type: 'g4w-d-at', cross: 'g4w-d-hl' }[mv.act] || 'g4w-d-hl';
+    var inner = (crossed[ci - 1] || []).indexOf(mv.find) >= 0 ? '<s class="g4w-d-cross">' + f + '</s>' : f;
+    paper.innerHTML = (a + '<span class="' + cls + '">' + inner + '</span>' + (mv.act === 'glasses' && mv.q ? '<span class="g4w-d-q">👓 ' + esc(mv.q) + '</span>' : '') + '<span class="g4w-d-type"></span>' + z).replace(/\n/g, '<br>');
+  }
+  function typeIn(txt, done, my) {
+    var slot = paper.querySelector('.g4w-d-type'); if (!slot) { done(); return; }
+    var k = 0; (function tick() { if (my !== token) return; slot.textContent = txt.slice(0, ++k); if (k < txt.length) timer = setTimeout(tick, 34); else done(); })();
+  }
+  function showAsk() {
+    var A = D.ask; if (!A) return;
+    var KEY = 'oao.g4ela.ww.ask.' + LID + (D.id ? '.' + D.id : ''), mine = Sparkle.get(KEY, null), who = A.who || 'writer';
+    askB.hidden = false;
+    function paint() {
+      askB.innerHTML = bubble(who, A.q, !mine) +
+        '<p class="g4w-demo-askk">Tap your answer. It’s just for you and ' + esc(G4W_WHO[who].name) + '.</p><div class="g4w-opts">' +
+        A.opts.map(function (o, k) { return '<button type="button" class="g4w-opt-btn' + (mine && mine.k === k ? ' picked' : '') + '" data-k="' + k + '">' + esc(o.t) + '</button>'; }).join('') + '</div>' +
+        (mine ? bubble('me', A.opts[mine.k].t, false) + bubble(who, A.opts[mine.k].reply, true) : '');
+      askB.querySelectorAll('.g4w-opt-btn').forEach(function (b) {
+        b.onclick = function () {
+          var k = +b.dataset.k, o = A.opts[k]; mine = { k: k, t: o.t }; Sparkle.set(KEY, mine); paint();
+          if (window.innerWidth <= 760) { var lb = askB.lastElementChild, r = lb && lb.getBoundingClientRect(); if (r && r.bottom > innerHeight - 110) scrollBy({ top: r.bottom - innerHeight + 130, behavior: 'smooth' }); }
+          g4wPlay(A.clips && A.clips[k], o.reply, who);
+        };
+      });
+    }
+    paint();
+    /* the caller speaks the question, after the demo's closing line; recorded clip only */
+    return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; g4wPlay(A.clip, '', who); };
+  }
+  function show(n, animate) {
+    token++; var my = token; clearTimeout(timer); g4wHush();
+    cur = n;
+    stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
+    box.querySelector('.g4w-demo-back').disabled = n < 0; box.querySelector('.g4w-demo-next').disabled = n >= N;
+    if (n < N) askB.hidden = true;
+    paintChat(n);
+    if (n < 0) { render(states[0], null, null, 0); return; }
+    if (n >= N) {
+      render(states[N], null, null, N); var wasPlaying = playing; playing = false; playB.textContent = '↺ Again'; var sayAsk = showAsk();
+      if (animate && wasPlaying) {
+        var then = function () { if (my === token && sayAsk) sayAsk(); };
+        if (!D.end) then();
+        else g4wPlay(D.endClip, D.end, D.endWho || 'guide', then);
+      }
+      return;
+    }
+    var mv = D.moves[n];
+    var after = function () {
+      if (my !== token) return;
+      if (mv.act === 'replace' || mv.act === 'type') render(states[n + 1], mv, 'after', n + 1);
+      if (mv.act === 'cross') render(states[n + 1], mv, 'show', n + 1);
+      if (mv.act === 'strike') { var x = paper.querySelector('.g4w-d-x'); if (x) x.classList.add('gone'); setTimeout(function () { if (my === token) render(states[n + 1], null, null, n + 1); }, 500); }
+    };
+    if (!animate) { if (mv.act === 'highlight' || mv.act === 'glasses') render(states[n], mv, null, n + 1); else render(states[n + 1], mv, 'after', n + 1); return; }
+    render(states[n], mv.act === 'none' ? null : mv, null, n);
+    var spoken = false, moved = false;
+    function both() { if (spoken && moved && playing && my === token) timer = setTimeout(function () { show(cur + 1, true); }, 650); }
+    var moveDone = function () { after(); moved = true; both(); };
+    if (mv.act === 'type' || mv.act === 'replace') setTimeout(function () { typeIn(mv.text, moveDone, my); }, mv.act === 'replace' ? 900 : 300);
+    else setTimeout(moveDone, mv.act === 'none' ? 100 : 900);
+    g4wPlay(D.clips && D.clips[n], mv.say || '', mv.who, function () { spoken = true; both(); });
+  }
+  /* leaving the step stops the talk */
+  document.addEventListener('click', function (e) {
+    if (_g4wAu && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) g4wHush();
+    if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); g4wHush(); playB.textContent = '▶ Play'; }
+  });
+  playB.addEventListener('click', function () {
+    if (playing) { playing = false; token++; clearTimeout(timer); g4wHush(); playB.textContent = '▶ Play'; return; }
+    audioStopAll(); playing = true; playB.textContent = '⏸ Pause'; show(cur >= N - 1 ? 0 : cur + 1, true);
+  });
+  box.querySelector('.g4w-demo-next').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.min(N, cur + 1), true); });
+  box.querySelector('.g4w-demo-back').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.max(-1, cur - 1), false); });
+  show(-1);
+}
+function g4wGuess() {
+  (DATA.ww.guess || []).forEach(function (G) {
+    var host = document.querySelector('.g4w-guess-host[data-guess="' + G.id + '"]'); if (!host || host._g) return; host._g = 1;
+    var KEY = 'oao.g4ela.ww.guess.' + LID + '.' + G.id, mine = Sparkle.get(KEY, null);
+    var rv = G.reveal && document.querySelector(G.reveal);
+    function paint() {
+      host.innerHTML = '<div class="g4w-guess"><p class="g4w-guess-q">' + esc(G.q) + '</p><div class="g4w-opts">' +
+        G.opts.map(function (o, k) {
+          var cls = mine === null ? '' : (o.ok ? ' right' : (mine === k ? ' wrong' : ' dim'));
+          return '<button type="button" class="g4w-opt-btn g4w-guess-btn' + cls + '" data-k="' + k + '"' + (mine !== null ? ' aria-pressed="' + (mine === k) + '"' : '') + '>' + esc(o.t) + '</button>';
+        }).join('') + '</div>' +
+        (mine !== null ? '<p class="g4w-guess-why ' + (G.opts[mine].ok ? 'ok' : 'no') + '">' + (G.opts[mine].ok ? '✅ ' : '🤔 ') + esc(G.opts[mine].why) + '</p>' +
+          (G.opts[mine].ok ? '' : '<p class="g4w-guess-why ok">✅ ' + esc(G.opts.filter(function (o) { return o.ok; })[0].why) + '</p>') +
+          (G.more ? '<p class="g4w-guess-more">' + esc(G.more) + '</p>' : '') : '') + '</div>';
+      host.querySelectorAll('.g4w-guess-btn').forEach(function (b) {
+        b.onclick = function () {
+          if (mine !== null) return;
+          mine = +b.dataset.k; Sparkle.set(KEY, mine); paint();
+        };
+      });
+      if (rv) rv.classList.toggle('show', mine !== null);
+    }
+    paint();
+  });
+}
+function g4wNbSave(page) {
+  var L = Sparkle.get(G4W_NB, []) || [], i = L.map(function (x) { return x.lid; }).indexOf(page.lid), first = i < 0;
+  page.t = Date.now(); if (first) L.push(page); else L[i] = page;
+  Sparkle.set(G4W_NB, L); return first;
+}
+function g4wNbShelf(nowLid, fresh) {
+  var L = Sparkle.get(G4W_NB, []) || []; if (!L.length) return '';
+  return '<div class="g4w-nb' + (fresh ? ' fresh' : '') + '"><div class="g4w-nb-h">📒 My Writer’s Notebook' + (fresh ? ' <span class="g4w-nb-saved">Page saved!</span>' : '') + '</div><div class="g4w-nb-row">' +
+    L.map(function (p) {
+      return '<details class="g4w-nb-page' + (p.lid === nowLid ? ' now' : '') + '"><summary><span class="g4w-nb-l">Lesson ' + esc(p.lid) + '</span><b>' + esc(p.title) + '</b></summary><div class="g4w-nb-text">' + esc(p.text).replace(/\n/g, '<br>') + '</div></details>';
+    }).join('') + '<div class="g4w-nb-page next" aria-hidden="true"><span class="g4w-nb-l">Next</span><b>Your next page</b></div></div>' +
+    '<p class="g4w-nb-note">Your notebook remembers your pages on this computer.</p></div>';
+}
+function g4wCheck() {
+  var W = DATA.ww.check; if (!W) return;
+  var host = document.querySelector('.g4w-wwcheck-host'), box = document.getElementById(W.box || 'journal-writing');
+  if (!host || !box || host._w) return; host._w = 1;
+  var KEY = 'oao.g4ela.ww.wwcheck.' + LID, on = Sparkle.get(KEY, []) || [];
+  function paint() {
+    var wrote = (box.value || '').trim().length >= (W.min || 10), all = on.length >= W.items.length && wrote;
+    var fresh = false;
+    if (all && true) fresh = g4wNbSave({ lid: LID, title: W.title || 'My writing', text: box.value.trim() });
+    host.innerHTML = '<ul class="g4w-seed-checks g4w-wwc">' + W.items.map(function (t, i) {
+        var ok = on.indexOf(i) >= 0;
+        return '<li><button type="button" class="g4w-wwc-btn' + (ok ? ' ok' : '') + '" data-i="' + i + '" aria-pressed="' + ok + '"><span aria-hidden="true">' + (ok ? '✅' : '⬜') + '</span> ' + esc(t) + '</button></li>';
+      }).join('') + '</ul>' +
+      (!wrote ? '<p class="g4w-seed-notyet">Write in your box first. Then these lines will save your page.</p>' : '') +
+      (all ? '<p class="g4w-seed-next">' + esc(W.next || '') + '</p>' : '') +
+      (all ? g4wNbShelf(LID, fresh) : '');
+    host.querySelectorAll('.g4w-wwc-btn').forEach(function (b) {
+      b.onclick = function () { var i = +b.dataset.i, k = on.indexOf(i); if (k >= 0) on.splice(k, 1); else on.push(i); Sparkle.set(KEY, on); paint(); };
+    });
+  }
+  box.addEventListener('input', function () { clearTimeout(host._t); host._t = setTimeout(paint, 400); });
+  paint();
+}
+/* what the student wrote on earlier days of this essay, above today's box: the notebook page if there is one,
+   otherwise the Workshop entry that lesson saved (oao.g4ela.writing) */
+function g4wPageCarry() {
+  var C = DATA.ww.carry || [], host = document.querySelector('.g4w-carry-host'); if (!host || !C.length) return;
+  var nb = Sparkle.get(G4W_NB, []) || [], old = Sparkle.get('oao.g4ela.writing', {}) || {};
+  var pages = C.map(function (c) {
+    var p = nb.filter(function (x) { return String(x.lid) === c.lid; })[0];
+    var t = old[c.lid] && old[c.lid].text || p && p.text || '';
+    return { lid: c.lid, title: c.title, text: t.trim() };
+  }).filter(function (p) { return p.text; });
+  host.innerHTML = pages.length
+    ? '<div class="g4w-page-carry"><div class="g4w-carry-k">📒 ' + esc(DATA.ww.carryTitle || 'Your writing so far') + '</div><div class="g4w-carry-pages">' + pages.map(function (p) {
+        return '<div class="g4w-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div></div>'
+    : '<p class="g4w-carry-none">📒 ' + esc(DATA.ww.carryNone || 'Open your own essay document. Your earlier writing isn’t saved on this computer.') + '</p>';
+}
+function buildWW() {
+  var W = DATA.ww; if (!W) return;
+  ['guide', 'writer'].forEach(function (k) { var o = (W.who || {})[k] || {}; for (var p in o) G4W_WHO[k][p] = o[p]; });
+  var goal = document.querySelector('.g4w-goal'), act = goal && goal.closest('.activity'); if (!act) return;
+  /* the week path and the notebook pages do these two jobs now */
+  act.querySelectorAll('.spk-goal, .spk-earlier').forEach(function (g) { g.remove(); });
+  /* the guide's recorded clip belongs with the goal it says */
+  var clip = act.querySelector(':scope > [data-spk-slot="workshop"]'); if (clip) goal.insertBefore(clip, goal.firstChild);
+  var ra = clip && clip.querySelector('.spk-readalong summary'); if (ra) ra.textContent = '📄 Read ' + G4W_WHO.guide.name + '’s words instead';
+  goal.querySelectorAll('.g4w-hear-eg').forEach(function (b) {
+    b.onclick = function () {
+      if (b.classList.contains('on')) { b.classList.remove('on'); g4wHush(); return; }
+      audioStopAll(); b.classList.add('on');
+      g4wPlay(W.exampleClip, b.parentNode.querySelector('.g4w-eg-t').textContent, 'guide', function () { b.classList.remove('on'); });
+    };
+  });
+  if (W.demo) g4wDemo(W.demo);
+  g4wGuess(); g4wPageCarry(); g4wStudio(); g4wCheck();
 }
 
 function boot() {
@@ -5282,14 +6788,16 @@ function boot() {
 var _wordSayNow = null;
 function wordSaySlug(w) { return String(w).trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 function buildWordSay() {
-  var act = null;
-  [].forEach.call(document.querySelectorAll('#tab-words .activity-title, .activity-title'), function (t) {
-    if (!act && /Vocabulary/.test(t.textContent)) act = t.closest('.activity');
+  /* every Vocabulary activity on the page. The name comes first in the title, so
+     "Morphology: Biography Vocabulary Roots" is not one (Dec 29 2026). */
+  var acts = [].filter.call(document.querySelectorAll('.activity'), function (a) {
+    var t = a.querySelector('.activity-title');
+    return t && /^[^A-Za-z]*(Vocabulary|The Four Virtues)/.test(t.textContent.trim());
   });
-  if (!act) return;
-  function add(el) {
+  if (!acts.length) return;
+  function add(el, say) {
     if (!el || el.querySelector('.wordsay')) return;
-    var word = el.textContent.trim(); if (!word || /^-|-$/.test(word)) return;
+    var word = (say || el.textContent).trim(); if (!word || /^-|-$/.test(word)) return;
     var src = MEDIA.audioBase + 'words/g4ela-word-' + wordSaySlug(word) + '.mp3';
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'wordsay'; b.hidden = true; b.textContent = '🔊';
@@ -5308,7 +6816,25 @@ function buildWordSay() {
     });
     el.appendChild(b);
   }
-  [].forEach.call(act.querySelectorAll('.fc-word, .match-item.is-word'), add);
+  acts.forEach(function (act) {
+    [].forEach.call(act.querySelectorAll('.fc-word, .match-item.is-word'), function (el) { add(el); });
+    /* the word we work out together: "Let's try it together: “obtain”" and "Three-Step Decode: council" */
+    [].forEach.call(act.querySelectorAll('.key-concept-label'), function (el) {
+      var t = el.textContent, m = /try it together:\s*[“"]([A-Za-z-]+)[”"]/.exec(t) || /Three-Step Decode:\s*([A-Za-z-]+)/.exec(t);
+      if (m) add(el, m[1]);
+    });
+    /* flip cards with no .fc-word (weeks 28-32): emoji, then the word */
+    [].forEach.call(act.querySelectorAll('.flip-card'), function (c) {
+      var w = c.querySelector('.fc-word') ? null : c.querySelector('.flip-card-inner > div > div:nth-child(2)');
+      if (w && /^[A-Za-z-]+$/.test(w.textContent.trim())) add(w);
+    });
+    /* a word list with meanings: "council — a group of people ..." */
+    [].forEach.call(act.querySelectorAll('strong'), function (el) {
+      var n = el.nextSibling, after = '', k = 0;
+      while (n && k++ < 4 && after.length < 60) { after += n.textContent; n = n.nextSibling; }
+      if (/^[A-Za-z-]+$/.test(el.textContent.trim()) && /^\s*(\([^)]*\)\s*)?[—–]\s/.test(after)) add(el);
+    });
+  });
 }
 
   var steps = [
@@ -5336,6 +6862,7 @@ function buildWordSay() {
     ['wordgame',    buildWordGame],
     ['watch',       liftWatchBlock],
     ['media',       buildMedia],
+    ['ww',          buildWW],
     ['captions',    captionAllFilms],
     ['bridgekit',   buildBridgeKit],
     ['ntskit',      buildNtsKit],

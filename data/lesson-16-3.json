@@ -37,7 +37,7 @@
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-16-3-spelling",
    "label": "About today’s spelling"
   },
@@ -264,5 +264,158 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam finds three reasons",
+   "doc": "Annemarie shows real courage because she didn’t run.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have one big reason. She didn’t run."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That tells me what she didn’t do. What did she do?",
+     "find": "she didn’t run"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She stayed polite with the soldier, even though she was trembling.",
+     "find": " because she didn’t run.",
+     "text": ".\nReason 1: She stayed polite with the soldier, even though she was trembling."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She answered his question without lying or panicking.",
+     "find": "even though she was trembling.",
+     "text": "\nReason 2: She answered his question without lying or panicking."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she protected Kirsti. She grabbed her hand and hurried her home.",
+     "find": "lying or panicking.",
+     "text": "\nReason 3: She protected Kirsti by grabbing her hand and hurrying her home."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She’s polite, she’s honest, and she looks after her sister. Those are three different things.",
+     "find": "She protected Kirsti"
+    }
+   ],
+   "end": "Now it’s your turn. Find three different things.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your reasons?",
+    "opts": [
+     {
+      "t": "Look at what the character does",
+      "reply": "Good. List every action in your moment."
+     },
+     {
+      "t": "Look at what the character says",
+      "reply": "Nice. The words can be a reason, too."
+     },
+     {
+      "t": "Say because three times",
+      "reply": "I like that one. Finish it a new way each time."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Reread your moment slowly. Stop at every verb. Could that be a reason?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-16-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-16-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-16-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-16-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The third pig is wise. Reason 1: He built with bricks. Which is a new reason?",
+    "opts": [
+     {
+      "t": "He kept a fire ready in case the wolf came down the chimney.",
+      "ok": true,
+      "why": "Yes! That’s a different smart thing he did."
+     },
+     {
+      "t": "His house was made of bricks.",
+      "ok": false,
+      "why": "That’s Reason 1 again, in new words."
+     },
+     {
+      "t": "The wolf was hungry.",
+      "ok": false,
+      "why": "That’s about the wolf. What did the pig do?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My three reasons",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My three reasons",
+   "items": [
+    "I wrote three reasons.",
+    "Each reason is something different.",
+    "Each reason fits my claim."
+   ],
+   "next": "Next time, you’ll find proof in the book.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "16.1",
+    "title": "My moment"
+   },
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   }
+  ],
+  "carryTitle": "Your plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-16-3-ww-goal-example.mp3"
  }
 }

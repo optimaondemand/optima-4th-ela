@@ -249,9 +249,12 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Read the prompt.",
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
     "Write your reflection in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -259,5 +262,170 @@
   "src": "plates/pc-ch2.jpg",
   "alt": "The roofless ruin of a great stone hall, its tall arches open to the sky and hung with ivy.",
   "credit": "From Chapter 2. The Transept of Tintern Abbey, J. M. W. Turner, 1794. Public domain, via Wikimedia Commons."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam explains what a writer does well",
+   "doc": "L. M. Montgomery is good at describing places.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Mine is about the writer of Anne of Green Gables."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good at it how? I mend books all day, and I look at one page at a time. Pick one thing she does.",
+     "find": "good at describing places"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "One thing she does well is use color.",
+     "find": "L. M. Montgomery is good at describing places.",
+     "text": "One thing L. M. Montgomery does well is use color."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Here’s my example. In Chapter 2, she says the air under the apple trees is a purple twilight.",
+     "find": "use color.",
+     "text": " In Chapter 2, she says the air under the apple trees is “a purple twilight.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And what did that do for you when you read it?",
+     "find": "“a purple twilight.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I could see what time of day it was, and I wanted to ride through it, too.",
+     "find": "purple twilight.”",
+     "text": " She never says it’s getting late. The color shows me, and it makes me want to ride through it, too."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what she does, where she does it and what it does to you.",
+     "find": "The color shows me"
+    }
+   ],
+   "end": "Now it’s your turn. Choose one thing Lewis does well.",
+   "ask": {
+    "who": "writer",
+    "q": "What did you notice Lewis doing?",
+    "opts": [
+     {
+      "t": "He describes places",
+      "reply": "Pick one place. Find the words that let you see it."
+     },
+     {
+      "t": "He uses sounds and smells",
+      "reply": "Good. Find one you could almost hear."
+     },
+     {
+      "t": "He makes me wonder",
+      "reply": "Nice. Find a clue he gave you before he told you the answer."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of the part you remember best. Go back and see how he wrote it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-26-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-26-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-26-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-26-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-26-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-26-4-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-26-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The writer uses sounds well. Which sentence proves it?",
+    "opts": [
+     {
+      "t": "The gate creaks and the dry leaves crunch, so I can hear someone coming.",
+      "ok": true,
+      "why": "Yes! It gives the sounds and tells what they do for the reader."
+     },
+     {
+      "t": "The writer is really good at sounds.",
+      "ok": false,
+      "why": "That’s the claim again. Which sounds?"
+     },
+     {
+      "t": "The story takes place in the fall.",
+      "ok": false,
+      "why": "That tells when. It isn’t a sound."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What Lewis does well",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What Lewis does well",
+   "items": [
+    "I named one thing Lewis does well.",
+    "I gave an example from this week’s chapters.",
+    "I told what it helped me see or feel."
+   ],
+   "next": "Next week, you’ll compare characters.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "26.1",
+    "title": "Two places compared"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-26-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "pre-": "Think of a preview. Do you see it before the movie or after?",
+   "re-": "Think of rewriting a sentence. What are you doing to it?",
+   "trans-": "Think of transport. A truck takes something from one side of the country to the other.",
+   "inter-": "Think of interrupt. You cut in while two people are talking. Where are you?"
+  }
  }
 }

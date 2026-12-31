@@ -2168,7 +2168,7 @@ body {
    "label": "Matthew · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/matthew/g4ela-14-2-grammar",
    "label": "Matthew · about today’s grammar"
   },
@@ -2258,7 +2258,11 @@ body {
    "ambition": "Ambition is a wanting, not a feeling. Look for the meaning about a strong desire to achieve something.",
    "consolation": "Consolation is what helps when you’re sad. Look for the meaning about comfort given to someone.",
    "sanctifying": "Sanctifying is about something being set apart and deeply changed, not about refusing. Look for the meaning with holy in it.",
-   "obstinate": "Obstinate is how a person acts when they won’t budge. Look for the meaning about being stubborn."
+   "obstinate": "Obstinate is how a person acts when they won’t budge. Look for the meaning about being stubborn.",
+   "script / scribe": "A scribe was a person who copied books by hand. Look for the meaning about writing.",
+   "ject": "When a printer ejects the paper, it tosses it out. Look for the meaning about throwing.",
+   "pro-": "When you make progress, you move ahead. Look for the meaning about going forward.",
+   "re-": "When you return a book, you take it back. Look for the meaning about back."
   }
  },
  "notes": {
@@ -2315,6 +2319,168 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam scores his story",
+   "doc": "Ideas 3, Organization 3, Word Choice 3, Voice 3, Conventions 3. I will fix everything.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I gave myself a three for everything."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. Every row? Take another look at Scene 2.",
+     "find": "Word Choice 3"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. Scene 2 has some plain words. That’s a two.",
+     "find": "Word Choice 3",
+     "text": "Word Choice 2"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s honest. Now, you can’t fix everything in one day.",
+     "find": "I will fix everything."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix word choice. I changed kicking balls around to juggling balls off their knees.",
+     "find": "I will fix everything.",
+     "text": "I will fix Word Choice.\nChange 1: “kicking balls around” is now “juggling balls off their knees.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I changed stopped to froze.",
+     "find": "off their knees.”",
+     "text": "\nChange 2: “stopped at the edge” is now “froze at the edge.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One row, two changes. That’s a good day’s work.",
+     "find": "Word Choice 2"
+    }
+   ],
+   "end": "Now it’s your turn. Be honest, and pick one.",
+   "ask": {
+    "who": "writer",
+    "q": "Which row do you think is lowest?",
+    "opts": [
+     {
+      "t": "Ideas or Organization",
+      "reply": "Read your five scenes again. Is one of them hard to follow?"
+     },
+     {
+      "t": "Word Choice",
+      "reply": "Same as mine. Hunt for plain verbs."
+     },
+     {
+      "t": "Voice",
+      "reply": "Find a line your kid says. Make it sound more like your kid."
+     },
+     {
+      "t": "Conventions",
+      "reply": "Read it backwards, one sentence at a time."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-14-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-14-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-14-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-14-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-14-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-14-2-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-14-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Score the word choice: “The big giant went to the big door.”",
+    "opts": [
+     {
+      "t": "1 or 2, because big and went are plain words",
+      "ok": true,
+      "why": "Yes! Try: The giant stomped to the iron door."
+     },
+     {
+      "t": "3, because the sentence is correct",
+      "ok": false,
+      "why": "It is correct. But word choice asks if the words are strong."
+     },
+     {
+      "t": "3, because giants are exciting",
+      "ok": false,
+      "why": "Giants are exciting, but look at the words. Can you see him move?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My scores and my one fix",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My scores and my one fix",
+   "items": [
+    "I scored all five rows honestly.",
+    "I picked one row to fix.",
+    "I named two changes I made."
+   ],
+   "next": "Next time, you’ll make a title page.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "12.4",
+    "title": "What’s strong and what’s next"
+   },
+   {
+    "lid": "14.1",
+    "title": "My new ending"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-14-2-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2573,7 +2739,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.2</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.K12.EE.5.1</span></div>
     </div>
     <div class="standards-group">
@@ -2985,7 +3151,7 @@ And miles to go before I sleep.</div>
   
   <div class="callout callout-info" style="margin-bottom:20px;">
     <span class="callout-icon">📬</span>
-    <p><strong>This is the part you submit.</strong> Type your answers below — including your three RWM responses from the Reading tab. When you're done, copy or download your work at the bottom.</p>
+    <p><strong>This is the part you submit.</strong> Type your answers below. When you're done, copy or download your work at the bottom.</p>
   </div>
 
   <!-- Part A: Chapter Thinking -->
@@ -3024,58 +3190,51 @@ And miles to go before I sleep.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Rising Action</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Revise</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Edit</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Today you score your own story against a rubric — the same kind a teacher uses — so you know what’s strong and what still needs work. Then you pick ONE row to make better before you publish. Not everything. One.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 36: the Avery scholarship. Anne is judged, and she takes the judging well. Scoring your own work honestly is a skill, and it’s harder than it sounds.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam scores his story 1–3 in five rows, then picks one to fix.</p>
-        <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.6;"><p style="margin:0 0 6px 0;"><b>Ideas</b> 3 ✓ · <b>Organization</b> 3 ✓ · <b>Word Choice</b> 2 (a few plain words in Scene 2) · <b>Voice</b> 3 ✓ · <b>Conventions</b> 2 (one comma he’s not sure about)</p><p style="margin:0 0 6px 0;">Sam picks <b>Word Choice</b>. He goes back to Scene 2 and changes “kicking balls around” to “juggling balls off their knees.” One fix.</p></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Sam didn’t try to fix everything. He picked one row that scored a 2 and made it a 3. That’s a real publish-week move: one targeted fix.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>score your story, then fix one thing</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Pick the one that needs it most. For example, my gate had a good latch, good boards and a bad hinge. I didn’t build a new gate. I fixed the hinge, and it’s swung fine ever since.</p></div>
+        <p class="g4w-arc-k">This week: publish your story</p><ol class="g4w-arc"><li class="done">Ending</li><li class="now">Score it</li><li>Title page</li><li>Share it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam scores his story</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: score this one</h3>
+      <p class="g4w-ww-say">A 3 is strong, a 2 is okay, and a 1 needs work. Tap the score.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Score your story</h3>
+      <p class="g4w-ww-say">Read My Story again. Give yourself a 1, 2 or 3 in each row.</p>
       <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Realistic Fiction Rubric (self-score)</div>
         <p style="font-size:15px;">Score yourself 1, 2 or 3 in each row. Be honest.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Row</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">3 (strong)</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">2 (ok)</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">1 (weak)</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Ideas</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">a real kid, a real problem, interesting</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">somewhat</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">vague</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Organization</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">five scenes, clear order, strong start and end</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">middle could be stronger</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">confusing order</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Word Choice</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">specific, vivid</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">some plain words still</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">very plain</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Voice</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">sounds like a real person</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">some feeling</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">flat</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Conventions</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">capitals, punctuation, spelling right</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">a few slips</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">many slips</td></tr></table>
+        <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Row</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">3 (strong)</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">2 (ok)</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">1 (weak)</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Ideas</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">a real kid, a real problem, interesting</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">somewhat</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">vague</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Organization</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">five scenes, clear order, strong start and end</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">middle could be stronger</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">confusing order</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Word Choice</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">specific, vivid</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">some plain words still</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">very plain</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Voice</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">sounds like a real person</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">some feeling</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">flat</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Conventions</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">capitals, punctuation, spelling right</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">a few slips</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">many slips</td></tr></table></div>
         <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Ideas __ · Organization __ · Word Choice __ · Voice __ · Conventions __ → the ONE row I’ll fix: ____</div>
         </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
-        <ul style="margin:0 0 0 18px;font-size:15px;">
-          <li style="margin-bottom:4px;">My strongest row is ___ because ___.</li>
-<li style="margin-bottom:4px;">The row I want to improve is ___.</li>
-<li style="margin-bottom:4px;">I will fix ___ by changing ___.</li>
-<li style="margin-bottom:4px;">After the fix, ___ is a 3.</li>
-        </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      <h3 class="chapter-section-title g4w-h">Fix one thing in My Story</h3>
+      <p class="g4w-ww-say">Pick your lowest row. Make two changes that help it.</p>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 14, Day 2.</strong> Today: make your one targeted fix in the draft.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
+      <h3 class="chapter-section-title g4w-h">Your turn: write your scores and changes</h3>
+      <p class="g4w-ww-say">Score all five rows. Then write the two changes you made.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="textbox-prompt">Score your story 1–3 in all five rows. Then pick ONE row to improve and name TWO specific things you changed in your draft to do it.</div>
       <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Ideas: __ Organization: __ Word Choice: __ Voice: __ Conventions: __ / I improved ___ by: 1) ___ 2) ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
+        <ul style="margin:0 0 0 18px;font-size:15px;">
+          <li style="margin-bottom:4px;">My strongest row is ___ because ___.</li>
+<li style="margin-bottom:4px;">The row I want to improve is ___.</li>
+<li style="margin-bottom:4px;">I will fix ___ by changing ___.</li>
+<li style="margin-bottom:4px;">After the fix, ___ is a 3.</li>
+        </ul>
+      </details>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3083,7 +3242,7 @@ And miles to go before I sleep.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3443,7 +3602,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4421,6 +4580,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-grammar journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

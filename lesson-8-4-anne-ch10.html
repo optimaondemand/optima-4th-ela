@@ -2211,7 +2211,7 @@ body {
    "label": "Matthew · about the word parts"
   },
   "vocabulary": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/matthew/g4ela-8-4-vocabulary",
    "label": "Matthew · about today’s words"
   },
@@ -2310,6 +2310,161 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans the change",
+   "doc": "At the start, Mateo is scared. By the end, Mateo makes the team.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I think this is how Mateo changes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Well now. That’s what happens to him. What’s different inside him?",
+     "find": "Mateo makes the team"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the start. Mateo thinks being scared means he doesn’t belong there.",
+     "find": "Mateo is scared.",
+     "text": "Mateo thinks being scared means he doesn’t belong there."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And by the end, he knows you can be scared and go anyway.",
+     "find": "Mateo makes the team.",
+     "text": "Mateo knows you can be scared and go anyway."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He thinks one thing, and then he knows another. I’ve seen a person change that way.",
+     "find": "knows you can be scared and go anyway"
+    }
+   ],
+   "end": "Now it’s your turn. Write the start. Then write the end.",
+   "ask": {
+    "who": "writer",
+    "q": "Which end will you write first?",
+    "opts": [
+     {
+      "t": "The start",
+      "reply": "Good. What does your kid believe that isn’t true?"
+     },
+     {
+      "t": "The end",
+      "reply": "Smart. Then go back and make the start the opposite."
+     },
+     {
+      "t": "What my kid still wants",
+      "reply": "I like that. Mateo still wants the team, even after he changes."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this: My kid thinks I can’t. By the end, my kid knows."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-8-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-8-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-8-4-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-8-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells how the hare changes?",
+    "opts": [
+     {
+      "t": "At first he thinks fast is all that matters, but later he knows it isn’t.",
+      "ok": true,
+      "why": "Yes! He thinks something different at the end."
+     },
+     {
+      "t": "The hare loses the race.",
+      "ok": false,
+      "why": "That’s what happens to him. What does he think now?"
+     },
+     {
+      "t": "The hare has long ears.",
+      "ok": false,
+      "why": "His ears are the same at the start and at the end."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "How my kid changes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "How my kid changes",
+   "items": [
+    "I told how my kid thinks at the start.",
+    "I told how my kid thinks at the end.",
+    "The change is inside my kid."
+   ],
+   "next": "Next week, you’ll plan what happens in your story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "My story idea"
+   },
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-8-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "sub-": "Think of a submarine. Where does it travel?",
+   "inter-": "When you interrupt, you cut in between somebody’s words. Look for the meaning with interrupt and international.",
+   "-rupt": "When a volcano erupts, it breaks open. Look for the meaning about breaking.",
+   "-merge": "When a whale submerges, it goes down into the water. Look for the meaning about dipping."
+  }
  }
 }
 </script>
@@ -2568,7 +2723,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3001,58 +3156,41 @@ I sha’n’t be gone long.—You come too.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Character</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Conflict</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> A story is a kid who is different at the end than at the start. Today you decide what that change is. You don’t have to know how it happens yet. You just need the two ends: how they think at the start, how they think at the end.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> In Chapter 10, Anne apologizes to Mrs. Lynde. It’s the first time she does the hard thing on purpose. That’s the first sign she’s changing.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam fills in two columns for Mateo.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#FFF8F0;color:#3D5285;font-size:13px;">At the start</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#FFF8F0;color:#3D5285;font-size:13px;">By the end</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Thinks being scared means he doesn’t belong there</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Knows being scared and going anyway is the whole point</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Wants to make the team</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Still wants it — but finishes tryouts before he knows if he did</td></tr></table>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The change isn’t “he makes the team.” It’s what he thinks scared means. The team list is just how the story ends. The change is what the story is about.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Start / end</div>
-        <p style="font-size:15px;">Two columns. What your kid believes at the start, what they believe at the end.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">Start: what they think about themselves, or about the problem</li><li style="margin-bottom:4px;">End: what they think now — after the story</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">At the start, my kid thinks ____. By the end, my kid knows ____.</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>decide how your kid thinks at the start and at the end</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Start with one thought, and end with another. For example: At the start, Will thinks the old dog is no use. By the end, he won’t go anywhere without him. That’s the whole change, right there.</p></div>
+        <p class="g4w-arc-k">This week: get to know your character</p><ol class="g4w-arc"><li class="done">Show a feeling</li><li class="done">Secret thoughts</li><li class="done">Before the story</li><li class="now">How my kid changes</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam plans the change</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the change</h3>
+      <p class="g4w-ww-say">A change happens inside the character. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write both ends</h3>
+      <p class="g4w-ww-say">Tell how your kid thinks at the start. Then tell how your kid thinks at the end.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write 2–3 sentences: how your kid thinks or feels at the START of your story, and how they think or feel at the END. That change is your story’s shape.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="At the start, my kid... By the end, my kid..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">At the start, [kid] thinks ___.</li>
 <li style="margin-bottom:4px;">By the end, [kid] knows ___.</li>
 <li style="margin-bottom:4px;">[Kid] still wants ___, but now ___.</li>
 <li style="margin-bottom:4px;">The story changes [kid] from ___ to ___.</li>
         </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      </details>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 8, Day 4.</strong> Still planning. Nothing to draft yet.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Write 2–3 sentences: how your kid thinks or feels at the START of your story, and how they think or feel at the END. That change is your story’s shape.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="At the start, my kid... By the end, my kid..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3060,7 +3198,7 @@ I sha’n’t be gone long.—You come too.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3419,7 +3557,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4397,6 +4535,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-vocab journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

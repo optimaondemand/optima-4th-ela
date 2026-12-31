@@ -22,7 +22,7 @@
    "label": "Before the word work"
   },
   "morphology": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-19-1-morphology",
    "label": "About the candles"
   },
@@ -323,10 +323,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your conclusion.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your conclusion in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -339,5 +341,169 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his ending",
+   "doc": "So that’s why Annemarie is brave. The end.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is how my essay ends right now."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can see that it ended. But what do you want me to remember?",
+     "find": "The end."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Okay. The end has to go.",
+     "find": " The end."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Move one. I say my claim in new words. Annemarie didn’t set out to be a hero.",
+     "find": "So that’s why Annemarie is brave.",
+     "text": "Annemarie didn’t set out to be a hero."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move two. I tell how she changed. She became someone she didn’t plan to be.",
+     "find": "to be a hero.",
+     "text": " She was a ten-year-old who kept her voice steady and protected her sister. She became someone she didn’t plan to be."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Move three. I look forward, to real people. Real Danes showed the same kind of courage in 1943.",
+     "find": "plan to be.",
+     "text": " Real Danes showed the same kind of courage in 1943. They were ordinary people doing the right thing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I remember people like that. They were ordinary, just as you say. That’s a good thing to leave me with.",
+     "find": "ordinary people doing the right thing"
+    }
+   ],
+   "end": "Now it’s your turn. Write your three moves in order.",
+   "ask": {
+    "who": "writer",
+    "q": "Which move do you want to start with?",
+    "opts": [
+     {
+      "t": "Say my claim in new words",
+      "reply": "Cover up your claim. Then say it again without looking."
+     },
+     {
+      "t": "Tell how my character changed",
+      "reply": "Think about the first chapter and the one you just read. What’s different?"
+     },
+     {
+      "t": "Look forward",
+      "reply": "Ask what real people could learn from your character."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go in order. Start with: My character didn’t set out to."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-19-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-19-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-19-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-19-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The tortoise is determined. Which sentence looks forward?",
+    "opts": [
+     {
+      "t": "The next time something feels too hard, take one more slow step.",
+      "ok": true,
+      "why": "Yes! It leaves the story and tells readers something they can use."
+     },
+     {
+      "t": "The tortoise is determined.",
+      "ok": false,
+      "why": "That’s the claim again, word for word."
+     },
+     {
+      "t": "The hare took a nap under a tree.",
+      "ok": false,
+      "why": "That goes back into the story. A look forward goes past it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My conclusion",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My conclusion",
+   "items": [
+    "I said my claim in new words.",
+    "I told how my character changed.",
+    "I looked forward, past the book."
+   ],
+   "next": "Next time, you’ll read your essay aloud and fix the bumpy parts.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-19-1-ww-goal-example.mp3"
  }
 }

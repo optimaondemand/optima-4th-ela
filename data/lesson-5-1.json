@@ -1,0 +1,453 @@
+{
+ "connector": "Our goat got shut in the feed room once, and she cried until I came with a flashlight. I thought about that when I read this chapter. Mrs. Frisby is locked in, it’s dark, and she knows something the rats don’t. You don’t have to wait long. A lot happens in one night.",
+ "writingFocus": "Revise",
+ "dol": {
+  "a": {
+   "raw": "hurry the others are waiting justin called running toward the garden",
+   "fixed": "<strong>“Hurry!</strong> <strong>The</strong> others are <strong>waiting,”</strong> <strong>Justin</strong> <strong>called,</strong> running toward the <strong>garden.</strong>",
+   "why": "Quotation marks go around the words he says. Hurry needs a capital H and an exclamation point. The starts a new sentence, so it needs a capital T. A comma goes inside the last quotation mark, and another one goes after called. Justin needs a capital, and a period ends the sentence."
+  },
+  "b": {
+   "raw": "stop the rope is slipping brutus shouted pulling with all his strength",
+   "fixed": "<strong>“Stop!</strong> <strong>The</strong> rope is <strong>slipping,”</strong> <strong>Brutus</strong> <strong>shouted,</strong> pulling with all his <strong>strength.</strong>",
+   "why": "Quotation marks go around the words he says. Stop needs a capital S and an exclamation point. The starts a new sentence, so it needs a capital T. A comma goes inside the last quotation mark, and another one goes after shouted. Brutus needs a capital, and a period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell why Justin makes the door look like it fell open by itself.",
+  "journal-q2": "… and tell how Mrs. Frisby feels about what he says.",
+  "journal-q3": "… and copy a few of the author’s words that sound fast."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 32
+ },
+ "hints": {
+  "fill1": {
+   "h1": "It already happened. Which ending do you hear at the end of walked?",
+   "why": "-ed means it already happened: call + ed."
+  },
+  "fill2": {
+   "h1": "It’s happening right now. Say, “Shh! I am read…”",
+   "why": "-ing means it’s happening now: read + ing."
+  },
+  "fill3": {
+   "h1": "You’re comparing two days. This one is more warm than that one.",
+   "why": "-er means more: warm + er."
+  },
+  "fill4": {
+   "h1": "No other day was this warm. Which ending means the most?",
+   "why": "-est means the most: warm + est."
+  }
+ },
+ "miss": {
+  "match": {
+   "vantage": "Think of Mia at the top of the slide. What could she do from up there?",
+   "conference": "The teachers had one in the library. What were they doing together?",
+   "thoughtfully": "Think of Omar and the cookie. How was he acting?",
+   "patchwork": "Think of the quilt. What was it made of?"
+  },
+  "sort": {
+   "Nicodemus": "Is this any rat, or one rat in particular? Look at the first letter.",
+   "NIMH": "This is the name of one place. Look at how it’s written.",
+   "Thorn Valley": "Is this any valley, or just one? Look at the capital letters.",
+   "mouse": "There are lots of these. Does it name just one?",
+   "garden": "Any yard could have one. Does it name one in particular?",
+   "farmer": "This could be anybody with a farm. Look at the first letter.",
+   "run → running": "Count the n’s in run. Now count them in running.",
+   "stop → stopped": "Count the p’s in stop. Now count them in stopped.",
+   "dig → digging": "Count the g’s in dig. Now count them in digging.",
+   "jump → jumping": "Look at the p. Is there one, or are there two?",
+   "walk → walked": "Look at the k. Is there one, or are there two?",
+   "help → helped": "Look at the p. Is there one, or are there two?"
+  }
+ },
+ "copia": {
+  "seed": "The rats <b data-verb>moved</b> the house.",
+  "eg": [
+   "In the moonlight, the rats moved the house.",
+   "The rats <i>rolled</i> the house.",
+   "The rats moved the house across the garden."
+  ]
+ },
+ "wordgame": {
+  "type": "heave",
+  "strand": "Morphology",
+  "kicker": "One Night to Do It",
+  "h": "Move the house",
+  "voice": "Tap an ending, then the word it finishes. Or drag the ending onto the word. Say the whole word out loud to check it.",
+  "meanings": {
+   "ed": "already happened",
+   "ing": "happening now",
+   "er": "more",
+   "est": "the most"
+  },
+  "why": {
+   "icon": "🏠",
+   "q": "Why move a house?",
+   "t": "In Chapter 25, the rats move Mrs. Frisby’s cement block to a safe spot behind the big stone. They do it one step at a time, and every step changes where the house is. An ending changes a word, too. Each right word is one more step."
+  },
+  "winDay": "The house is in its new hole, and the plow can’t reach it. You can read these words by finding the base word and checking the ending."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "What it all adds up to",
+   "intro": "Jot down moments that stick with you. Then look for the big idea.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "A moment I noticed",
+     "hint": "A choice, a risk, or something somebody said",
+     "rows": 3
+    },
+    {
+     "label": "What it shows about people",
+     "hint": "What do you learn from it?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "This chapter is teaching me that…",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q2",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "A theme is a big idea about people that a book teaches. To find it, collect small details and ask what they all have in common.",
+  "vocab": [
+   [
+    "vantage",
+    "A place from which you can see well."
+   ],
+   [
+    "conference",
+    "A meeting where people talk about an important topic."
+   ],
+   [
+    "thoughtfully",
+    "In a careful, considerate way, thinking about others."
+   ],
+   [
+    "patchwork",
+    "Something made of many small pieces put together."
+   ]
+  ],
+  "wordParts": "These endings change a word. -ed means it already happened, -ing means it’s happening now, -er means more, and -est means the most: jumped, running, taller, tallest.",
+  "grammar": "A proper noun names one particular person, place or thing, and it always starts with a capital letter: Nicodemus, Thorn Valley. A common noun names any one of a kind: mouse, garden.",
+  "spelling": "Double the last letter when the word is one syllable, ends in one vowel and one consonant, and the ending starts with a vowel: run, running; stop, stopped. Jump ends in two consonants, so it doesn’t double: jumping."
+ },
+ "virtue": {
+  "kind": "line",
+  "title": "Bad news, right away",
+  "intro": "Honesty means telling the truth, even when it’s hard to say. Mrs. Frisby has terrible news. As soon as she’s out of the cage, she tries to tell Justin. He says to wait until they’re outside, and then she tells him everything.",
+  "line": "Write one sentence: Why is it better for the rats to hear bad news right away?",
+  "placeholder": "It’s better to hear it right away because…",
+  "kicker": "Honesty Watch · after you read",
+  "icon": "🐭",
+  "name": "honesty"
+ },
+ "plate": {
+  "src": "plates/frisby-5-1.jpg",
+  "alt": "A dark country road under a sky full of stars.",
+  "credit": "Starry Night, Jean-François Millet, about 1850–1865. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-1-welcome",
+   "label": "June’s welcome"
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/june/g4ela-5-1-morphology",
+   "label": "June · fast, faster, fastest"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-1-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. Mrs. Frisby is locked in a cage, and she’s the only one who knows what’s coming. I stayed up way past my bedtime for this chapter. Her kids are waiting, and so are the rats. See how much gets done in one night.",
+  "morphology": "My brother thinks he’s the fastest one on the farm. He’s fast. The goat is faster. He’ll have to settle for third. One ending compares two things, and another one picks the winner. Watch for both of them today.",
+  "read": "This chapter moves quickly, so I read it twice. The first time, I just wanted to know if she got out. The second time, I watched how the rats work together. When they start moving the house, stop and picture every step."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Look at the chunk at the end of each one.",
+    "Tap See what was hiding.",
+    "Play the game: tap an ending, then the word it finishes.",
+    "In Show What You Know, tell about one suffix."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out conference.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the six nouns.",
+    "Tap a noun, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, name the two groups."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look at the last letter of each short word. What happened to it?",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, tell the doubling rule."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 25.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the What it all adds up to boxes.",
+    "After you read, do the Honesty Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Revise one sentence and type the new version.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes a mix-up",
+   "doc": "He ran over there. It almost hit him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read this part out loud, and it sounded wrong."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m mixed up. Who is he? And where is over there?",
+     "find": "He ran over there."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh! I mean Bingo. And he ran right into the road.",
+     "find": "He ran over there.",
+     "text": "Bingo darted into the road."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What almost hit him?",
+     "find": "It almost hit him."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The bike! I knew that, but I never said it.",
+     "find": "It almost hit him.",
+     "text": "A bike just missed him."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There. Now I can see the whole thing.",
+     "find": "A bike just missed him."
+    }
+   ],
+   "end": "Now it’s your turn. Pick one sentence, and read it out loud.",
+   "ask": {
+    "who": "writer",
+    "q": "What happens when you read your sentence out loud?",
+    "opts": [
+     {
+      "t": "I trip over it",
+      "reply": "It may be too long. Try making it two sentences."
+     },
+     {
+      "t": "It sounds boring",
+      "reply": "Find the verb. Can you think of a stronger one?"
+     },
+     {
+      "t": "Somebody might get mixed up",
+      "reply": "Look for he, it or there. Tell us who, what or where."
+     },
+     {
+      "t": "It sounds fine",
+      "reply": "Good! Pick another one, and listen again."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-5-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-5-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-5-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-5-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-5-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-5-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-5-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is the clearest?",
+    "opts": [
+     {
+      "t": "Grandpa dropped the cake in the driveway.",
+      "ok": true,
+      "why": "Yes! I know who, I know what, and I know where."
+     },
+     {
+      "t": "He dropped it.",
+      "ok": false,
+      "why": "Who dropped what? I can’t tell."
+     },
+     {
+      "t": "The cake got dropped out there by him.",
+      "ok": false,
+      "why": "I had to read that one twice. Who dropped it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "One clear sentence",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "One clear sentence",
+   "items": [
+    "I read my sentence out loud.",
+    "I made it clearer or stronger.",
+    "I read the new one out loud, too."
+   ],
+   "next": "Next time, you’ll work on the very first thing your reader sees.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.4",
+    "title": "My most important moment"
+   },
+   {
+    "lid": "4.4",
+    "title": "Wake up a sleepy line"
+   }
+  ],
+  "carryTitle": "Your writing from last week",
+  "exampleClip": "assets/audio/guide/ww/g4ela-5-1-ww-goal-example.mp3"
+ }
+}

@@ -2224,7 +2224,8 @@ body {
  "transcripts": {
   "welcome": "Hey, I’m Marcus. I grew up on Maryland’s Eastern Shore, near the Choptank River, and last summer I led walking tours on the same roads Harriet Tubman knew as a girl. This year I’m writing my first research paper about her, so we’re learning together. Today you’ll read Chapter 1. Here’s the question: what does one ordinary day tell us about Harriet’s life, and about what she dreams of?",
   "guide2": "Freedom Watch. On my tours, I’d stop people at the edge of a marsh and ask them to just look for one minute. Most people noticed more in that minute than on the whole walk. Harriet can’t leave the house where she works, but she can look. Watch what she sees through the window, and what it makes her wonder. Sometimes freedom starts that small.",
-  "read": "Chapter 1 opens on a spring day that’s beautiful outside and full of work inside. Keep track of what Harriet does, what she eats, and where her eyes go when nobody is watching her. Near the end, something goes badly wrong. Notice who comes looking for her, and the question she asks him. I underlined that question in my own copy."
+  "read": "Chapter 1 opens on a spring day that’s beautiful outside and full of work inside. Keep track of what Harriet does, what she eats, and where her eyes go when nobody is watching her. Near the end, something goes badly wrong. Notice who comes looking for her, and the question she asks him. I underlined that question in my own copy.",
+  "morphology": "The front of a word is like a trail sign. It tells you which way to go. One of today’s front parts means out, and one means after. For example, when you exhale, you breathe out. Read the meaning first. Then choose the part."
  },
  "media": {
   "welcome": {
@@ -2253,6 +2254,11 @@ body {
   },
   "copia": {
    "kind": ""
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-20-1-morphology",
+   "label": "Marcus · trail signs"
   }
  },
  "wordgame": {
@@ -2388,10 +2394,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Write one opinion sentence and one research sentence about Harriet (using Ch. 1).",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your two sentences in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -2404,6 +2412,136 @@ body {
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tries a research sentence",
+   "doc": "I think Harriet Tubman was the bravest person in American history.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I just finished an opinion essay, so this is how I start. I think Harriet Tubman was the bravest person in American history."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those two words tell me it’s an opinion, and that’s okay. Now, what does your book say?",
+     "find": "I think"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I’ll look in Chapter 1. According to Sterling, Harriet was not yet eight, and she was up before the sun to light the fires.",
+     "find": "American history.",
+     "text": "\nAccording to Sterling, Harriet was not yet eight, and she was up before the sun to light the fires."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Dorothy Sterling wrote the book. So this tells me where you found your fact, and I can go check it.",
+     "find": "According to Sterling"
+    }
+   ],
+   "end": "Now it’s your turn. Write one of each.",
+   "ask": {
+    "who": "writer",
+    "q": "Which one is easier for you?",
+    "opts": [
+     {
+      "t": "Opinions",
+      "reply": "Me too. I write what I think first. Then I look for facts."
+     },
+     {
+      "t": "Research",
+      "reply": "Nice. Remember to say where you found it."
+     },
+     {
+      "t": "They’re both easy",
+      "reply": "Great. Make them sound different from each other."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Try this. Does it say I think? Or does it say according to?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-20-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-20-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-20-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-20-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-20-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-20-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-20-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-20-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-20-1-ww-demo-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-20-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is research?",
+    "opts": [
+     {
+      "t": "According to the library book, one hive can hold thousands of bees.",
+      "ok": true,
+      "why": "Yes! It gives a fact, and it tells where the fact came from."
+     },
+     {
+      "t": "Honeybees are cute.",
+      "ok": false,
+      "why": "Cute is what someone thinks. Somebody else could disagree."
+     },
+     {
+      "t": "I think everyone should like bees.",
+      "ok": false,
+      "why": "The words I think tell you it’s an opinion."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My opinion and research sentences",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My opinion and research sentences",
+   "items": [
+    "My opinion sentence tells what I think.",
+    "My research sentence has a fact from Chapter 1.",
+    "I named where I found the fact."
+   ],
+   "next": "Next time, you’ll list questions you wonder about.",
+   "min": 40
+  },
+  "carry": [],
+  "carryTitle": "",
+  "exampleClip": "assets/audio/guide/ww/g4ela-20-1-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2662,7 +2800,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.2.2</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.4</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.C.4.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3156,50 +3294,34 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#2D5F3F;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Research Question</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Gather Notes</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Organize + Draft</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate w/ Facts</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise + Edit</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish + Present</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> This quarter you shift from opinion writing ("I think...") to research writing ("Sources say..."). Today: meet research writing. What it is, why it matters, and how it&rsquo;s different from the opinion essay you just wrote.</p></div>
-      <div class="key-concept" style="background:#F0F7F1;border-color:#A8C8A8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#2D5F3F;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam &mdash; our example writer &mdash; is starting Q4. He&rsquo;s switching from opinion to research. Today he learns the difference.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#B8763D;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s old Q3 opinion sentence (from his fiction essay last quarter): <em>The main character shows real courage because she stays calm under fear.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #A8C8A8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#2D5F3F;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s new Q4 research sentence: <em>According to Dorothy Sterling, in 1827 Harriet was not yet eight years old, and she already worked in the Big House.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Opinion writing says "<strong>I think.</strong>" Research writing tells what books and other sources say. Both are fine. But now you will report what you find &mdash; not what you feel.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write one opinion sentence and one research sentence</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">An opinion tells what you think. Research tells what a source says. For example: Bees are the best insects. That’s an opinion. A library book says honeybees live in hives. That’s research.</p></div>
+        <p class="g4w-arc-k">This week: find your research question</p><ol class="g4w-arc"><li class="now">Research</li><li>Wonder</li><li>Choose</li><li>Sources</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Opinion vs. Research</div>
-        <p style="font-size:14px;">Same topic, two kinds of writing.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s comparison (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><strong style="color:#C7922C;">OPINION (Q3):</strong><br>I think Harriet Tubman was the bravest person in American history.</div><div style="background:#E8F1E8;border:1px solid #A8C8A8;border-radius:8px;padding:10px;"><strong style="color:#4A7C2E;">RESEARCH (Q4):</strong><br>According to Sterling, Harriet, not yet eight, was up before the sun to light the fires, and she rocked the baby even after dark.</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; write ONE opinion sentence and ONE research sentence about Harriet (using Ch. 1):</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 4px 0;"><strong>OPINION (what you think):</strong> I think ___ because ___</p><p style="margin:0;"><strong>RESEARCH (what the chapter shows):</strong> According to Sterling, ___</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam tries a research sentence</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the research</h3>
+      <p class="g4w-ww-say">Read each sentence. Then tap the one that tells what a source says.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your two sentences</h3>
+      <p class="g4w-ww-say">Open your book to Chapter 1. Then write.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write ONE opinion sentence and ONE research sentence about Harriet using Ch. 1. Notice how different they sound.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Opinion: I think ___. Research: According to Sterling, ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;According to Sterling, ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;The chapter says ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;In 1827, ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Write ONE opinion sentence and ONE research sentence about Harriet using Ch. 1. Notice how different they sound.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Opinion: I think ___. Research: According to Sterling, ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3207,7 +3329,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3564,7 +3686,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4538,6 +4660,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

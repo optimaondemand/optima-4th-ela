@@ -241,5 +241,171 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam maps his story",
+   "doc": "Beginning: Mateo wants to make the team.\nMiddle: He goes to tryouts.\nEnd: He finishes.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my map. It’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Only one thing? But that’s hardly any trouble at all! What goes wrong first?",
+     "find": "He goes to tryouts."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, twenty boys look like they belong there, and Mateo almost turns around.",
+     "find": "He goes to tryouts.",
+     "text": "1. Twenty boys look like they belong, and Mateo almost turns around."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then something worse. He trips in front of everyone.",
+     "find": "turns around.",
+     "text": " 2. He trips in front of everyone and thinks about leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And the worst one. Coach calls penalty kicks, and Mateo’s knee is bleeding.",
+     "find": "about leaving.",
+     "text": " 3. Coach calls penalty kicks, and Mateo’s knee is bleeding."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the end, too. He finishes before he even sees the list.",
+     "find": "He finishes.",
+     "text": "He finishes tryouts before he even sees the list."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One, two, three, and every one more dreadful than the last. I could hardly breathe!",
+     "find": "Mateo’s knee is bleeding"
+    }
+   ],
+   "end": "Now it’s your turn. Fill in the beginning first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will be hardest for you?",
+    "opts": [
+     {
+      "t": "The beginning",
+      "reply": "You already have it. Look at your character card."
+     },
+     {
+      "t": "Three things in the middle",
+      "reply": "Write the first one. Then ask: what would make this worse?"
+     },
+     {
+      "t": "The end",
+      "reply": "Look at how your kid changes. End there."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell your story out loud to somebody in one minute. Then write it down."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A boy forgets his lines in the play. What would make it worse?",
+    "opts": [
+     {
+      "t": "The curtain opens, and his whole family is in the front row.",
+      "ok": true,
+      "why": "Yes! Now everybody’s watching, so forgetting matters more."
+     },
+     {
+      "t": "He remembers his lines.",
+      "ok": false,
+      "why": "That fixes the problem. The middle needs more trouble first."
+     },
+     {
+      "t": "He likes his costume.",
+      "ok": false,
+      "why": "That’s nice, but it doesn’t make things harder."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My story map",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My story map",
+   "items": [
+    "My beginning tells who, where and what my kid wants.",
+    "Three things go wrong, and the worst is last.",
+    "My end shows how my kid changes."
+   ],
+   "next": "Next time, you’ll turn your map into five scenes.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "8.4",
+    "title": "How my kid changes"
+   },
+   {
+    "lid": "9.1",
+    "title": "My kid’s want and wall"
+   },
+   {
+    "lid": "9.2",
+    "title": "My two walls"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-3-ww-goal-example.mp3"
  }
 }

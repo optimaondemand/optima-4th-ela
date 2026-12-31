@@ -1,0 +1,405 @@
+{
+ "connector": "When something big happens on our farm, Dad calls everybody to the kitchen table, even my brother. He tells us what’s going on, and he doesn’t pretend it’s fine if it isn’t. Nicodemus calls a meeting like that. Everybody comes, even the babies. Listen to what they have to decide.",
+ "writingFocus": "Revise",
+ "dol": {
+  "a": {
+   "raw": "brutus called down to mrs frisby",
+   "fixed": "<strong>Brutus</strong> called down to <strong>Mrs. Frisby.</strong>",
+   "why": "Brutus is a name, so it needs a capital. Mrs. Frisby needs two capitals and a period after Mrs. A period ends the sentence."
+  },
+  "b": {
+   "raw": "isabella looked up at mr ages",
+   "fixed": "<strong>Isabella</strong> looked up at <strong>Mr. Ages.</strong>",
+   "why": "Isabella is a name, so it needs a capital. Mr. Ages needs two capitals and a period after Mr. A period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell how long she thinks they can use the house.",
+  "journal-q2": "… and tell one thing they have to leave undone.",
+  "journal-q3": "… and tell what Nicodemus thanks her for."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 32,
+  "journal-q3": 24
+ },
+ "miss": {
+  "match": {
+   "-ed": "Think of yesterday. Which meaning is about something that already happened?",
+   "-ing": "Think of right now. Which meaning is about something that’s still going on?",
+   "-er": "Put two people side by side. Which meaning compares them?",
+   "-est": "Only one person can win the race. Which meaning is about the winner?",
+   "vantage": "Think of Mia at the top of the slide. What could she do from up there?",
+   "conference": "The teachers had one in the library. What were they doing together?",
+   "thoughtfully": "Think of Omar and the cookie. How was he acting?",
+   "patchwork": "Think of the quilt. What was it made of?"
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Test your big idea",
+   "intro": "Start with a guess. See if this chapter fits it.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "A moment that fits my idea",
+     "hint": "Which part proves it?",
+     "rows": 3
+    },
+    {
+     "label": "A moment that doesn’t quite fit",
+     "hint": "What makes it different?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "My big idea, fixed so it covers both:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q2",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "Make a guess about the theme, and test it as you read. If a moment doesn’t fit, fix your sentence so it works for the whole book.",
+  "vocab": [
+   [
+    "vantage",
+    "A place from which you can see well."
+   ],
+   [
+    "conference",
+    "A meeting where people talk about an important topic."
+   ],
+   [
+    "thoughtfully",
+    "In a careful, considerate way, thinking about others."
+   ],
+   [
+    "patchwork",
+    "Something made of many small pieces put together."
+   ]
+  ],
+  "wordParts": "These endings change a word. -ed means it already happened, -ing means it’s happening now, -er means more, and -est means the most: jumped, running, taller, tallest.",
+  "grammar": "A proper noun names one particular person, place or thing, and it always starts with a capital letter: Nicodemus, Thorn Valley. A common noun names any one of a kind: mouse, garden.",
+  "spelling": "Double the last letter when the word is one syllable, ends in one vowel and one consonant, and the ending starts with a vowel: run, running; stop, stopped. Jump ends in two consonants, so it doesn’t double: jumping."
+ },
+ "virtue": {
+  "kind": "log",
+  "title": "Honesty log",
+  "intro": "Which moment from Chapter 26 shows honesty the best? Tap one.",
+  "options": [
+   {
+    "t": "Mrs. Frisby repeats what Mr. Fitzgibbon said, word for word."
+   },
+   {
+    "t": "When she doesn’t know something for certain, she says, “I’m not sure.”"
+   },
+   {
+    "t": "Nicodemus admits that they’re just guessing about who the men are."
+   },
+   {
+    "t": "Nicodemus tells the rats that some of them have to stay behind."
+   }
+  ],
+  "line": "Finish the sentence: This shows honesty because…",
+  "placeholder": "This shows honesty because…",
+  "kicker": "Honesty Watch · after you read",
+  "icon": "🐭",
+  "name": "honesty"
+ },
+ "plate": {
+  "src": "plates/frisby-5-2.jpg",
+  "alt": "A crowd gathers outdoors to listen to a man speak.",
+  "credit": "Stump Speaking, George Caleb Bingham, 1853–1854. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-2-welcome",
+   "label": "June’s welcome"
+  },
+  "grammar": {
+   "kind": "video",
+   "path": "guide/june/g4ela-5-2-grammar",
+   "label": "June · names get capitals"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-2-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. You’d think everybody could rest now, but they can’t. The rats have one day to get ready, and they need Mrs. Frisby to tell them everything she heard. Notice how careful she is with her words.",
+  "grammar": "Our goat is named Clementine. If I write goat, I could mean any goat in the county. If I write Clementine, with a capital, you know just which one ate the toast. Look for the names that point to only one.",
+  "read": "Nicodemus asks a lot of questions today. The rats are making a big plan from Mrs. Frisby’s answers, so every one of them matters. Near the end, he has to tell them something hard. I wouldn’t want that job."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each suffix means.",
+    "Tap a suffix, then tap its meaning. The words in the parentheses help."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every proper noun.",
+    "In the box, tell about one of them."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the sentence out loud.",
+    "Tap every word that doubled its last letter.",
+    "In the box, tell about one word you tapped."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapter 26.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the Test your big idea boxes.",
+    "After you read, do the Honesty Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Type a new version of your opening sentence.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam cuts a sentence",
+   "doc": "This is a story about my dog. “BINGO!” I shouted at the empty street.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I added a sentence at the top, so everybody would know what it’s about."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’d find that out by myself. Do you need it?",
+     "find": "This is a story about my dog."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I guess not. It starts better without it.",
+     "find": "This is a story about my dog. "
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I hear you yelling right away. Did he come back?",
+     "find": "“BINGO!”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "No. It was so quiet.",
+     "find": "the empty street.",
+     "text": " Nobody barked back."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh, no. Now I have to keep reading.",
+     "find": "Nobody barked back."
+    }
+   ],
+   "end": "Now it’s your turn. Read your opening like you’ve never seen it before.",
+   "ask": {
+    "who": "writer",
+    "q": "How does your story start right now?",
+    "opts": [
+     {
+      "t": "It tells what it’s about",
+      "reply": "Cover that sentence with your hand. Does the next one make a better start?"
+     },
+     {
+      "t": "It starts with the day or the weather",
+      "reply": "What’s the first thing that went wrong? Try starting there."
+     },
+     {
+      "t": "It starts in the middle of the action",
+      "reply": "Great! Is there one word you could make stronger?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Read it to somebody, and then stop. Do they ask what happens next?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-5-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-5-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-5-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-5-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-5-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-5-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-5-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which opening makes you want to keep reading?",
+    "opts": [
+     {
+      "t": "Something was moving inside my backpack.",
+      "ok": true,
+      "why": "Yes! What is it? I need to know."
+     },
+     {
+      "t": "This story is about my backpack.",
+      "ok": false,
+      "why": "That tells me the topic. What happened to your backpack?"
+     },
+     {
+      "t": "I have a blue backpack.",
+      "ok": false,
+      "why": "Lots of people do. What’s different about this one?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "A better opening",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "A better opening",
+   "items": [
+    "I read my opening like a stranger.",
+    "My first sentence makes the reader wonder.",
+    "I like this one better than my old one."
+   ],
+   "next": "Next time, you’ll work on your ending.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.1",
+    "title": "My opening"
+   },
+   {
+    "lid": "5.1",
+    "title": "One clear sentence"
+   }
+  ],
+  "carryTitle": "Your writing so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-5-2-ww-goal-example.mp3"
+ }
+}

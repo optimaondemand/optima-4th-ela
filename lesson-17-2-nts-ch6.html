@@ -2168,7 +2168,7 @@ body {
    "label": "About today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-17-2-grammar",
    "label": "About today’s grammar"
   },
@@ -2465,10 +2465,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your intro.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2508,6 +2510,158 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his introduction",
+   "doc": "This is about Annemarie. She is brave. I am going to tell you why.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my first try. It’s short, and it’s a little boring."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You don’t have to tell me that you’re going to tell me. Just start. Put me in the moment.",
+     "find": "I am going to tell you why."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Okay, that’s gone.",
+     "find": " I am going to tell you why."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now my hook. What would you do if a soldier stopped you and asked you questions?",
+     "find": "This is about Annemarie.",
+     "text": "What would you do if a soldier stopped you and asked you questions?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And my claim goes last. Annemarie shows real courage because she stays calm under fear.",
+     "find": "She is brave.",
+     "text": "Annemarie shows real courage in Ch. 1 because she stays calm under fear instead of running or freezing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put me right there, so I want to know what she did. Then your claim tells me.",
+     "find": "What would you do"
+    }
+   ],
+   "end": "Now it’s your turn. Write your hook. Then add your claim.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you hook your reader?",
+    "opts": [
+     {
+      "t": "Ask a question",
+      "reply": "That’s what I did. Ask something the reader has to think about."
+     },
+     {
+      "t": "Start in a scary or exciting moment",
+      "reply": "Good. Pick the moment your claim is about."
+     },
+     {
+      "t": "Start with Imagine",
+      "reply": "Nice. Tell what to imagine in one sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Find the moment in the book that you remember best. Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-17-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-17-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which hook makes you want to read about the tortoise and the hare?",
+    "opts": [
+     {
+      "t": "What if everyone laughed at you before the race even started?",
+      "ok": true,
+      "why": "Yes! It puts you in the tortoise’s place, so you want to know what happens."
+     },
+     {
+      "t": "My essay is about a tortoise.",
+      "ok": false,
+      "why": "That names the topic. It doesn’t make anyone curious."
+     },
+     {
+      "t": "The tortoise is determined because he never stops.",
+      "ok": false,
+      "why": "That’s a claim. It’s a good one, but it comes after the hook."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My introduction",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My introduction",
+   "items": [
+    "My first sentence hooks the reader.",
+    "My claim comes last.",
+    "I didn’t write “I am going to tell you.”"
+   ],
+   "next": "Next time, you’ll write your first body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.1",
+    "title": "My quote sandwich"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-17-2-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2766,7 +2920,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.2</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.K12.EE.1.1</span></div>
     </div>
     <div class="standards-group">
@@ -3232,49 +3386,34 @@ I shall not live in vain.</div>
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Evidence + Drafting</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Elaborate</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: write your INTRO paragraph. It does two jobs: hook the reader and state your claim. Keep it short and confident.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam has his claim and his quote sandwich. Today he writes the opening paragraph of his opinion essay.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s first draft: <em>This is about Annemarie. She is brave. I am going to tell you why.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s revised intro: <em>When soldiers pound on your door in the middle of the night and you spot something that could get your best friend killed, you have only seconds to act. Annemarie Johansen does. <strong>Annemarie shows real courage in Ch. 5 because she acts before fear can stop her.</strong></em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam&rsquo;s new intro HOOKS the reader with a specific moment, then states his CLAIM in the last sentence. Hook + claim &mdash; that&rsquo;s an intro.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write an introduction with a hook and your claim</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">A hook pulls the reader in. For example: What would you do if a wolf knocked on your door? The third pig is wise because he planned ahead. The question is the hook. The claim comes last.</p></div>
+        <p class="g4w-arc-k">This week: start drafting your essay</p><ol class="g4w-arc"><li class="done">Quote</li><li class="now">Intro</li><li>Body 1</li><li>Body 2</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Intro Builder</div>
-        <p style="font-size:14px;">Two parts: 1) Hook (one sentence that drops the reader into the action). 2) Claim (your one-sentence opinion).</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s intro builder (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;margin-bottom:8px;"><strong>HOOK:</strong> When soldiers pound on your door in the middle of the night and you spot something that could get your best friend killed, you have only seconds to act. Annemarie Johansen does.</div><div style="background:#E8F1E8;border-radius:8px;padding:10px;"><strong style="color:#4A7C2E;">CLAIM:</strong> Annemarie shows real courage in Ch. 5 because she acts before fear can stop her.</div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; build YOUR intro:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>HOOK (1-2 sentences that drop the reader into the moment):</strong></p><p style="margin:0 0 10px 0;">____________________________________</p><p style="margin:0 0 6px 0;"><strong>CLAIM (your one-sentence opinion):</strong></p><p style="margin:0;">____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam writes his introduction</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the hook</h3>
+      <p class="g4w-ww-say">A hook makes the reader curious. Tap the best one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your introduction</h3>
+      <p class="g4w-ww-say">Write your hook first. Then use your claim from last week.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Draft your INTRO paragraph: 1-2 hook sentences plus your claim sentence. Use your claim from Week 16 (or revise it). Aim for confidence, not length.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Hook: ___. Claim: ___ shows real [courage/loyalty] because ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;When ___ happens, ___ has to ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;Imagine ___. That is what ___ faces in Ch. ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;___ shows real ___ because they ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Draft your INTRO paragraph: 1-2 hook sentences plus your claim sentence. Use your claim from Week 16 (or revise it). Aim for confidence, not length.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Hook: ___. Claim: ___ shows real [courage/loyalty] because ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3306,7 +3445,7 @@ I shall not live in vain.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3662,7 +3801,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4641,6 +4780,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

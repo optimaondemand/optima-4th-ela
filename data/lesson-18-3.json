@@ -37,7 +37,7 @@
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-18-3-spelling",
    "label": "About today’s spelling"
   },
@@ -348,10 +348,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Knot each body paragraph.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write a knot sentence for each body paragraph in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -378,5 +380,169 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam ties his knots",
+   "doc": "My claim: Annemarie shows real courage in Ch. 1.\nBody 1 ends: That is courage on a knife’s edge.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my claim, made short. And here’s how my first body paragraph ends."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like this ending. But a reader could forget what you’re trying to prove.",
+     "find": "That is courage on a knife’s edge."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "The key word in my claim is courage. I’ll use it in one more sentence.",
+     "find": "real courage"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And that is exactly why Annemarie’s actions in Chapter 1 show real courage, not just luck.",
+     "find": "knife’s edge.",
+     "text": " And that is exactly why Annemarie’s actions in Ch. 1 show real courage, not just luck."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There’s your knot. The word courage is back, so I remember your claim.",
+     "find": "not just luck"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My second paragraph needs its own knot. Annemarie’s instinct to protect Kirsti is courage of the most everyday kind.",
+     "find": "not just luck.",
+     "text": "\nBody 2 ends: Annemarie’s instinct to protect Kirsti is courage of the most everyday kind."
+    }
+   ],
+   "end": "Now it’s your turn. Write one knot for each body paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s the key word in your claim?",
+    "opts": [
+     {
+      "t": "Courage",
+      "reply": "Same as mine! Make sure your knot tells about your own paragraph."
+     },
+     {
+      "t": "Loyalty",
+      "reply": "Good one. Use the word loyalty, or loyal, in each knot."
+     },
+     {
+      "t": "A different word",
+      "reply": "Check your claim. Is that the word you’re trying to prove?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your claim again. Look for the word that names what your character shows."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-18-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-18-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-18-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-18-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-18-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-18-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-18-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: The tortoise is determined. Which last sentence is a knot?",
+    "opts": [
+     {
+      "t": "Every slow step shows how determined the tortoise is.",
+      "ok": true,
+      "why": "Yes! It uses determined, the key word from the claim."
+     },
+     {
+      "t": "The race was over before lunch.",
+      "ok": false,
+      "why": "That tells when the race ended. The key word, determined, isn’t there."
+     },
+     {
+      "t": "The hare was a very fast runner.",
+      "ok": false,
+      "why": "That’s about the hare. The claim is about the tortoise."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My knot sentences",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My knot sentences",
+   "items": [
+    "I found the key word in my claim.",
+    "I wrote one knot for each body paragraph.",
+    "Each knot uses my key word."
+   ],
+   "next": "Next time, you’ll put all five moves into one paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "17.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "18.1",
+    "title": "My stretched SO-WHAT"
+   },
+   {
+    "lid": "18.2",
+    "title": "My zoom-in"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-18-3-ww-goal-example.mp3"
  }
 }

@@ -37,7 +37,7 @@
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-15-3-spelling",
    "label": "About today’s spelling"
   },
@@ -253,5 +253,156 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam tests his sentence",
+   "doc": "Recess happens outside.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I want to write about recess. This is my sentence."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Could anyone say no to that?",
+     "find": "happens outside"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not really. It just happens outside. So it’s a fact."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "What do I want? I want a longer recess. Thirty minutes instead of fifteen.",
+     "find": "Recess happens outside.",
+     "text": "Recess should be thirty minutes long instead of fifteen."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Could someone disagree? Yes. A teacher might say we’d lose reading time.",
+     "find": "instead of fifteen.",
+     "text": "\nSomeone could disagree, because we’d lose reading time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Should is a good word for this. It tells me you want something to change.",
+     "find": "should be"
+    }
+   ],
+   "end": "Now it’s your turn. Test your sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "Who might disagree with you?",
+    "opts": [
+     {
+      "t": "A grown-up",
+      "reply": "Good. What would that person say?"
+     },
+     {
+      "t": "A friend",
+      "reply": "Nice. If your friend can argue with it, it’s a claim."
+     },
+     {
+      "t": "Nobody",
+      "reply": "Then it may be a fact. Try adding should or better than."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your sentence to somebody. Ask them: do you agree?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-15-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-15-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-15-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-15-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-15-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-15-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-15-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one passes the test?",
+    "opts": [
+     {
+      "t": "Libraries should be open every night.",
+      "ok": true,
+      "why": "Yes! Some people would say it costs too much, so you can argue about it."
+     },
+     {
+      "t": "Libraries have books.",
+      "ok": false,
+      "why": "Nobody could disagree. It’s a fact."
+     },
+     {
+      "t": "Our library is on Main Street.",
+      "ok": false,
+      "why": "You can check that on a map. It’s a fact."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "A claim people can argue with",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "A claim people can argue with",
+   "items": [
+    "Someone could disagree with my claim.",
+    "It’s one clear sentence.",
+    "I can think of who might say no."
+   ],
+   "next": "Next time, you’ll choose between two claims.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "One fact and one opinion"
+   },
+   {
+    "lid": "15.2",
+    "title": "My claim"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "exampleClip": "assets/audio/guide/ww/g4ela-15-3-ww-goal-example.mp3"
  }
 }

@@ -1,0 +1,41 @@
+"""Week 30, Prince Caspian Ch. 13-15. Sam uses Anne's apology (Ch. 10), then a theme about family with evidence from Ch. 6, 25 and 38."""
+from h import *
+WHO = NELL; PATH = ['Explain the style', 'Write quick action', 'Balance two ideas', 'Final response']; DAY_STEP = {1: 0, 4: 3}; PATH_LABEL = 'This week: finish Prince Caspian'
+DAYS = {
+ 1: D('Why Peter writes that way', 'explain why a character talks or writes a certain way',
+  'Notice the words, and tell what they show. For example: The wolf says, “Little pig, little pig, let me come in.” He uses a sweet voice, and that shows he’s trying to trick the pig.',
+  'Sam explains a fancy apology', 'Anne talks fancy when she says sorry to Mrs. Lynde.', [
+   W('none', 'This is from Chapter 10 of Anne of Green Gables.'),
+   T('highlight', 'Let me hear it. Which words sound fancy to you?', 'fancy'),
+   W('replace', 'She says she couldn’t tell all her sorrow if she used up a whole dictionary.', 'Anne talks fancy when she says sorry to Mrs. Lynde.', 'When Anne says sorry to Mrs. Lynde, she says she couldn’t tell all her sorrow if she “used up a whole dictionary.”'),
+   T('highlight', 'She could have just said sorry. What do all those extra words tell you about her?', '“used up a whole dictionary.”'),
+   W('type', 'They show that Anne loves drama. They also show how much she wants to be forgiven.', 'whole dictionary.”', ' The big words show that Anne loves drama. They also show how much she wants to be forgiven.'),
+   T('highlight', 'First you looked at the words. Then you told me about the person who said them.', 'how much she wants to be forgiven')],
+  'Now it’s your turn. Read the first part of Peter’s letter out loud.',
+  ASK('What will you look at first?', ('The words he chose', 'Good. Pick one you’d never say to a friend. Why did he need it?'), ('Who will read it', 'Smart. How do you want an enemy to feel when he opens it?'),
+   ('How it sounds out loud', 'Nice. Read it slowly. Who else talks like that?'), ('I’m not sure yet', 'Write the letter the way you’d text it. Then ask what’s missing.')),
+  'Try it together: what do the words show?', 'Read the words. Then tap what they show about the speaker.',
+  G('The troll roars, “Who’s that tramping over my bridge?” What do his words show?', ('He thinks the bridge belongs to him, and he’s angry.', True, 'Yes! The word my and the word tramping both show it.'),
+   ('He’s standing under a bridge.', False, 'That tells where he is. What do his words show?'), ('He says something to the goat.', False, 'True, but how does he say it?')),
+  'Your turn: explain Peter’s letter', 'Think about Peter’s words. Then write 3 or 4 sentences.', [], '',
+  ['I told why Peter chose formal words.', 'I told what they show about Peter.', 'I told what they show about the moment.'], 'In Lesson 30.4, you’ll write your final response to the book.', 'Write your explanation in the box.', keepH='Peter’s words'),
+ 4: D('My final response', 'write a paragraph with a claim and 3 pieces of evidence',
+  'Each piece of evidence should prove your claim. For example, my claim is that the third pig thinks ahead. He picks bricks. He works all day. He has a fire ready. That’s three.',
+  'Sam writes his final response', 'Anne of Green Gables is about family. Marilla lets Anne stay.', [
+   W('none', 'I’m writing my last paragraph about Anne of Green Gables.'),
+   T('highlight', 'What does it say about family?', 'is about family'),
+   W('replace', 'It shows that a family is made of people who choose each other.', 'Anne of Green Gables is about family.', 'In Anne of Green Gables, L. M. Montgomery shows that a family is made of people who choose each other.'),
+   W('replace', 'Evidence one. Marilla demonstrates this when she keeps Anne instead of sending her to Mrs. Blewett.', 'Marilla lets Anne stay.', 'For example, Marilla demonstrates this when she keeps Anne instead of sending her to Mrs. Blewett.'),
+   W('type', 'Evidence two. Matthew shows it when he gets her a dress with puffed sleeves.', 'Mrs. Blewett.', ' Matthew also shows this when he gets Anne a dress with puffed sleeves.'),
+   W('type', 'And evidence three comes from the last chapter. Anne gives up college so she can stay with Marilla.', 'puffed sleeves.', ' Even in the last chapter, Anne gives up college so she can stay with Marilla.'),
+   W('type', 'Then why it matters. You don’t have to be born into a family to belong to it.', 'stay with Marilla.', ' This matters because you don’t have to be born into a family to belong to it.'),
+   T('highlight', 'The start, the middle and the end of the book, and all three say choose. That’s strong proof.', 'people who choose each other')],
+  'Now it’s your turn. Pick your question.',
+  ASK('Which question will you answer?', ('What makes a true leader', 'Good. Your paragraph from Lesson 28.4 can help you start.'), ('What the book says about loyalty', 'Nice. Think of someone who stayed and someone who didn’t.'),
+   ('I like both', 'List evidence for each one. Pick the longer list.'), ('I’m not sure yet', 'Ask which character you’d want on your side. That may be your first piece of evidence.')),
+  'Try it together: find what fits', 'Read the claim. Then tap the evidence that proves it.',
+  G('Claim: The smallest billy goat is clever. Which evidence proves it?', ('He tells the troll to wait for his bigger brother.', True, 'Yes! His plan gets him across the bridge.'),
+   ('He has a small voice.', False, 'That’s about how he sounds. Does it show he’s clever?'), ('The troll lives under the bridge.', False, 'That’s about the troll. The claim is about the goat.')),
+  'Your turn: write your final response', 'Choose question 1 or question 2. Find 3 pieces of evidence. Then write.', [('28.4', 'What makes a good leader'), ('29.4', 'My theme paragraph')], 'Paragraphs that can help you',
+  ['My first sentence makes a claim.', 'I gave 3 pieces of evidence from the book.', 'My last sentence tells why it matters.'], 'Next week, you’ll compare all five books you read this year.', 'Write your final response in the box.', min=150),
+}

@@ -1,0 +1,40 @@
+"""Week 29, Prince Caspian Ch. 10-12. Sam explains a line from Anne of Green Gables Ch. 19 and writes about forgiving (Ch. 28 and 38), not trust, which is the page's theme."""
+from h import *
+WHO = NELL; PATH = ['Explain a line', 'Save the surprise', 'Say it twice', 'Theme paragraph']; DAY_STEP = {1: 0, 4: 3}; PATH_LABEL = 'This week: write about the theme'
+DAYS = {
+ 1: D('What Aslan means', 'explain a line from the book in your own words',
+  'Say it the way you’d tell a friend. For example: “Slow and steady wins the race.” I think it means that you don’t have to be the fastest. You just can’t quit.',
+  'Sam explains a line', 'Anne says, “Kindred spirits are not so scarce as I used to think.” I agree with her.', [
+   W('none', 'Anne says this in Chapter 19 of Anne of Green Gables.'),
+   T('highlight', 'You agree, but with what? Pretend I’ve never read the book.', 'I agree with her.'),
+   W('replace', 'Kindred spirits are people who understand you. Scarce means hard to find.', 'I agree with her.', 'I think she means that people who understand you aren’t as hard to find as they seem.'),
+   W('type', 'Then I’ll tell what made her say it. She has just made friends with Miss Barry, who was angry with her at first.', 'as they seem.', ' She has just made friends with Miss Barry, who was angry with her at first.'),
+   W('type', 'And what I can learn from it. You can’t tell who will be your friend until you talk.', 'at first.', ' So you can’t always tell who will be your friend until you talk to them.'),
+   T('highlight', 'Those are your words, not Anne’s. That’s how I know you understand her.', 'people who understand you')],
+  'Now it’s your turn. Read Aslan’s words out loud first.',
+  ASK('How will you figure out what he means?', ('Say it in easier words', 'Good. Change one hard part at a time.'), ('Look at what just happened', 'Smart. What did Lucy ask him right before that?'),
+   ('Think of my own life', 'Nice. Have you ever wondered what if? Start there.'), ('I’m not sure yet', 'Read it two times. Then finish this: He’s telling Lucy that.')),
+  'Try it together: find the explanation', 'An explanation uses new words. Tap one.',
+  G('“Don’t count your chickens before they hatch.” Which sentence explains it?', ('Don’t be sure of something until it really happens.', True, 'Yes! It tells what the saying means, and it doesn’t need chickens.'),
+   ('You shouldn’t count chickens before they hatch.', False, 'That’s the same saying again. What does it mean for people?'), ('Chickens hatch from eggs.', False, 'That’s true, but the saying isn’t really about chickens.')),
+  'Your turn: explain Aslan’s words', 'Think about his words. Then write 3 or 4 sentences.', [], '',
+  ['I used my own words.', 'I told why we can’t know what would have happened.', 'I told what we can know.'], 'In Lesson 29.4, you’ll write a paragraph about the theme.', 'Write what you think Aslan means in the box.', keepH='Aslan’s words'),
+ 4: D('My theme paragraph', 'state a theme and prove it with 2 examples',
+  'A topic is one word. A theme says something about it. For example, the topic is pride. The theme is: When you’re too proud, you stop trying. The hare stopped for a nap, and he lost.',
+  'Sam writes a theme paragraph', 'Anne of Green Gables is about forgiving.', [
+   W('none', 'My book is Anne of Green Gables, and my topic is forgiving.'),
+   T('highlight', 'That’s one word. What does the writer say about it?', 'forgiving'),
+   W('replace', 'She shows that when people refuse to forgive, they lose time with a friend.', 'Anne of Green Gables is about forgiving.', 'In Anne of Green Gables, L. M. Montgomery shows that when people refuse to forgive, they lose time with a friend.'),
+   W('type', 'Example one. In Chapter 28, Gilbert rescues Anne and asks to be friends, but she says no.', 'with a friend.', ' For example, in Chapter 28, Gilbert rescues Anne and asks to be friends, but she says no.'),
+   W('type', 'Example two is the opposite. In Chapter 38, she finally makes up with him, and they have years of talking to catch up on.', 'she says no.', ' In contrast, when Anne finally makes up with him in Chapter 38, they have years of talking to catch up on.'),
+   W('type', 'Then what it all shows.', 'to catch up on.', ' This shows that Montgomery believes forgiving someone gives you both a new start.'),
+   T('highlight', 'One time she said no, and one time she said yes. Put side by side, they prove your theme.', 'In contrast')],
+  'Now it’s your turn. Start with your theme.',
+  ASK('Which part will you write first?', ('My theme', 'Good. Say what happens to people who won’t trust.'), ('My examples', 'Okay. Find one no and one yes in Chapters 10 to 12.'),
+   ('What it shows', 'Smart. Some writers start at the end. Then go back and prove it.'), ('I’m not sure yet', 'Look at your note boxes from this week. You may have a theme sentence already.')),
+  'Try it together: find the theme', 'A theme is a whole sentence about life. Tap one.',
+  G('Which one is a theme from “The Tortoise and the Hare”?', ('Small steps add up when you keep going.', True, 'Yes! It says something about life, not only about a tortoise.'),
+   ('Racing.', False, 'That’s a topic. What does the story say about it?'), ('The tortoise wins the race.', False, 'That tells what happened. What does it teach?')),
+  'Your turn: write your theme paragraph', 'Find 2 examples in Chapters 10 to 12. Then write.', [('28.4', 'What makes a good leader'), ('29.1', 'What Aslan means')], 'Your writing so far',
+  ['My first sentence states a theme.', 'I gave 2 examples from Chapters 10 to 12.', 'I told what my examples show.'], 'Next week, you’ll finish the book.', 'Write your theme paragraph in the box.', min=150),
+}

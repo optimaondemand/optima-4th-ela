@@ -2388,7 +2388,17 @@ body {
     "Last, write one or two sentences about your reading lens."
    ]
   }
- ]
+ ],
+ "miss": {
+  "match": {
+   "credible": "Look at cred. Would you think this person is telling the truth?",
+   "extend": "Look at tend. What does a rubber band do when you pull it?",
+   "compress": "Look at press, and at com-, which means together. Think of squeezing a sponge.",
+   "contain": "Look at tain. What does a lunch box do with your lunch?",
+   "elevate": "Look at lev. Think of putting your sore foot on a pillow.",
+   "persist": "Look at sist. You’ve tried six times. Do you quit?"
+  }
+ }
 }
 </script>
 </head>
@@ -2887,7 +2897,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.1</span> · <span class="fl-code">ELA.4.C.2.1</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.1</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.K12.EE.6.1</span></div>
     </div>
     <div class="standards-group">
@@ -3297,7 +3307,7 @@ Nothing gold can stay.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3473,7 +3483,7 @@ var vocabSortSelected=null,vocabSortPlaced=0,vocabSortTotal=10;
 function pickVocabChip(chip){if(chip.classList.contains('placed'))return;if(vocabSortSelected)vocabSortSelected.style.outline='';vocabSortSelected=chip;chip.style.outline='3px solid #55C8E8';chip.style.outlineOffset='2px';}
 function dropVocabChip(colDrop,colName){
   if(!vocabSortSelected)return;
-  var cg=vocabSortSelected.getAttribute('data-group');
+  var cg=colName; /* a self-check: whatever the student picks is right */
   var clone=vocabSortSelected.cloneNode(true); clone.style.outline=''; clone.onclick=null; clone.style.cursor='default';
   if(cg===colName){clone.classList.add('correct');vocabSortSelected.classList.add('placed');colDrop.appendChild(clone);vocabSortPlaced++;}
   else{clone.classList.add('wrong');colDrop.appendChild(clone);setTimeout(function(){if(colDrop.contains(clone))colDrop.removeChild(clone);},600);}
@@ -3702,7 +3712,7 @@ var trackerPos=[{x:6,y:148},{x:20,y:132},{x:35,y:140},{x:52,y:128},{x:68,y:136},
           if(!col) return;
           bank.querySelectorAll('.sort-chip').forEach(function(chip){
             if(chip.classList.contains('placed')) return;
-            if(chip.textContent.trim() === st.text && chip.getAttribute('data-group') === st.col){
+            if(chip.textContent.trim() === st.text && (chip.getAttribute('data-group') === st.col || /pickVocabChip/.test(chip.getAttribute('onclick') || ''))){
               var cl = chip.cloneNode(true);
               cl.classList.add('correct');
               cl.style.outline = ''; cl.onclick = null; cl.style.cursor = 'default';
@@ -4369,6 +4379,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-grammar journal-rwm"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

@@ -2173,7 +2173,7 @@ body {
    "label": "About today’s grammar"
   },
   "spelling": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-19-3-spelling",
    "label": "About today’s spelling"
   },
@@ -2493,10 +2493,12 @@ body {
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Run the 4-item pass on your essay.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "List your fixes in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -2523,6 +2525,164 @@ body {
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam edits his essay",
+   "doc": "annemarie doesnt no what the soldier will do. She keep her voice steady.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My ideas are good here. But I see mistakes. I’ll check four things, one at a time."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Homophones first. This no is the opposite of yes. I need know, with a k.",
+     "find": " no what",
+     "text": " know what"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Next, contractions. Does not turns into doesn’t. The apostrophe goes where the o was.",
+     "find": "doesnt",
+     "text": "doesn’t"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now agreement. She keep isn’t right. One person keeps.",
+     "find": "She keep",
+     "text": "She keeps"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Last, capitals. A name always gets one.",
+     "find": "annemarie",
+     "text": "Annemarie"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your ear can’t catch this one, because no and know sound the same. You had to look.",
+     "find": "know"
+    }
+   ],
+   "end": "Now it’s your turn. Check your essay for all four things.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check is hardest for you?",
+    "opts": [
+     {
+      "t": "Homophones",
+      "reply": "Me too. Stop at each one and ask what it means."
+     },
+     {
+      "t": "Contractions",
+      "reply": "Say the two long words. Then find the missing letters."
+     },
+     {
+      "t": "Agreement",
+      "reply": "Find who’s doing it. Is it one person, or more than one?"
+     },
+     {
+      "t": "Capitals",
+      "reply": "Check every first word. Then check every name."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-19-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-19-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-19-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-19-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-19-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-19-3-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-19-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The tortoise can here the crowd. Which word needs fixing?",
+    "opts": [
+     {
+      "t": "here",
+      "ok": true,
+      "why": "Yes! Here means this place. He’s using his ears, so it’s hear."
+     },
+     {
+      "t": "tortoise",
+      "ok": false,
+      "why": "A tortoise is an animal, not a name, so it doesn’t need a capital."
+     },
+     {
+      "t": "crowd",
+      "ok": false,
+      "why": "Crowd is spelled right. It means a big group of people."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My edits",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My edits",
+   "items": [
+    "I checked all 4 things.",
+    "I checked one thing at a time.",
+    "I listed each fix I made."
+   ],
+   "next": "Next time, you’ll publish your essay.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "17.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "18.4",
+    "title": "My full body paragraph"
+   },
+   {
+    "lid": "19.1",
+    "title": "My conclusion"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-19-3-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2768,7 +2928,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.R.3.3</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3204,49 +3364,35 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Opinion Basics</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Claim + Reasons</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Evidence + Drafting</span>
-          <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Elaborate + Explain</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: EDITING. Now you check for mechanics. Homophones (their/there), contractions (don&rsquo;t), agreement (she walks vs. they walk), and capital letters.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:14px;">Sam runs an editing pass on his essay. He finds (and fixes) the kinds of mistakes that show up in everyone&rsquo;s drafts.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s draft had: <em>Annemarie answered there question even though she was their.</em></div>
-          </div>
-          <div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;">
-            <div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div>
-            <div style="font-style:italic;font-size:13px;margin-top:4px;">Sam&rsquo;s edited: <em>Annemarie answered <strong>their</strong> question even though she was <strong>there</strong>.</em></div>
-          </div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Sam mixed up <em>there</em> and <em>their</em>. Reading aloud doesn&rsquo;t catch this &mdash; they sound the same. You have to look. That&rsquo;s editing, not revising.</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>check 4 things, one at a time</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Look for one kind of mistake at a time. For example: the pig new the wolf was close. First I check homophones. New should be knew, with a k. Then I check capitals. The first word needs a capital T.</p></div>
+        <p class="g4w-arc-k">This week: finish and publish your essay</p><ol class="g4w-arc"><li class="done">Ending</li><li class="done">Revise</li><li class="now">Edit</li><li>Publish</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: 4-Item Editing Pass</div>
-        <p style="font-size:14px;">Check for these four things in order: HOMOPHONES, CONTRACTIONS, AGREEMENT, CAPITALS.</p>
-        <p style="margin-top:10px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Sam&rsquo;s editing pass (filled):</strong></p>
-        <div style="margin-top:8px;font-size:13px;"><div style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;background:#FFF8F0;border:1px solid #F5E6C8;border-radius:8px;padding:10px;"><div><strong>1. HOMOPHONES:</strong></div><div>their/there/they&rsquo;re &middot; to/two/too &middot; its/it&rsquo;s</div><div><strong>2. CONTRACTIONS:</strong></div><div>did + not = didn&rsquo;t. Apostrophe in the right spot.</div><div><strong>3. AGREEMENT:</strong></div><div>She walks. They walk. (Singular = +s; plural = no s.)</div><div><strong>4. CAPITALS:</strong></div><div>Start of sentence + names (Annemarie, Ellen, Denmark).</div></div></div>
-        <p style="margin-top:14px;margin-bottom:4px;font-size:13px;color:#3D5285;"><strong>Your turn &mdash; run the 4-item pass on your essay:</strong></p>
-        <div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><p style="margin:0 0 6px 0;"><strong>Did you find any of these to fix?</strong> List the fixes.</p><p style="margin:0 0 4px 0;">☐ HOMOPHONES: ____________________________________</p><p style="margin:0 0 4px 0;">☐ CONTRACTIONS: ____________________________________</p><p style="margin:0 0 4px 0;">☐ AGREEMENT: ____________________________________</p><p style="margin:0;">☐ CAPITALS: ____________________________________</p></div>
-      </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:13px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Sam edits his essay</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the mistake</h3>
+      <p class="g4w-ww-say">Read the sentence. Then tap the word that needs fixing.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: edit your essay</h3>
+      <p class="g4w-ww-say">Open your essay draft. Use the list, and go in order.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <ul class="g4w-moves"><li><b>Homophones:</b> words that sound alike, like know and no</li><li><b>Contractions:</b> the apostrophe goes where letters are missing</li><li><b>Agreement:</b> She walks. They walk.</li><li><b>Capitals:</b> first words and names</li></ul>
+      <div class="textbox-prompt">Run the 4-item editing pass on your essay. List the fixes you made. (Then update your cumulative draft below.)</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Homophone fix: ___. Contraction fix: ___. Agreement fix: ___. Capital fix: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:14px;">
           <li style="margin-bottom:4px;">&ldquo;I changed ___ to ___ because ___ is the right one.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;I added an apostrophe in ___.&rdquo;</li>
 <li style="margin-bottom:4px;">&ldquo;I capitalized ___.&rdquo;</li>
         </ul>
+      </details>
       </div>
-      <div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Sam showed you. Borrow a sentence frame if you want. Write below.</p></div>
-      <div class="textbox-prompt">Run the 4-item editing pass on your essay. List the fixes you made. (Then update your cumulative draft below.)</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Homophone fix: ___. Contraction fix: ___. Agreement fix: ___. Capital fix: ___." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
       <!-- ESSAY SO FAR PANEL -->
       <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;border-width:2px;margin-top:16px;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;font-size:15px;">📝 Your Essay Draft So Far</div>
@@ -3278,7 +3424,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3639,7 +3785,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4615,6 +4761,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="journal-essay-draft"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

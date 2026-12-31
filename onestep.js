@@ -120,7 +120,7 @@
     if (typeof g0 === 'function' && !g0._os) {
       var g1 = function () {
         var r = g0.apply(this, arguments), out = document.querySelector('.gathered-output, #gatheredOutput'), ta = document.getElementById('dol-fix-box');
-        if (out && ta && ta.value.trim() && out.value.indexOf(ta.value.trim()) < 0) out.value += '\n\n\u270f\ufe0f DAILY ORAL LANGUAGE\nMy fixed sentence: ' + ta.value.trim() + '\n';
+        if (out && ta && !window.OAO_TURNIN && ta.value.trim() && out.value.indexOf(ta.value.trim()) < 0) out.value += '\n\n\u270f\ufe0f DAILY ORAL LANGUAGE\nMy fixed sentence: ' + ta.value.trim() + '\n';
         return r;
       };
       g1._os = true; window.gatherAnswers = g1; try { g1(); } catch (e) {}

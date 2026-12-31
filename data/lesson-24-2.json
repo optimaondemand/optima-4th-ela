@@ -249,11 +249,183 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus.",
-    "Make the four editing passes, one at a time.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write what you changed for each check.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam does three checks",
+   "doc": "The runaways hid somewhere. Tubman led many people and she sang to them and they listened and they knew when to move.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m going to check this part three times. Each time, I only look for one thing."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check one is where, when or how. They hid somewhere? I can say where. In a swamp near the road.",
+     "find": "somewhere",
+     "text": "in a swamp near the road"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Check two is vague words. Many people turns into about 70 people.",
+     "find": "many people",
+     "text": "about 70 people"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read this one out loud. Where do you run out of breath?",
+     "find": "and she sang to them and they listened and they knew when to move"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right there! Check three is run-ons. I’ll make two sentences.",
+     "find": " and she sang to them and they listened and they knew when to move.",
+     "text": " to freedom. When they heard her sing, they knew it was time to move."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three small checks, and each one found something. Now I know exactly where they hid.",
+     "find": "in a swamp near the road"
+    }
+   ],
+   "end": "Now it’s your turn. Do your three checks, one at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check will help your essay the most?",
+    "opts": [
+     {
+      "t": "Where, when or how",
+      "reply": "Good. Find one sentence and ask if it tells enough."
+     },
+     {
+      "t": "Vague words",
+      "reply": "Hunt for many, some, a lot, very and things."
+     },
+     {
+      "t": "Run-on sentences",
+      "reply": "Read it aloud. When you run out of breath, look for a place to stop."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Do them in order. Start with where, when or how."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-24-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-24-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-24-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-24-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-24-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-24-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-24-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Bees visit things in the garden. Which word is vague?",
+    "opts": [
+     {
+      "t": "things",
+      "ok": true,
+      "why": "Yes! Things could be anything. Flowers would tell the reader more."
+     },
+     {
+      "t": "bees",
+      "ok": false,
+      "why": "Bees names exactly which insect."
+     },
+     {
+      "t": "garden",
+      "ok": false,
+      "why": "Garden tells where. That’s clear."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My three checks",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My three checks",
+   "items": [
+    "I did all 3 checks.",
+    "I checked one thing at a time.",
+    "I wrote what I changed, or “No change needed.”"
+   ],
+   "next": "In Lesson 24.4, you’ll write your conclusion.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "23.4",
+    "title": "My stronger paragraph"
+   },
+   {
+    "lid": "24.1",
+    "title": "My two fixes"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-24-2-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "victory": "It’s what a team has at the end of the big game. Look for the meaning about winning.",
+   "liberate": "Look at the first part, liber. It’s in liberty, too. What does somebody with liberty have?",
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "matron": "Look at matr. It’s in maternal, too, and it goes with mothers. Which meaning is about her?",
+   "furlough": "A soldier gets one, and then he goes home for a while. Look for the meaning about time off.",
+   "reproaches": "You’d hear these from somebody who’s upset with you. Look for the meaning about blame.",
+   "querulous": "Say, “It’s too hot. I’m tired. Are we there yet?” That’s how a querulous person sounds."
+  }
+ }
 }

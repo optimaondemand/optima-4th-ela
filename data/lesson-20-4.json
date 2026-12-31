@@ -77,7 +77,8 @@
  "transcripts": {
   "welcome": "Hey, it’s Marcus. Harriet is fifteen now, and stronger than most of the grown men she works beside. In Chapter 4 she meets someone who has already run away twice, and she starts hearing about trains, the real kind and another kind. Today’s question: what does a train mean to Harriet? Here’s a hint: it isn’t only about riding.",
   "guide2": "Freedom Watch: hearing the whistle. Before anyone can go somewhere new, they have to hear that it’s there. Listen for the stories Harriet hears in this chapter, and who tells them. Notice what happens inside her while she listens, even though she doesn’t say a word. Then think about a story you once heard that changed what you thought was possible.",
-  "read": "In Chapter 4, Harriet meets Jim, who has already tried to run away twice. Listen to his stories about the steam train, and about another railroad with very unusual conductors. Watch for the song the workers sing in the barn. The chapter ends suddenly, with a hard choice and a frightening moment. Take a breath there, and watch what Harriet decides."
+  "read": "In Chapter 4, Harriet meets Jim, who has already tried to run away twice. Listen to his stories about the steam train, and about another railroad with very unusual conductors. Watch for the song the workers sing in the barn. The chapter ends suddenly, with a hard choice and a frightening moment. Take a breath there, and watch what Harriet decides.",
+  "vocabulary": "I told my mom that my first tour was a fiasco, because it rained and I forgot my notes. You can guess what fiasco means, because the rest of the sentence gives you clues. Do that with these words. Make your guess first, and then tap the card."
  },
  "media": {
   "welcome": {
@@ -106,6 +107,11 @@
   },
   "copia": {
    "kind": ""
+  },
+  "vocabulary": {
+   "kind": "video",
+   "path": "guide/marcus/g4ela-20-4-vocabulary",
+   "label": "Marcus · making a good guess"
   }
  },
  "wordgame": {
@@ -255,10 +261,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Plan your 3 sources.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Plan your 3 sources in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
  ],
@@ -274,5 +282,156 @@
   "kicker": "Freedom Watch · after you read",
   "icon": "⭐",
   "name": "freedom"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans his sources",
+   "doc": "I’ll just look it up.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I know my question, so here’s my plan. I’ll just look it up."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look it up where? When I get ready for a tour, I write down each place I’m going to check.",
+     "find": "look it up"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. One, our book. I’ll look for the parts about songs.",
+     "find": "I’ll just look it up.",
+     "text": "1. The book: Freedom Train, for the parts about songs"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Two, a website. The National Park Service has facts about the Underground Railroad.",
+     "find": "about songs",
+     "text": "\n2. A website: the National Park Service, for facts about the Underground Railroad"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Three, the library. I want one more book about Harriet Tubman.",
+     "find": "Underground Railroad",
+     "text": "\n3. The library: one more book about Harriet Tubman, for facts I don’t have yet"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You named the place, and you named what you want from it. Now you won’t get lost.",
+     "find": "for the parts about songs"
+    }
+   ],
+   "end": "Now it’s your turn. Plan your three sources.",
+   "ask": {
+    "who": "writer",
+    "q": "Which source will you try first?",
+    "opts": [
+     {
+      "t": "Freedom Train",
+      "reply": "Good start. You already have it."
+     },
+     {
+      "t": "A website",
+      "reply": "Ask a grown-up or your teacher which sites are good ones."
+     },
+     {
+      "t": "The library",
+      "reply": "A librarian can help you find a book fast."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with our book. Then see what it doesn’t tell you."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-20-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-20-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-20-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-20-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-20-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-20-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-20-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which plan will help the most?",
+    "opts": [
+     {
+      "t": "I’ll look in a library book about bees for how they find flowers.",
+      "ok": true,
+      "why": "Yes! It names a source, and it says what to look for."
+     },
+     {
+      "t": "I’ll look online.",
+      "ok": false,
+      "why": "Online where? And for what? A plan needs both."
+     },
+     {
+      "t": "I’ll read a book.",
+      "ok": false,
+      "why": "Which book? And what will you look for in it?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My source plan",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My source plan",
+   "items": [
+    "I named 3 sources.",
+    "I told what I’ll look for in each one.",
+    "My sources fit my question."
+   ],
+   "next": "Next week, you’ll start taking notes.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My research question"
+   }
+  ],
+  "carryTitle": "Your question",
+  "exampleClip": "assets/audio/guide/ww/g4ela-20-4-ww-goal-example.mp3"
  }
 }

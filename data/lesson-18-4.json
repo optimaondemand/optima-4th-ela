@@ -27,7 +27,7 @@
    "label": "About the path"
   },
   "vocabulary": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-18-4-vocabulary",
    "label": "About today’s words"
   },
@@ -304,10 +304,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Map one body paragraph using all 5 moves.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write one full body paragraph in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -323,5 +325,193 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam rebuilds his paragraph",
+   "doc": "Annemarie kept her voice steady. The book says she did. That was brave.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my rough paragraph. It’s three short sentences. I’m going to rebuild it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, the reason. I’ll say what it proves.",
+     "find": "Annemarie kept her voice steady.",
+     "text": "One reason Annemarie shows courage is that she kept her voice steady when the soldier questioned her."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Next, the quote. I’ll use the narrator’s exact words.",
+     "find": "The book says she did.",
+     "text": "In Ch. 1, the narrator tells us “she answered politely.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This part only names your idea. You have stronger moves now.",
+     "find": "That was brave."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Out it goes.",
+     "find": " That was brave."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now my zoom. Politely. The word politely tells you she chose how to act.",
+     "find": "politely.”",
+     "text": " Politely. Not loudly, not in a whisper. The word politely tells you she chose how to act."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then my stretch. She was deciding, not reacting. That is courage on a knife’s edge.",
+     "find": "chose how to act.",
+     "text": " She was deciding, not reacting. That is courage on a knife’s edge."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And last, my knot, with the word courage.",
+     "find": "knife’s edge.",
+     "text": " And that is exactly why Annemarie’s actions in Ch. 1 show real courage, not just luck."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Reason, quote, zoom, stretch, knot. All five are here, and each one helps the next.",
+     "find": "One reason"
+    }
+   ],
+   "end": "Now it’s your turn. Choose one body paragraph and rebuild it.",
+   "ask": {
+    "who": "writer",
+    "q": "Which move will be hardest for you?",
+    "opts": [
+     {
+      "t": "The quote",
+      "reply": "Copy it exactly, word for word. Then check it against your book."
+     },
+     {
+      "t": "The zoom",
+      "reply": "Look at the zoom-in you wrote before. You may be able to use it."
+     },
+     {
+      "t": "The stretch or the knot",
+      "reply": "Start with what you wrote this week. Then change it to fit this paragraph."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Write the reason first. Then add one move at a time, in order."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-18-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-18-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-18-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-18-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-18-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g4ela-18-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-18-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "One reason the tortoise is determined is that he never stopped. The story says he “plodded on.” The word plodded tells you he was slow but steady. That is why I call him determined. Which move is missing?",
+    "opts": [
+     {
+      "t": "The stretch",
+      "ok": true,
+      "why": "Yes! Nothing tells what most racers would do, and there’s no picture at the end."
+     },
+     {
+      "t": "The quote",
+      "ok": false,
+      "why": "Look for the quotation marks around “plodded on.” That’s the quote."
+     },
+     {
+      "t": "The knot",
+      "ok": false,
+      "why": "The last sentence uses determined, the key word from the claim. That’s the knot."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My full body paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My full body paragraph",
+   "items": [
+    "My paragraph has all 5 moves.",
+    "My moves are in order: reason, quote, zoom, stretch, knot.",
+    "I checked my quote against the book."
+   ],
+   "next": "Next week, you’ll write your conclusion and publish your essay.",
+   "min": 120
+  },
+  "carry": [
+   {
+    "lid": "17.3",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "17.4",
+    "title": "Body paragraph 2"
+   },
+   {
+    "lid": "18.1",
+    "title": "My stretched SO-WHAT"
+   },
+   {
+    "lid": "18.2",
+    "title": "My zoom-in"
+   },
+   {
+    "lid": "18.3",
+    "title": "My knot sentences"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-18-4-ww-goal-example.mp3"
  }
 }

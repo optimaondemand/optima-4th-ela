@@ -2377,6 +2377,172 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Anne",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam maps his story",
+   "doc": "Beginning: Mateo wants to make the team.\nMiddle: He goes to tryouts.\nEnd: He finishes.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my map. It’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Only one thing? But that’s hardly any trouble at all! What goes wrong first?",
+     "find": "He goes to tryouts."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, twenty boys look like they belong there, and Mateo almost turns around.",
+     "find": "He goes to tryouts.",
+     "text": "1. Twenty boys look like they belong, and Mateo almost turns around."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then something worse. He trips in front of everyone.",
+     "find": "turns around.",
+     "text": " 2. He trips in front of everyone and thinks about leaving."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And the worst one. Coach calls penalty kicks, and Mateo’s knee is bleeding.",
+     "find": "about leaving.",
+     "text": " 3. Coach calls penalty kicks, and Mateo’s knee is bleeding."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll fix the end, too. He finishes before he even sees the list.",
+     "find": "He finishes.",
+     "text": "He finishes tryouts before he even sees the list."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One, two, three, and every one more dreadful than the last. I could hardly breathe!",
+     "find": "Mateo’s knee is bleeding"
+    }
+   ],
+   "end": "Now it’s your turn. Fill in the beginning first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will be hardest for you?",
+    "opts": [
+     {
+      "t": "The beginning",
+      "reply": "You already have it. Look at your character card."
+     },
+     {
+      "t": "Three things in the middle",
+      "reply": "Write the first one. Then ask: what would make this worse?"
+     },
+     {
+      "t": "The end",
+      "reply": "Look at how your kid changes. End there."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell your story out loud to somebody in one minute. Then write it down."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-9-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-9-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-9-3-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-9-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A boy forgets his lines in the play. What would make it worse?",
+    "opts": [
+     {
+      "t": "The curtain opens, and his whole family is in the front row.",
+      "ok": true,
+      "why": "Yes! Now everybody’s watching, so forgetting matters more."
+     },
+     {
+      "t": "He remembers his lines.",
+      "ok": false,
+      "why": "That fixes the problem. The middle needs more trouble first."
+     },
+     {
+      "t": "He likes his costume.",
+      "ok": false,
+      "why": "That’s nice, but it doesn’t make things harder."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My story map",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My story map",
+   "items": [
+    "My beginning tells who, where and what my kid wants.",
+    "Three things go wrong, and the worst is last.",
+    "My end shows how my kid changes."
+   ],
+   "next": "Next time, you’ll turn your map into five scenes.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "8.4",
+    "title": "How my kid changes"
+   },
+   {
+    "lid": "9.1",
+    "title": "My kid’s want and wall"
+   },
+   {
+    "lid": "9.2",
+    "title": "My two walls"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-9-3-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2622,7 +2788,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3031,7 +3197,7 @@ return all.length?all[all.length-1]:null;}
   
   <div class="callout callout-info" style="margin-bottom:20px;">
     <span class="callout-icon">📬</span>
-    <p><strong>This is the part you submit.</strong> Type your answers below — including your three RWM responses from the Reading tab. When you're done, copy or download your work at the bottom.</p>
+    <p><strong>This is the part you submit.</strong> Type your answers below. When you're done, copy or download your work at the bottom.</p>
   </div>
 
   <!-- Part A: Chapter Thinking -->
@@ -3070,58 +3236,41 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Conflict</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Today you map the whole story: a beginning, a middle where three things make the problem worse, and an end. You aren’t writing scenes yet. You’re drawing the shape so that when you write, you know where you’re going.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 14 is a map. Anne tries on a brooch she shouldn&rsquo;t touch, three things go wrong because of it, and the lost brooch turns up at the end. Beginning, middle, end, in one chapter.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam fills in the Parts of a Narrative map.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#FFF8F0;color:#3D5285;font-size:13px;">Part</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#FFF8F0;color:#3D5285;font-size:13px;">Its job</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#FFF8F0;color:#3D5285;font-size:13px;">Sam’s</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">🟢 Beginning</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Kid + setting + want</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">The morning of tryouts. Mateo wants to make the team and can’t make himself put his cleat on.</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">🟡 Middle</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Three things that make it worse</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">1. At the field, twenty boys look like they belong, and Mateo almost turns around. 2. He trips in sprints in front of everyone and thinks about the gate. 3. Coach calls penalty kicks and Mateo’s knee is bleeding.</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">🔴 End</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">How it resolves and what changes</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Mateo finishes — before he even sees the list.</td></tr></table>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> The middle has THREE things, and each one is worse than the last. That’s what keeps a reader reading. One problem is a moment. Three is a story. In the next lesson each part of this map becomes one scene, so keep it.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Parts of a Narrative</div>
-        <p style="font-size:15px;">Beginning, middle, end. The middle gets three things.</p>
-        <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">🟢 <b>Beginning:</b> hook the reader, introduce the kid and what they want</li><li style="margin-bottom:4px;">🟡 <b>Middle:</b> three things that get in the way, each worse than the last</li><li style="margin-bottom:4px;">🔴 <b>End:</b> how it resolves, and what changed in the kid</li></ul>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Beginning: ____ · Middle 1: ____ · Middle 2: ____ · Middle 3: ____ · End: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>plan the beginning, the middle and the end</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Each thing in the middle should be worse than the last! For example: The cake falls. Then the guests come early. Then the dog eats what’s left. Oh, the tragedy of it!</p></div>
+        <p class="g4w-arc-k">This week: plan what happens</p><ol class="g4w-arc"><li class="done">Want and wall</li><li class="done">Kinds of walls</li><li class="now">Story map</li><li>Five scenes</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam maps his story</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: what comes next?</h3>
+      <p class="g4w-ww-say">The next problem should be worse. Tap one.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: fill in your map</h3>
+      <p class="g4w-ww-say">Write a beginning, three things that go wrong, and an end.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Fill in YOUR map. Beginning (kid + setting + want). Middle (THREE things that get in the way, worst last). End (how it resolves, what changes).</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Beginning: ___ / Middle 1: ___ / Middle 2: ___ / Middle 3: ___ / End: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">[Kid] wanted ___, but ___.</li>
 <li style="margin-bottom:4px;">First, ___. Then, worse, ___. Then, worst of all, ___.</li>
 <li style="margin-bottom:4px;">Just when [kid] thought ___, ___ happened.</li>
 <li style="margin-bottom:4px;">In the end, [kid] ___.</li>
         </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
-      <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
+      </details>
+      <div class="key-concept os-story-off" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 9, Day 3.</strong> Still planning. In the next lesson you turn today’s map into five scenes and paste them at the top of this box.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Fill in YOUR map. Beginning (kid + setting + want). Middle (THREE things that get in the way, worst last). End (how it resolves, what changes).</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Beginning: ___ / Middle 1: ___ / Middle 2: ___ / Middle 3: ___ / End: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3129,7 +3278,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3484,7 +3633,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4481,6 +4630,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-spelling journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

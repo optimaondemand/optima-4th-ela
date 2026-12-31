@@ -2457,6 +2457,22 @@ body {
   "src": "plates/pc-ch14.jpg",
   "alt": "Knights in armour on white and dark horses charge with long lances.",
   "credit": "The Battle of San Romano, Paolo Uccello, about 1438–1440. Public domain, via Wikimedia Commons."
+ },
+ "miss": {
+  "match": {
+   "compress": "Look at press, and at com-, which means together. Think of squeezing a sponge.",
+   "pressure": "Look at press. Think of leaning on a door and not letting up.",
+   "contain": "Look at tain. What does a lunch box do with your lunch?",
+   "retain": "Look at tain, and at the front, re-. You have it, and you’re not letting go.",
+   "elevate": "Look at lev. Think of putting your sore foot on a pillow.",
+   "lever": "Look at lev. It’s a thing you can pick up, not something you do."
+  },
+  "sort": {
+   "hauberk": "Could you pick it up and put it on?",
+   "treachery": "Could you hold it in your hand?",
+   "parley": "Could you hold it in your hand, or is it something that happens?",
+   "dastard": "It isn’t a thing you can pick up off the ground. Which group is left?"
+  }
  }
 }
 </script>
@@ -2790,7 +2806,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.2</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.R.3.2</span> · <span class="fl-code">ELA.4.C.1.1</span> · <span class="fl-code">ELA.4.C.1.3</span> · <span class="fl-code">ELA.4.C.1.5</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.1</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.4.V.1.3</span> · <span class="fl-code">ELA.K12.EE.1.1</span></div>
     </div>
     <div class="standards-group">
@@ -3187,7 +3203,7 @@ Into the valley of Death
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -4257,6 +4273,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-grammar journal-rwm"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

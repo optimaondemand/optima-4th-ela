@@ -227,5 +227,159 @@
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam shows a scared kid",
+   "doc": "Mateo was scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my plain sentence. It has a feeling word in it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve told me, and I’ll take your word for it. But I’d sooner see it for myself.",
+     "find": "scared"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll start with his body. His knees wobble like wet paper.",
+     "find": "Mateo was scared.",
+     "text": "Mateo’s knees wobbled like wet paper."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now something he hears. The whistle.",
+     "find": "wet paper.",
+     "text": " The whistle screamed and he flinched."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And something he says to himself. You can do this.",
+     "find": "he flinched.",
+     "text": " “You can do this,” he whispered. “You can do this.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He says it twice, so I know he doesn’t believe it the first time. Sensible writing.",
+     "find": "“You can do this.”"
+    }
+   ],
+   "end": "Now it’s your turn. Write the plain sentence first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind of detail will you start with?",
+    "opts": [
+     {
+      "t": "What the body does",
+      "reply": "Good. Try hands, knees or stomach."
+     },
+     {
+      "t": "Something heard or felt",
+      "reply": "Nice. Pick a sound that would make your kid jump."
+     },
+     {
+      "t": "Something my kid says",
+      "reply": "Okay. Whispered or yelled? That changes everything."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Make the face your kid would make. What did your face just do? Write that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-8-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-8-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack hears the giant coming. Which sentence shows how he feels?",
+    "opts": [
+     {
+      "t": "Jack squeezed into the oven and held his breath.",
+      "ok": true,
+      "why": "Yes! You can see him hiding, and nobody had to say scared."
+     },
+     {
+      "t": "Jack was frightened.",
+      "ok": false,
+      "why": "Frightened is a feeling word. What does Jack do?"
+     },
+     {
+      "t": "The giant was tall.",
+      "ok": false,
+      "why": "That’s about the giant. What is Jack’s body doing?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "A feeling I can see",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "A feeling I can see",
+   "items": [
+    "I wrote one plain sentence with a feeling word.",
+    "My new version has no feeling word.",
+    "I used a body detail, a sense and something my kid says."
+   ],
+   "next": "Next time, you’ll find out what your kid thinks when nobody’s around.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "7.4",
+    "title": "How my kid reacts"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-8-1-ww-goal-example.mp3"
  }
 }

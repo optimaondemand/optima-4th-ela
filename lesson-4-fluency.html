@@ -2109,7 +2109,23 @@ body {
   .tab-btn { min-width: 100px; font-size: 11px; padding: 10px 6px 9px; }
 }
 </style>
-</head>
+<style>/* Start here drawer (pilot fix, Nov 10 2026) */
+.nav-howto-v { width:100%; border-radius:12px; background:#000; display:block; }
+.nav-start { max-width:860px; margin:14px auto 6px; border:2px solid #C8962E; border-radius:16px; background:#FFF8E6; box-shadow:0 4px 0 rgba(139,105,20,.25); overflow:hidden; }
+.nav-start > summary { list-style:none; }
+.nav-start > summary::-webkit-details-marker { display:none; }
+.nav-start-bar { display:flex; align-items:center; gap:14px; padding:12px 18px; cursor:pointer; }
+.nav-start-bar:hover { background:#FFEFC2; }
+.nav-start-play { flex:0 0 auto; width:46px; height:46px; border-radius:50%; background:#C8962E; color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; padding-left:3px; box-shadow:0 3px 0 rgba(36,50,79,.28); }
+.nav-start-txt { flex:1 1 auto; display:flex; flex-direction:column; }
+.nav-start-k { font-family:Nunito,sans-serif; font-weight:900; font-size:24px; color:#0F1B3D; line-height:1.1; }
+.nav-start-t { font-family:Nunito,sans-serif; font-weight:700; font-size:16px; color:#6B5320; }
+.nav-start-face img, .nav-start-face svg { height:46px !important; width:auto !important; max-width:none; display:block; }
+.nav-start-chev { font-size:22px; color:#8B6914; transition:transform .2s; }
+.nav-start[open] .nav-start-chev { transform:rotate(180deg); }
+.nav-start .nav-howto { max-width:none; margin:0; border:0; border-radius:0; background:transparent; padding:0 16px 16px; }
+@media (max-width:560px) { .nav-start-k { font-size:20px; } .nav-start-face { display:none; } }
+</style></head>
 <body>
 
 <canvas id="confettiCanvas"></canvas>
@@ -2342,6 +2358,8 @@ return all.length?all[all.length-1]:null;}
   <div class="header-title"><em>Mrs. Frisby and the Rats of NIMH</em> &mdash; Weekly Fluency</div>
   <div class="header-badge"><span class="header-badge-icon">🎙️</span><span class="header-badge-text">Week 4 · Fluency</span></div>
 </div>
+<details class="nav-start"><summary class="nav-start-bar"><span class="nav-start-play" aria-hidden="true">▶</span><span class="nav-start-txt"><span class="nav-start-k">Start here</span><span class="nav-start-t">Watch how to use your lesson · 1 minute</span></span><span class="nav-start-face" aria-hidden="true"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""></span><span class="nav-start-chev" aria-hidden="true">▾</span></summary><div class="nav-howto"><video class="nav-howto-v" controls preload="metadata" playsinline poster="assets/video/g4ela-howto.jpg" src="assets/video/g4ela-howto.mp4"></video></div></details>
+<script>(function(){var d=document.querySelector(".nav-start");if(d)d.addEventListener("toggle",function(){if(!d.open){try{d.querySelector("video").pause()}catch(e){}}});})();</script>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
@@ -2351,7 +2369,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -2365,7 +2383,7 @@ return all.length?all[all.length-1]:null;}
 <div class="info-strip">
   <div class="info-cell"><div class="info-icon" style="background:#E3F8ED;">📚</div><div><div class="info-label">Unit</div><div class="info-value">Unit 1</div><div class="info-detail">Mrs. Frisby &amp; the Rats of NIMH</div></div></div>
   <div class="info-cell"><div class="info-icon" style="background:#EAF8FD;">📅</div><div><div class="info-label">Week</div><div class="info-value">Week 4</div><div class="info-detail">Weekly Fluency</div></div></div>
-  <div class="info-cell"><div class="info-icon" style="background:#FFF3DC;">📖</div><div><div class="info-label">Passage</div><div class="info-value">From Chapter 23</div><div class="info-detail">4 sentences</div></div></div>
+  <div class="info-cell"><div class="info-icon" style="background:#FFF3DC;">📖</div><div><div class="info-label">Passage</div><div class="info-value">From Chapter 22</div><div class="info-detail">4 sentences</div></div></div>
   <div class="info-cell"><div class="info-icon" style="background:#F0E8FF;">🎙️</div><div><div class="info-label">Focus</div><div class="info-value">Accuracy &amp; Expression</div><div class="info-detail">Record and submit</div></div></div>
 </div>
 
@@ -2431,12 +2449,12 @@ return all.length?all[all.length-1]:null;}
 
   <!-- The Passage -->
   <div class="activity bl-gold">
-    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">1</div><div><div class="activity-title">📖 This Week's Passage</div><div class="activity-sub">From Chapter 23 — Escape</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">1</div><div><div class="activity-title">📖 This Week's Passage</div><div class="activity-sub">From Chapter 22 — Thorn Valley</div></div></div>
     <div class="activity-body">
       <div class="fluency-passage">
-        By that time it was dark. Mrs Frisby waited a few minutes until she was sure they were really gone. They were vertical bars, smooth and no thicker than match sticks, which made them slippery to climb, but by turning more or less sideways, she was able to grip them fairly well. She inched her way up to the sliding door and tried to lift it.
+        <strong>Read this part from your own book.</strong> Open to Chapter 22. Find the sentence that starts with “It was beautiful and still…” Start there, and stop after the words “…went bounding off down the slope.”
       </div>
-      <p style="font-size:14px;color:#7A88A8;font-style:italic;">This is the moment Mrs. Frisby first tries to escape the birdcage. Read it like you can feel her steady focus — careful at the start, then determined as she climbs.</p>
+      <p style="font-size:14px;color:#7A88A8;font-style:italic;">This is the moment Nicodemus first looks down into Thorn Valley. Read it like you’re seeing it, too. Go slowly and quietly at the start, and then let your voice jump when the deer does.</p>
     </div>
   </div>
 
@@ -2446,7 +2464,7 @@ return all.length?all[all.length-1]:null;}
     <div class="activity-body">
             <div class="callout callout-info"><span class="callout-icon">1️⃣</span><p><strong>Read for accuracy.</strong> Read the passage out loud. Say every word correctly. Slow down where you need to.</p></div>
       <div class="callout callout-info"><span class="callout-icon">2️⃣</span><p><strong>Read for smoothness.</strong> Read it again. This time, try not to pause or stumble. Let the sentences flow.</p></div>
-      <div class="callout callout-info"><span class="callout-icon">3️⃣</span><p><strong>Read with expression.</strong> Read it a third time. Let your voice show her careful, stubborn focus as she grips the bars and climbs.</p></div>
+      <div class="callout callout-info"><span class="callout-icon">3️⃣</span><p><strong>Read with expression.</strong> Read it a third time. Let your voice show how quiet the valley is, and how surprised he is by the deer.</p></div>
       <div class="callout callout-submit"><span class="callout-icon">4️⃣</span><p><strong>Record and submit.</strong> Use Canvas's recording tool to record your final reading. Upload it to this assignment.</p></div>
     </div>
   </div>
@@ -2808,7 +2826,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is the interjection.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is the interjection.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');

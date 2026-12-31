@@ -2360,6 +2360,160 @@ body {
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam puts his scenes in order",
+   "doc": "Scene 2: Mateo got to the field.\nScene 3: They did sprints, and he tripped.\nScene 4: Diego helped him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "These are the three scenes in the middle of my story."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Did he trip before the sprints, or after? I shouldn’t have to work it out.",
+     "find": "They did sprints, and he tripped."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "At the field, twenty boys were already kicking balls around.",
+     "find": "Mateo got to the field.",
+     "text": "At the field, twenty boys were already kicking balls around."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First came sprints, and Mateo tripped on his own foot.",
+     "find": "They did sprints, and he tripped.",
+     "text": "First came sprints, and Mateo tripped on his own foot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then a hand came down in front of his face.",
+     "find": "Diego helped him.",
+     "text": "Then a hand came down in front of his face."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "At the field. First. Then. They’re plain words, and they do their work.",
+     "find": "First came sprints"
+    }
+   ],
+   "end": "Now it’s your turn. Give each scene a when word.",
+   "ask": {
+    "who": "writer",
+    "q": "Which scene needs a when word most?",
+    "opts": [
+     {
+      "t": "Scene 2",
+      "reply": "Look in My Story. If it doesn’t have one, add one today."
+     },
+     {
+      "t": "Scene 3",
+      "reply": "Try suddenly or just then. It’s the worst moment, after all."
+     },
+     {
+      "t": "Scene 4",
+      "reply": "Try then or after that. It comes right after the bad part."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your list out loud and say and then between the lines. Now trade each one for a better word."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-11-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-11-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-11-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-11-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-11-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-11-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-11-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The first pig’s house blew down. Which sentence should come next?",
+    "opts": [
+     {
+      "t": "After that, he ran to his brother’s house of sticks.",
+      "ok": true,
+      "why": "Yes! After that tells you when it happened."
+     },
+     {
+      "t": "He had a brother.",
+      "ok": false,
+      "why": "That’s true, but it doesn’t tell when."
+     },
+     {
+      "t": "The wolf was gray.",
+      "ok": false,
+      "why": "That tells about the wolf. When did the pig run?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My when words",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My when words",
+   "items": [
+    "Scenes 2, 3 and 4 each have a line.",
+    "Each line starts with a when word.",
+    "A reader could follow the order."
+   ],
+   "next": "Next time, you’ll write the worst moment.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   },
+   {
+    "lid": "9.3",
+    "title": "My story map"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-11-1-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2605,7 +2759,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3114,39 +3268,40 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Character</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Conflict</span>
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Draft Open</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> The middle of a story is where pressure builds, and it only works if the reader can follow the order. Today you take the three middle scenes from your list — Scene 2 (written), Scene 3 and Scene 4 (this week) — and give each one a transition word to start on, so nobody gets lost.</p></div>
-      <details class="nav-fold"><summary>📖 How Anne did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> Chapter 21: the liniment cake only works as a story because we get every step in order — the vanilla bottle, the guests, the first bite. Order is the joke.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam writes the first line of each middle scene plain, then gives each one a transition word.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo got to the field. They did sprints and he tripped. Diego helped him. They did penalty kicks.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">At the field, twenty boys were already kicking balls around. First came sprints — and Mateo tripped on his own foot. Then a hand came down in front of his face. After that, penalty kicks.</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> Same events, in the same order, but now each scene opens with a word that tells you where you are in time: at, first, then, after that. Those are the first words of Sam’s Scenes 2, 3 and 4. He’s already written Scene 2; you’ll watch him write 3 and 4 this week.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>start each middle scene with a word that tells when</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Tell me when, or I’ll be lost. For example: First, the kettle boiled over. Then the cat got into the butter. After that, the minister knocked. Take out those words, and it’s only a muddle.</p></div>
+        <p class="g4w-arc-k">This week: finish your first draft</p><ol class="g4w-arc"><li class="now">Put it in order</li><li>Scene 3</li><li>Scene 4</li><li>Scene 5</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam puts his scenes in order</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the when word</h3>
+      <p class="g4w-ww-say">Tap the sentence that tells when.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Words that tell when</h3>
+      <p class="g4w-ww-say">Read the word bank at the bottom. Pick the ones that fit your story.</p>
       <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Stoplight + transitions</div>
         <p style="font-size:15px;">Your five scenes on the stoplight. The three middle ones each get a transition word to open on.</p>
         <ul style="margin:8px 0 0 18px;font-size:14px;line-height:1.6;"><li style="margin-bottom:4px;">🟢 Scene 1 — Opening (written): Mom shouts up the stairs.</li><li style="margin-bottom:4px;">🟡 Scene 2 — First wall (written): <b>At the field,</b> twenty boys…</li><li style="margin-bottom:4px;">🟡 Scene 3 — Worst moment: <b>First</b> came sprints…</li><li style="margin-bottom:4px;">🟡 Scene 4 — What he does: <b>Then</b> a hand came down…</li><li style="margin-bottom:4px;">🔴 Scene 5 — Ending: <b>In the end,</b> …</li><li style="margin-bottom:4px;"><b>Transition bank:</b> First, Next, Then, After that, Suddenly, Meanwhile, Just then, Finally, At last, In the end.</li></ul>
         <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Scene 2 starts with: ____ · Scene 3 will start with: ____ · Scene 4 will start with: ____ · Scene 5 will start with: ____</div>
         </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <h3 class="chapter-section-title g4w-h">Check Scene 2</h3>
+      <p class="g4w-ww-say">Read Scene 2. If it doesn’t have a when word, add one.</p>
+      <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
+        <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
+        <p style="font-size:15px;margin-bottom:8px;"><strong>Week 11, Day 1.</strong> Today, just read your story. Look at Scene 2 — does it have a transition word anywhere? Add one if it needs it.</p>
+        <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
+        <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Your turn: put your scenes in order</h3>
+      <p class="g4w-ww-say">Write one line each for Scenes 2, 3 and 4. Start each line with a when word.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Fill in your own stoplight: for Scenes 2, 3 and 4, write the transition word the scene starts with, then what happens in it. One line each. Scene 2 is already in My Story — check it has one. Scenes 3 and 4 you write this week.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Scene 2 (At / First…): ___ / Scene 3 (Then…): ___ / Scene 4 (After that…): ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">First, [kid] ___.</li>
 <li style="margin-bottom:4px;">Next, ___.</li>
@@ -3154,19 +3309,11 @@ return all.length?all[all.length-1]:null;}
 <li style="margin-bottom:4px;">Just then, ___.</li>
 <li style="margin-bottom:4px;">Finally, ___.</li>
         </ul>
+      </details>
       </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
-      <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
-        <p style="font-size:15px;margin-bottom:8px;"><strong>Week 11, Day 1.</strong> Today, just read your story. Look at Scene 2 — does it have a transition word anywhere? Add one if it needs it.</p>
-        <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
-        <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
-      </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Fill in your own stoplight: for Scenes 2, 3 and 4, write the transition word the scene starts with, then what happens in it. One line each. Scene 2 is already in My Story — check it has one. Scenes 3 and 4 you write this week.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Scene 2 (At / First…): ___ / Scene 3 (Then…): ___ / Scene 4 (After that…): ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3174,7 +3321,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3527,7 +3674,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4501,6 +4648,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 <script id="oao-mystory">
 /* OAO My Story: one draft box shared by every Anne-unit lesson (Weeks 7-14).

@@ -239,10 +239,163 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Pick two characters from this week.",
-    "Write five to seven sentences: one way alike, one way different, two conjunctions, one detail.",
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your comparison paragraph in the box.",
+    "Tap the three check lines.",
     "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Nell"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam grows his comparison",
+   "doc": "Matthew and Marilla both give Anne a home. But Marilla makes her plain dresses, and Matthew gets her one with puffed sleeves.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my comparison from Lesson 27.1. Today I need a whole paragraph."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Why plain ones? What does Marilla care about?",
+     "find": "Marilla makes her plain dresses"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She wants Anne to be sensible, so she makes plain dresses. I’ll give her a sentence of her own.",
+     "find": "But Marilla makes her plain dresses, and Matthew gets her one with puffed sleeves.",
+     "text": "Marilla wants Anne to be sensible, so she makes her plain dresses."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then Matthew. He notices what Anne wishes for, so he gets her a dress with puffed sleeves.",
+     "find": "plain dresses.",
+     "text": " Matthew notices what Anne wishes for, so he gets her a dress with puffed sleeves."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I’ll put them side by side. Marilla thinks about who Anne will be, but Matthew enjoys who she is now. Anne needs both of them.",
+     "find": "puffed sleeves.",
+     "text": " Marilla thinks about who Anne will be, but Matthew enjoys who she is now. Anne needs both of them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So gives me the reason, and but shows me the turn. Those little words hold your paragraph together.",
+     "find": "so he gets her a dress"
+    }
+   ],
+   "end": "Now it’s your turn. Pick two characters from this week.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you pick your two characters?",
+    "opts": [
+     {
+      "t": "Two who are on the same side",
+      "reply": "Good. Ask why each one is there. The reasons may be different."
+     },
+     {
+      "t": "Two who disagree",
+      "reply": "Nice. Find one thing they still have in common."
+     },
+     {
+      "t": "Two I like",
+      "reply": "Fun! Find one thing each of them does."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your list of characters. Pick two you can remember a scene for."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-27-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-27-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-27-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-27-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-27-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-27-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-27-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The hare was sure he would win, ___ he took a nap. Which word fits?",
+    "opts": [
+     {
+      "t": "so",
+      "ok": true,
+      "why": "Yes! The nap happened because he was sure. So shows a result."
+     },
+     {
+      "t": "but",
+      "ok": false,
+      "why": "But shows a turn. Being sure is the reason he napped."
+     },
+     {
+      "t": "or",
+      "ok": false,
+      "why": "Or gives a choice. There’s no choice in this sentence."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My comparison paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison paragraph",
+   "items": [
+    "I told how they’re alike and how they’re different.",
+    "I used but and so.",
+    "I used a detail from Chapters 4 to 6."
+   ],
+   "next": "Next week, you’ll write about leaders.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "27.1",
+    "title": "Two adults compared"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-27-4-ww-goal-example.mp3"
+ }
 }

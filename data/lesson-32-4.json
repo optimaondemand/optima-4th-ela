@@ -240,7 +240,11 @@
   {
    "find": "My Last Line",
    "steps": [
-    "Write one true sentence to end your talk."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your last line in the box.",
+    "Tap the three check lines."
    ]
   },
   {
@@ -252,5 +256,170 @@
     "Turn in your video or listener card, plus your cue cards."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his last line",
+   "doc": "This year in ELA, I learned a lot.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my last sentence of the whole year."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Everybody learned a lot. What’s something only you would say?",
+     "find": "a lot"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I learned to read the last page twice.",
+     "find": "a lot.",
+     "text": "to read the last page twice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Ooh, why twice?",
+     "find": "twice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Once to see how it ends, and once to say goodbye.",
+     "find": "twice.",
+     "text": "twice: once to see how it ends, and once to say goodbye."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That sounds just like you, Sam. Say it slowly when you get there.",
+     "find": "once to say goodbye"
+    }
+   ],
+   "end": "Now it’s your turn. Make it true.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your last line be about?",
+    "opts": [
+     {
+      "t": "Something I learned",
+      "reply": "Good. Pick the thing you’ll still do next year."
+     },
+     {
+      "t": "A book I loved",
+      "reply": "Nice. Tell what it did to you."
+     },
+     {
+      "t": "How I changed",
+      "reply": "I like that. What would you tell yourself on the first day?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this out loud: I never used to, but now I. Then write it down."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-32-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-32-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which last line tells you the most about the writer?",
+    "opts": [
+     {
+      "t": "I learned that I cry at happy endings, and I don’t mind anymore.",
+      "ok": true,
+      "why": "Yes! That’s one real person talking."
+     },
+     {
+      "t": "Reading is fun and important.",
+      "ok": false,
+      "why": "Lots of people could say that. What’s true about this reader?"
+     },
+     {
+      "t": "Thank you for listening.",
+      "ok": false,
+      "why": "That’s polite, but it doesn’t tell about the year."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My last line",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My last line",
+   "items": [
+    "It’s one sentence.",
+    "It’s true about me.",
+    "I said it out loud, and it sounds like me."
+   ],
+   "next": "Now practice your whole talk. You made it to the end of 4th grade ELA!",
+   "min": 15
+  },
+  "carry": [
+   {
+    "lid": "31.4",
+    "title": "My final sentence"
+   },
+   {
+    "lid": "32.1",
+    "title": "My title"
+   }
+  ],
+  "carryTitle": "Your writing from the last two weeks",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-32-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "incredible": "Look at cred, and at the front, in-, which means not.",
+   "sustain": "Look at tain, and at sus-, which means from below. What does a beam do for a roof?",
+   "impression": "Look at press. What does your boot leave in the mud?",
+   "resist": "Look at sist. Somebody tells you to do something wrong. What do you do?",
+   "extension": "Look at the end, -sion. It’s a thing. Think of a cord that makes another cord longer.",
+   "elevation": "Look at lev. A sign on a mountain tells you this number."
+  }
+ }
 }

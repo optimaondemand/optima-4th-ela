@@ -32,7 +32,7 @@
    "label": "Diana · about today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/diana/g4ela-13-2-grammar",
    "label": "Diana · about today’s grammar"
   },
@@ -125,7 +125,11 @@
    "ambition": "Ambition is a wanting, not a way of treating people. Look for the meaning about a strong desire to achieve something.",
    "composure": "Composure is what Jane had in the exam room and Anne wished she had. Look for the meaning about staying calm under pressure.",
    "broadminded": "Broadminded is about how a person thinks, not how they handle feelings. Look for the meaning about being open to new ideas.",
-   "tactful": "Tactful is about not hurting anyone’s feelings. Look for the meaning about being careful and thoughtful with people."
+   "tactful": "Tactful is about not hurting anyone’s feelings. Look for the meaning about being careful and thoughtful with people.",
+   "spect": "A spectator watches the game. Look for the meaning about looking.",
+   "struct": "A construction crew puts up a house. Look for the meaning about building.",
+   "in-": "When you inspect a box, you look inside it. Look for the meaning about into.",
+   "de-": "When something is destroyed, it comes down. Look for the meaning about down or away."
   }
  },
  "notes": {
@@ -176,5 +180,147 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Diana",
+    "pitch": 1.1
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes what Diego says",
+   "doc": "Diego jogged over. you came he said.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is from Scene 2. Diego talks, but you can’t tell."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I read it all in one voice! Which words does Diego say out loud?",
+     "find": "you came"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "You came. So those two words get quotation marks and a capital Y.",
+     "find": "you came",
+     "text": "“You came”"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I need a comma before he said. It goes inside the quotation marks.",
+     "find": "“You came” he said.",
+     "text": "“You came,” he said."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can hear him, and I think he’s glad. Isn’t it nice when they sound real?",
+     "find": "“You came,”"
+    }
+   ],
+   "end": "Now it’s your turn. Read every talking part out loud.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you need to check most?",
+    "opts": [
+     {
+      "t": "Quotation marks",
+      "reply": "Touch the first word and the last word somebody says. One mark goes at each end."
+     },
+     {
+      "t": "The comma",
+      "reply": "It goes before he said or she said, inside the marks."
+     },
+     {
+      "t": "If it sounds real",
+      "reply": "Good. Ask a friend to read it. If it sounds funny, change it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look for the word said in your story. Check the words right beside it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-13-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-13-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-13-2-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-13-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which line is written correctly?",
+    "opts": [
+     {
+      "t": "“Let me in,” said the wolf.",
+      "ok": true,
+      "why": "Yes! The marks are around his words, and the comma is inside."
+     },
+     {
+      "t": "“Let me in” said the wolf.",
+      "ok": false,
+      "why": "The marks are right, but something’s missing before said."
+     },
+     {
+      "t": "Let me in, said the wolf.",
+      "ok": false,
+      "why": "There’s a comma, but how do we know which words he says?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "One line of talking I fixed",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "One line of talking I fixed",
+   "items": [
+    "Quotation marks go around the words people say.",
+    "I checked the comma and the capital.",
+    "I wrote one line before and after."
+   ],
+   "next": "Next time, you’ll hunt for tricky words.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "13.1",
+    "title": "Three things I fixed"
+   }
+  ],
+  "carryTitle": "Your fixes so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-13-2-ww-goal-example.mp3"
  }
 }

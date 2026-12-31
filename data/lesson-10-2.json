@@ -131,7 +131,11 @@
    "cordial": "Cordial has cor inside it, the Latin word for heart. Look for the meaning about being warm-hearted.",
    "relent": "Relent is what a hard person does when they finally soften. Look for the meaning about changing your mind.",
    "incapable": "Incapable starts with the “not” chunk and has capable inside it. Look for the meaning about not being able.",
-   "inexorable": "Inexorable also starts with the “not” chunk, and the rest means “able to be begged.” Look for the meaning about refusing to give in."
+   "inexorable": "Inexorable also starts with the “not” chunk, and the rest means “able to be begged.” Look for the meaning about refusing to give in.",
+   "il-": "All four of these mean not. Check the words in the parentheses. Which ones start with il-?",
+   "ir-": "All four of these mean not. Check the words in the parentheses. Which ones start with ir-?",
+   "im-": "All four of these mean not. Check the words in the parentheses. Which ones start with im-?",
+   "in-": "All four of these mean not. Check the words in the parentheses. Which ones start with in-?"
   }
  },
  "notes": {
@@ -188,5 +192,159 @@
   "journal-q1": 16,
   "journal-q2": 16,
   "journal-q3": 24
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Matthew",
+    "male": true,
+    "pitch": 0.8
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes Scene 1",
+   "doc": "“You’re going to be late!” Mom shouted up the stairs. Mateo froze with one cleat on.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my first sentence, and one more. Now I need the rest of Scene 1."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know where he is. I don’t know yet what he’s late for.",
+     "find": "You’re going to be late!"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Today was tryouts. He had wanted to make the team since he was seven.",
+     "find": "one cleat on.",
+     "text": " Today was tryouts. He had wanted to make the team since he was seven."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the want. Then why is he standing there with one shoe on?",
+     "find": "froze"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because he wants to skip it, too. That’s my hint.",
+     "find": "since he was seven.",
+     "text": " He had also wanted, every single day since, to skip it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One line, and you didn’t explain it. I wouldn’t either.",
+     "find": "to skip it"
+    }
+   ],
+   "end": "Now it’s your turn. Put your first sentence at the top.",
+   "ask": {
+    "who": "writer",
+    "q": "What comes after your first sentence?",
+    "opts": [
+     {
+      "t": "Where my kid is",
+      "reply": "Good. One detail is enough, like stairs or a bus seat."
+     },
+     {
+      "t": "What my kid wants",
+      "reply": "Look at your character card. Put the want in one sentence."
+     },
+     {
+      "t": "A hint of the wall",
+      "reply": "Nice. Save it for the end of the scene."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your first sentence out loud. What would you ask next? Answer that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-10-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-10-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-10-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-10-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Red Riding Hood sets off for Grandmother’s house. Which sentence hints at trouble?",
+    "opts": [
+     {
+      "t": "Behind her, a branch snapped.",
+      "ok": true,
+      "why": "Yes! Something’s there, and we don’t know what."
+     },
+     {
+      "t": "A wolf is planning to trick her and eat her.",
+      "ok": false,
+      "why": "That gives the whole thing away. A hint is smaller."
+     },
+     {
+      "t": "She carried a basket of cakes.",
+      "ok": false,
+      "why": "That’s a good detail, but there’s no trouble in it."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "What Scene 1 does",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "What Scene 1 does",
+   "items": [
+    "Scene 1 is in My Story.",
+    "I told which kind of first sentence I used.",
+    "I told what my kid wants."
+   ],
+   "next": "Next time, something will get in your kid’s way.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My two first sentences"
+   },
+   {
+    "lid": "9.4",
+    "title": "My five scenes"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-10-2-ww-goal-example.mp3"
  }
 }

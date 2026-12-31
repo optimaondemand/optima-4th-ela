@@ -32,7 +32,7 @@
    "label": "About today’s words"
   },
   "grammar": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-17-2-grammar",
    "label": "About today’s grammar"
   },
@@ -329,10 +329,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your intro.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -372,5 +374,157 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his introduction",
+   "doc": "This is about Annemarie. She is brave. I am going to tell you why.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my first try. It’s short, and it’s a little boring."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You don’t have to tell me that you’re going to tell me. Just start. Put me in the moment.",
+     "find": "I am going to tell you why."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Okay, that’s gone.",
+     "find": " I am going to tell you why."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now my hook. What would you do if a soldier stopped you and asked you questions?",
+     "find": "This is about Annemarie.",
+     "text": "What would you do if a soldier stopped you and asked you questions?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And my claim goes last. Annemarie shows real courage because she stays calm under fear.",
+     "find": "She is brave.",
+     "text": "Annemarie shows real courage in Ch. 1 because she stays calm under fear instead of running or freezing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You put me right there, so I want to know what she did. Then your claim tells me.",
+     "find": "What would you do"
+    }
+   ],
+   "end": "Now it’s your turn. Write your hook. Then add your claim.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you hook your reader?",
+    "opts": [
+     {
+      "t": "Ask a question",
+      "reply": "That’s what I did. Ask something the reader has to think about."
+     },
+     {
+      "t": "Start in a scary or exciting moment",
+      "reply": "Good. Pick the moment your claim is about."
+     },
+     {
+      "t": "Start with Imagine",
+      "reply": "Nice. Tell what to imagine in one sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Find the moment in the book that you remember best. Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-17-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-17-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-17-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-17-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which hook makes you want to read about the tortoise and the hare?",
+    "opts": [
+     {
+      "t": "What if everyone laughed at you before the race even started?",
+      "ok": true,
+      "why": "Yes! It puts you in the tortoise’s place, so you want to know what happens."
+     },
+     {
+      "t": "My essay is about a tortoise.",
+      "ok": false,
+      "why": "That names the topic. It doesn’t make anyone curious."
+     },
+     {
+      "t": "The tortoise is determined because he never stops.",
+      "ok": false,
+      "why": "That’s a claim. It’s a good one, but it comes after the hook."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My introduction",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My introduction",
+   "items": [
+    "My first sentence hooks the reader.",
+    "My claim comes last.",
+    "I didn’t write “I am going to tell you.”"
+   ],
+   "next": "Next time, you’ll write your first body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "17.1",
+    "title": "My quote sandwich"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-17-2-ww-goal-example.mp3"
  }
 }

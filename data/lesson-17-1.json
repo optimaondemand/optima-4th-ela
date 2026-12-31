@@ -22,7 +22,7 @@
    "label": "Before the word work"
   },
   "morphology": {
-   "kind": "audio",
+   "kind": "video",
    "path": "guide/narrator/g4ela-17-1-morphology",
    "label": "About the water"
   },
@@ -323,10 +323,12 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Build your quote sandwich.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Build your quote sandwich in the box.",
+    "Tap the three check lines.",
+    "Add the new part to your essay draft."
    ]
   }
  ],
@@ -339,5 +341,154 @@
   "kicker": "Courage Watch · after you read",
   "icon": "🛡️",
   "name": "courage"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Grete"
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam fixes a bumpy quote",
+   "doc": "“She had imprinted the Star of David into her palm.” This shows Annemarie was brave.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is a quote from Chapter 5, and what I wrote after it. It sounds bumpy to me."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I agree with you. But what’s happening right then? And how does it show that she’s brave?",
+     "find": "This shows Annemarie was brave."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, the set-up. I’ll tell when it happens and who’s telling it. After the soldiers leave, the narrator tells us.",
+     "find": "“She had imprinted",
+     "text": "After the soldiers leave, the narrator tells us Annemarie had “imprinted"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now a better so-what. That tiny detail shows how tightly she had been holding on.",
+     "find": "This shows Annemarie was brave.",
+     "text": "That tiny detail shows how tightly she had been holding on."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know when it happens. Your own words are on both sides of the quote, so nothing sounds bumpy.",
+     "find": "After the soldiers leave"
+    }
+   ],
+   "end": "Now it’s your turn. Find a quote and build your sandwich.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you need first?",
+    "opts": [
+     {
+      "t": "A quote",
+      "reply": "Look in Chapter 5. Pick a short one, and copy it exactly."
+     },
+     {
+      "t": "A set-up",
+      "reply": "Tell who’s there and what’s happening right then."
+     },
+     {
+      "t": "A so-what",
+      "reply": "Ask what the quote proves about your character."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with the quote. Then write one sentence before it and one after it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-17-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-17-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-17-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-17-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-17-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-17-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-17-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-17-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-17-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-17-1-ww-demo-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-17-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one has a set-up, a quote and a so-what?",
+    "opts": [
+     {
+      "t": "When the wolf knocks, the third pig says, “Go away!” That shows he isn’t afraid.",
+      "ok": true,
+      "why": "Yes! We know what’s happening, we hear the words, and we learn what they show."
+     },
+     {
+      "t": "“Go away!” The pig is brave.",
+      "ok": false,
+      "why": "There’s no set-up, so we don’t know who’s talking or when."
+     },
+     {
+      "t": "When the wolf knocks, the third pig says, “Go away!”",
+      "ok": false,
+      "why": "That has a set-up and a quote. But what does it show? The so-what is missing."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My quote sandwich",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My quote sandwich",
+   "items": [
+    "I told what was happening before the quote.",
+    "I copied the quote exactly.",
+    "I told what the quote shows."
+   ],
+   "next": "Next time, you’ll write your introduction.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "16.2",
+    "title": "My claim"
+   },
+   {
+    "lid": "16.3",
+    "title": "My three reasons"
+   },
+   {
+    "lid": "16.4",
+    "title": "My evidence plan"
+   }
+  ],
+  "carryTitle": "Your plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-17-1-ww-goal-example.mp3"
  }
 }

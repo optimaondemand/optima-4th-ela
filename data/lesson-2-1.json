@@ -1,0 +1,479 @@
+{
+ "connector": "I’ve been up in our hayloft, and my knees shook. That’s maybe twenty feet. In these chapters, Mrs. Frisby flies so high that the garden looks as small as a postage stamp. She’s scared the whole way. But she has five days left, and one question to ask.",
+ "writingFocus": "Plan",
+ "dol": {
+  "a": {
+   "raw": "im hungry said martin racing toward the supper bowl",
+   "fixed": "<strong>“I’m hungry,”</strong> said <strong>Martin,</strong> racing toward the supper <strong>bowl.</strong>",
+   "why": "Quotation marks go around the words Martin says. I’m needs a capital I and an apostrophe, and a comma goes inside the last quotation mark. Martin needs a capital and a comma after his name. A period ends the sentence."
+  },
+  "b": {
+   "raw": "ill stay up late said cynthia peeking out of the doorway",
+   "fixed": "<strong>“I’ll</strong> stay up <strong>late,”</strong> said <strong>Cynthia,</strong> peeking out of the <strong>doorway.</strong>",
+   "why": "Quotation marks go around the words Cynthia says. I’ll needs a capital I and an apostrophe, and a comma goes inside the last quotation mark. Cynthia needs a capital and a comma after her name. A period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell which one would scare you more.",
+  "journal-q2": "… and tell what you think he knows about Jonathan.",
+  "journal-q3": "… and write one question you would ask the owl."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "counters": {
+  "journal-q1": 24,
+  "journal-q2": 24,
+  "journal-q3": 24
+ },
+ "hints": {
+  "fill1": {
+   "h1": "You do this to a present to see what’s inside. Which prefix turns wrap around?",
+   "why": "un- turns the action around: un + wrap = take the wrapping off."
+  },
+  "fill2": {
+   "h1": "Your cup is empty, and you fill it one more time. Which prefix means again?",
+   "why": "re- means again: re + fill."
+  },
+  "fill3": {
+   "h1": "You give the money first, and get the thing later. Which prefix means before?",
+   "why": "pre- means before: pre + pay."
+  },
+  "fill4": {
+   "h1": "The dog hears “sit” and runs off. Which prefix means the opposite of?",
+   "why": "dis- means the opposite of: dis + obey."
+  }
+ },
+ "miss": {
+  "match": {
+   "eavesdrop": "Eavesdrop is something you do with your ears, and nobody knows you’re doing it.",
+   "enormous": "Enormous is about size. Look for the meaning about how big something is.",
+   "intimidated": "Intimidated is a feeling. Look for the meaning about being nervous.",
+   "ancient": "Ancient is about age. Look for the meaning about time."
+  },
+  "sort": {
+   "tunneled": "Can you do it? You can tunnel through the dirt. It tells what somebody did.",
+   "whispered": "Can you do it? You can whisper. It tells what somebody did.",
+   "lifted": "Can you do it? You can lift a box. It tells what somebody did.",
+   "shadow": "You can see a shadow, but it doesn’t tell what somebody did. It names a thing.",
+   "thorn": "You could touch a thorn. It names a thing.",
+   "plow": "You could point to a plow. Here it names a thing.",
+   "gar·den": "Look between the vowels. There are two consonants, r and d, and the split goes between them.",
+   "win·ter": "Look between the vowels. There are two consonants, n and t, and the split goes between them.",
+   "sis·ter": "Look between the vowels. There are two consonants, s and t, and the split goes between them.",
+   "teach·er": "Look at the ch. Two letters, but only one sound. Did the split go between them?",
+   "bath·tub": "Look at the th. Two letters, but only one sound. Did the split go between them?",
+   "gopher": "Look at the ph. Two letters, but only one sound. You can’t split it."
+  }
+ },
+ "copia": {
+  "seed": "Mrs. Frisby <b data-verb>flew</b> over the forest.",
+  "eg": [
+   "Just before dark, Mrs. Frisby flew over the forest.",
+   "Mrs. Frisby <i>soared</i> over the forest.",
+   "Mrs. Frisby flew over the forest with her eyes shut tight."
+  ]
+ },
+ "wordgame": {
+  "type": "way",
+  "strand": "Morphology",
+  "kicker": "The Way to the Rats",
+  "voice": "Tap a prefix, then the word it finishes. Or drag the prefix onto the word. Say the whole word out loud to check it.",
+  "h": "Over the forest",
+  "meanings": {
+   "un": "not",
+   "re": "again",
+   "pre": "before",
+   "dis": "opposite of"
+  },
+  "why": {
+   "icon": "🌲",
+   "q": "Why the forest?",
+   "t": "In Chapter 7, Mrs. Frisby travels a mile over the forest to ask for advice. A prefix is the first thing you meet in a word, and it can turn the whole word around. Each right word lights the next part of the way."
+  },
+  "winDay": "The way to the old tree is lit. In Lesson 2.3, you’ll find the way into the rosebush."
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "What she wants, what’s in the way",
+   "intro": "As you read, fill in both sides.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "What she wants",
+     "hint": "Say it in one sentence.",
+     "rows": 3
+    },
+    {
+     "label": "What’s in the way",
+     "hint": "Who or what makes it hard?",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "The new thing she has to do is…",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1",
+   "journal-q3"
+  ]
+ },
+ "notes": {
+  "wgrd": "A story gets bigger when new trouble piles on top of old trouble. Ask what the character wants, and what is in the way.",
+  "vocab": [
+   [
+    "eavesdrop",
+    "To secretly listen to a conversation you weren’t meant to hear."
+   ],
+   [
+    "enormous",
+    "Extremely large; huge."
+   ],
+   [
+    "intimidated",
+    "Feeling scared or nervous because someone or something seems powerful."
+   ],
+   [
+    "ancient",
+    "Very, very old."
+   ]
+  ],
+  "wordParts": "A prefix goes at the front of a word and changes its meaning: re- means again, pre- means before, un- means not, and dis- means not or the opposite of.",
+  "grammar": "An action verb tells what someone or something does. The predicate is everything the sentence says about its subject, and the action verb is the heart of it.",
+  "spelling": "When two consonants sit between two vowels, split between the consonants: gar·den, win·ter. Never split two letters that make one sound, like the ch in teacher."
+ },
+ "virtue": {
+  "kind": "sort",
+  "title": "Helping, or not this time?",
+  "yes": "Helping",
+  "no": "Not this time",
+  "intro": "Service means helping someone else, especially when they can’t do it alone. Read each moment from Chapters 7 and 8.",
+  "items": [
+   {
+    "t": "Jeremy flies Mrs. Frisby a mile over the forest to find the owl.",
+    "ok": true,
+    "why": "He said he would help her, and he does. She could never have found the tree."
+   },
+   {
+    "t": "The owl tells Mrs. Frisby to move Timothy and hope for warm weather. Then he says he has no more time.",
+    "ok": false,
+    "why": "He knows another way might work, but he hasn’t told her yet. That changes when he hears her name."
+   },
+   {
+    "t": "The owl tells Mrs. Frisby where to go and which two rats to ask for.",
+    "ok": true,
+    "why": "He can’t move the house himself, so he sends her to somebody who might."
+   },
+   {
+    "t": "Jeremy waits on the branch until Mrs. Frisby comes out, even though he isn’t supposed to be out so late.",
+    "ok": true,
+    "why": "She has no other way home, and he stays for her."
+   }
+  ],
+  "kicker": "Service Watch · after you read",
+  "icon": "🐭",
+  "name": "service"
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-1-welcome",
+   "label": "June’s welcome"
+  },
+  "morphology": {
+   "kind": "video",
+   "path": "guide/june/g4ela-2-1-morphology",
+   "label": "June · look at the front"
+  },
+  "read": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-2-1-read",
+   "label": "June · before you read"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. This week, Mrs. Frisby has to fly a mile over the forest to talk to an owl. Owls eat mice. I’d have a lot of questions. Watch how her trouble grows today. Just when you think she’s fixed one thing, here comes another.",
+  "morphology": "Think about tie and untie. It’s almost the same word, but they do opposite jobs. A couple of letters at the front did that. So check the front of a word first. Cover the prefix with your thumb and see if you know what’s left. Then put it back.",
+  "read": "I drew a line down the middle of my notebook page. On one side I wrote what Mrs. Frisby wants. On the other side I wrote what’s in her way. Listen closely to the owl. He changes his mind about something, and it happens fast. Find the exact spot."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read the four words. Guess what they have in common.",
+    "Tap See if you cracked it.",
+    "Play the game: tap a prefix, then the word it finishes.",
+    "In Show What You Know, tell about one prefix."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read how we figured out eavesdrop.",
+    "Read each sentence, guess what the word means, then tap the card to check.",
+    "Play Quick Match: tap a word, then tap its meaning."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read the six words.",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, name both groups."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Look at the letters in the middle of each word.",
+    "Tap a word, then tap Group A or Group B to sort it.",
+    "Tap Now check your thinking.",
+    "In the box, tell the rule and what stops you."
+   ]
+  },
+  {
+   "find": "^\\s*\\S*\\s*Read:",
+   "steps": [
+    "Read the Pause & Think questions first.",
+    "Open your book and read Chapters 7 and 8.",
+    "Stop at each question and think of your answer.",
+    "As you read, fill in the What she wants, what’s in the way boxes.",
+    "After you read, do the Service Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write where you were, when it was, and what started the trouble.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam plans his beginning",
+   "doc": "I was at home. It was a day. My dog got out.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is how my story starts. I think it needs more."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Where were you standing? I can’t see it yet.",
+     "find": "I was at home"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right at the front door.",
+     "find": "I was at home",
+     "text": "I was at the front door"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Which day? What was it like out?",
+     "find": "It was a day"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It was Saturday, and it was sunny out.",
+     "find": "It was a day",
+     "text": "It was a sunny Saturday"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How did he get out? Something had to start it.",
+     "find": "My dog got out"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I opened the door to get the mail. That’s what started it.",
+     "find": "My dog got out",
+     "text": "I opened the door to get the mail, and Bingo darted out"
+    }
+   ],
+   "end": "Now it’s your turn. Where, when, and what started it.",
+   "ask": {
+    "who": "writer",
+    "q": "When did your story start?",
+    "opts": [
+     {
+      "t": "Before school",
+      "reply": "Those are rushed. What were you doing right before the trouble?"
+     },
+     {
+      "t": "While I was playing",
+      "reply": "What were you playing? Put that in."
+     },
+     {
+      "t": "On a trip",
+      "reply": "Where were you going? Name the place."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think about the weather, or what you were wearing. That can bring it back."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-2-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-2-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-2-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-2-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-2-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g4ela-2-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-2-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells what started the trouble?",
+    "opts": [
+     {
+      "t": "I set my lunch on the bench and walked away.",
+      "ok": true,
+      "why": "Yes! You just know something is going to happen to that lunch."
+     },
+     {
+      "t": "It was sunny at the park.",
+      "ok": false,
+      "why": "That tells where and when. Nothing has gone wrong yet."
+     },
+     {
+      "t": "I was really upset.",
+      "ok": false,
+      "why": "That tells how it felt. What happened to make you upset?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My beginning",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My beginning",
+   "items": [
+    "I told where I was.",
+    "I told when it was.",
+    "I told what started the trouble."
+   ],
+   "next": "Next time, you’ll describe the place.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.4",
+    "title": "Why my moment matters"
+   }
+  ],
+  "carryTitle": "Your writing from last time",
+  "exampleClip": "assets/audio/guide/ww/g4ela-2-1-ww-goal-example.mp3"
+ },
+ "plate": {
+  "src": "plates/frisby-2-1.jpg",
+  "alt": "An owl sits on a bare, twisted tree against a cloudy evening sky.",
+  "credit": "Owl on a Bare Tree, Caspar David Friedrich, about 1834. Public domain, via Wikimedia Commons."
+ }
+}

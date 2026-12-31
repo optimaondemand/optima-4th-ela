@@ -2485,7 +2485,11 @@ body {
   {
    "find": "My Last Line",
    "steps": [
-    "Write one true sentence to end your talk."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your last line in the box.",
+    "Tap the three check lines."
    ]
   },
   {
@@ -2497,7 +2501,172 @@ body {
     "Turn in your video or listener card, plus your cue cards."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his last line",
+   "doc": "This year in ELA, I learned a lot.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my last sentence of the whole year."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Everybody learned a lot. What’s something only you would say?",
+     "find": "a lot"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I learned to read the last page twice.",
+     "find": "a lot.",
+     "text": "to read the last page twice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Ooh, why twice?",
+     "find": "twice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Once to see how it ends, and once to say goodbye.",
+     "find": "twice.",
+     "text": "twice: once to see how it ends, and once to say goodbye."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That sounds just like you, Sam. Say it slowly when you get there.",
+     "find": "once to say goodbye"
+    }
+   ],
+   "end": "Now it’s your turn. Make it true.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your last line be about?",
+    "opts": [
+     {
+      "t": "Something I learned",
+      "reply": "Good. Pick the thing you’ll still do next year."
+     },
+     {
+      "t": "A book I loved",
+      "reply": "Nice. Tell what it did to you."
+     },
+     {
+      "t": "How I changed",
+      "reply": "I like that. What would you tell yourself on the first day?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this out loud: I never used to, but now I. Then write it down."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-32-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-32-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-32-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-32-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which last line tells you the most about the writer?",
+    "opts": [
+     {
+      "t": "I learned that I cry at happy endings, and I don’t mind anymore.",
+      "ok": true,
+      "why": "Yes! That’s one real person talking."
+     },
+     {
+      "t": "Reading is fun and important.",
+      "ok": false,
+      "why": "Lots of people could say that. What’s true about this reader?"
+     },
+     {
+      "t": "Thank you for listening.",
+      "ok": false,
+      "why": "That’s polite, but it doesn’t tell about the year."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My last line",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My last line",
+   "items": [
+    "It’s one sentence.",
+    "It’s true about me.",
+    "I said it out loud, and it sounds like me."
+   ],
+   "next": "Now practice your whole talk. You made it to the end of 4th grade ELA!",
+   "min": 15
+  },
+  "carry": [
+   {
+    "lid": "31.4",
+    "title": "My final sentence"
+   },
+   {
+    "lid": "32.1",
+    "title": "My title"
+   }
+  ],
+  "carryTitle": "Your writing from the last two weeks",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-32-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "incredible": "Look at cred, and at the front, in-, which means not.",
+   "sustain": "Look at tain, and at sus-, which means from below. What does a beam do for a roof?",
+   "impression": "Look at press. What does your boot leave in the mud?",
+   "resist": "Look at sist. Somebody tells you to do something wrong. What do you do?",
+   "extension": "Look at the end, -sion. It’s a thing. Think of a cord that makes another cord longer.",
+   "elevation": "Look at lev. A sign on a mountain tells you this number."
+  }
+ }
 }
 </script>
 </head>
@@ -2844,7 +3013,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.C.1.1</span> · <span class="fl-code">ELA.4.C.2.1</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.1</span> · <span class="fl-code">ELA.4.V.1.2</span> · <span class="fl-code">ELA.K12.EE.6.1</span></div>
     </div>
     <div class="standards-group">
@@ -3223,8 +3392,27 @@ Frozen with snow.</div>
   <div class="activity bl-gold" data-std="ELA.K12.EE.6.1" data-std-id="32.4-11">
     <div class="activity-head"><div class="activity-num" style="background:#C7922C;">B</div><div><div class="activity-title">✍️ Part B: My Last Line</div><div class="activity-sub">Card 4. The last sentence of your talk, and of 4th grade ELA.</div></div></div>
     <div class="activity-body">
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>write one true sentence to end your year</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Pick something small and true. For example, “I read a lot this year” could be anybody. “I stayed up late to see if the crow got away” could only be me.</p></div>
+        <p class="g4w-arc-k">This week: finish the year</p><ol class="g4w-arc"><li class="done">Title</li><li class="done">My growth as a reader</li><li class="done">Portfolio</li><li class="now">My last line</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam writes his last line</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the true one</h3>
+      <p class="g4w-ww-say">Tap the line that could only come from one person.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: write your last line</h3>
+      <p class="g4w-ww-say">Say it out loud first. Then write one sentence.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
       <div class="q-block"><div class="q-text"><span class="q-num">4</span>Write <strong>one sentence</strong> to end your talk. It is also the last sentence of your 4th grade ELA year. Make it true, and make it one you would want to remember.</div><div class="q-hint">Not what a teacher wants to hear. What is actually true for you. Say it slowly when you get there.</div></div>
       <textarea class="journal-box" id="journal-writing" data-label="Card 4: My Last Line" style="min-height:80px;" placeholder="This year in ELA, I learned that..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3274,7 +3462,7 @@ Frozen with snow.</div>
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -4449,6 +4637,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-swyk journal-writing"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

@@ -322,11 +322,168 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your intro.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes his introduction",
+   "doc": "I am going to tell you about Harriet Tubman’s songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my first try at an introduction."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "When I give a tour, I don’t start like that. I ask people to picture something.",
+     "find": "I am going to tell you"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Imagine leading people to freedom while the people who want to catch you search every road.",
+     "find": "I am going to tell you about Harriet Tubman’s songs.",
+     "text": "Imagine leading people to freedom while the people who want to catch you search every road."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then a question. You can’t write letters. How would you tell people where to go?",
+     "find": "every road.",
+     "text": " You can’t write letters. How would you tell people where to go?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And my thesis goes last, just the way I wrote it.",
+     "find": "where to go?",
+     "text": " Harriet Tubman used coded songs and signals on the Underground Railroad to communicate safely when written notes would have been deadly."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You ask me, I wonder about it, and then your thesis answers. That works.",
+     "find": "How would you tell people where to go?"
+    }
+   ],
+   "end": "Now it’s your turn. Write your hook. Then add your thesis.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of hook will you try?",
+    "opts": [
+     {
+      "t": "A question",
+      "reply": "Good. Ask one your thesis can answer."
+     },
+     {
+      "t": "A picture in words",
+      "reply": "Start with imagine. Then tell the reader what to see."
+     },
+     {
+      "t": "A surprising fact",
+      "reply": "Look in your notes. Which fact surprised you the most?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell a friend the most interesting thing you found. That’s your hook."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-22-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-22-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-22-2-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-22-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which introduction is in the right order?",
+    "opts": [
+     {
+      "t": "How does a bird say “keep out”? Many birds sing to keep other birds away.",
+      "ok": true,
+      "why": "Yes! The hook comes first, and the thesis answers it."
+     },
+     {
+      "t": "Many birds sing to keep other birds away. How does a bird say “keep out”?",
+      "ok": false,
+      "why": "The answer comes first, so there’s nothing left to wonder about."
+     },
+     {
+      "t": "How does a bird say “keep out”?",
+      "ok": false,
+      "why": "That’s a good hook. But where’s the thesis?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My introduction",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My introduction",
+   "items": [
+    "I have 2 or 3 hook sentences.",
+    "My thesis comes last.",
+    "My hook and my thesis fit together."
+   ],
+   "next": "Next time, you’ll write your first body paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-22-2-ww-goal-example.mp3"
+ }
 }

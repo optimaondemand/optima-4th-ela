@@ -1,0 +1,395 @@
+{
+ "connector": "I finished this book a week ago, and I’m still thinking about it. My grandpa read it, too. He says it’s about hard work. I say it’s about helping somebody even when you’re scared. We talked about it all through supper. Today you get to say what you think it’s about, and prove it.",
+ "writingFocus": "Edit",
+ "dol": {
+  "a": {
+   "raw": "nicodemus led the rats to thorn valley",
+   "fixed": "<strong>Nicodemus</strong> led the rats to <strong>Thorn Valley.</strong>",
+   "why": "Nicodemus is a name, so it needs a capital. Thorn Valley is the name of a place, so it needs two capitals. A period ends the sentence."
+  },
+  "b": {
+   "raw": "mrs frisby told her children about nimh",
+   "fixed": "<strong>Mrs. Frisby</strong> told her children about <strong>NIMH.</strong>",
+   "why": "Mrs. Frisby needs two capitals and a period after Mrs. The name NIMH is all capitals, because each letter stands for a word. A period ends the sentence."
+  }
+ },
+ "scholar": {
+  "journal-q1": "… and tell how the ending of the book proves your theme.",
+  "journal-q2": "… and name the chapter where the change starts.",
+  "journal-q3": "… and tell what the book would lose without it."
+ },
+ "flags": {
+  "journal-q1": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "counters": {
+  "journal-q1": 48,
+  "journal-q2": 32,
+  "journal-q3": 32
+ },
+ "miss": {
+  "match": {
+   "-ed": "Think of yesterday. Which meaning is about something that already happened?",
+   "-ing": "Think of right now. Which meaning is about something that’s still going on?",
+   "-er": "Put two people side by side. Which meaning compares them?",
+   "-est": "Only one person can win the race. Which meaning is about the winner?"
+  }
+ },
+ "wgrd": {
+  "catcher": {
+   "title": "Plan your response",
+   "intro": "Fill this in before you write. It will make question 1 much easier.",
+   "layout": "row",
+   "fields": [
+    {
+     "label": "My theme, in one sentence",
+     "hint": "A big idea about people, not just one word",
+     "rows": 3
+    },
+    {
+     "label": "Two moments that prove it",
+     "hint": "Tell what happens, and write the chapter numbers",
+     "rows": 3
+    }
+   ],
+   "end": {
+    "label": "How both moments prove my theme:",
+    "hint": ""
+   }
+  },
+  "useAt": [
+   "journal-q1"
+  ]
+ },
+ "notes": {
+  "wgrd": "To write about a theme, say the idea in a full sentence. Then give two moments that prove it, and explain how each one does.",
+  "vocab": [
+   [
+    "vantage",
+    "A place from which you can see well."
+   ],
+   [
+    "conference",
+    "A meeting where people talk about an important topic."
+   ],
+   [
+    "thoughtfully",
+    "In a careful, considerate way, thinking about others."
+   ],
+   [
+    "patchwork",
+    "Something made of many small pieces put together."
+   ]
+  ],
+  "wordParts": "These endings change a word. -ed means it already happened, -ing means it’s happening now, -er means more, and -est means the most: jumped, running, taller, tallest.",
+  "grammar": "A proper noun names one particular person, place or thing, and it always starts with a capital letter: Nicodemus, Thorn Valley. A common noun names any one of a kind: mouse, garden.",
+  "spelling": "Double the last letter when the word is one syllable, ends in one vowel and one consonant, and the ending starts with a vowel: run, running; stop, stopped. Jump ends in two consonants, so it doesn’t double: jumping."
+ },
+ "virtue": {
+  "kind": "meter",
+  "title": "“We can’t be sure”",
+  "intro": "Think back to the very end of the book.",
+  "moment": "Teresa thinks the rat who went back was Justin. She’s crying. Mrs. Frisby could say, “No, Justin is fine.” Instead she says that it may have been Justin, and they can’t be sure.",
+  "ask": "How hard is it to be honest right then? Slide to show.",
+  "line": "Tell why in one sentence.",
+  "placeholder": "I think it’s this hard because…",
+  "take": "One way to see it: Mrs. Frisby wants her children to feel better. But she doesn’t know the answer, and she trusts them with the truth.",
+  "kicker": "Honesty Watch · after you read",
+  "icon": "🐭",
+  "name": "honesty"
+ },
+ "plate": {
+  "src": "plates/frisby-5-4.jpg",
+  "alt": "A girl lies on her side in the grass, lost in a book.",
+  "credit": "The New Novel, Winslow Homer, 1877. Public domain, via Wikimedia Commons."
+ },
+ "media": {
+  "welcome": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-4-welcome",
+   "label": "June’s welcome"
+  },
+  "vocabulary": {
+   "kind": "video",
+   "path": "guide/june/g4ela-5-4-vocabulary",
+   "label": "June · a word at your house"
+  },
+  "chapter": {
+   "kind": "audio",
+   "path": "guide/june/g4ela-5-4-chapter",
+   "label": "June · before you write"
+  },
+  "guide1": {
+   "kind": ""
+  },
+  "guide2": {
+   "kind": ""
+  },
+  "guide3": {
+   "kind": ""
+  },
+  "rwm": {
+   "kind": ""
+  },
+  "copia": {
+   "kind": ""
+  }
+ },
+ "transcripts": {
+  "welcome": "It’s June. The book’s over, and I miss it already. Today you get to say what it was really about. There isn’t just one right answer. My grandpa and I picked different ones. Go with the idea you can prove.",
+  "vocabulary": "Try one of these words on something near you. I said our kitchen table is a patchwork of scratches, and my dad laughed. He knows who made most of them. If you can use a word about your own house, you’ve got it.",
+  "chapter": "Flip back through your book before you write. Stop at the pages you remember best, and ask yourself why. I’ll bet two or three of them are about the same big idea. Write down the chapter numbers, so you can find them again."
+ },
+ "navFixes": true,
+ "lens": true,
+ "todo": [
+  {
+   "find": "What Good Readers",
+   "steps": [
+    "Read the tip and the lenses.",
+    "Tap the lens you will use today.",
+    "Keep it in mind as you read. You will use it at the end. Your note boxes are on the Reading tab."
+   ]
+  },
+  {
+   "find": "Daily Oral",
+   "steps": [
+    "Tap each yellow part of the first sentence to see why it is correct.",
+    "Pick Sentence A or Sentence B.",
+    "Type it the right way in the box, then tap Check My Work."
+   ]
+  },
+  {
+   "find": "Morphology",
+   "steps": [
+    "Read what each suffix means.",
+    "Tap a suffix, then tap its meaning. The words in the parentheses help."
+   ]
+  },
+  {
+   "find": "Vocabulary",
+   "steps": [
+    "Read the five choices.",
+    "Pick one.",
+    "Write your answer in the box."
+   ]
+  },
+  {
+   "find": "Grammar",
+   "steps": [
+    "Read each sentence.",
+    "Tap the ones that are missing a capital letter.",
+    "In the box, fix one and tell why."
+   ]
+  },
+  {
+   "find": "Spelling",
+   "steps": [
+    "Read the six words.",
+    "Tap the ones that are spelled wrong.",
+    "In the box, fix one and tell why."
+   ]
+  },
+  {
+   "find": "Literary Response",
+   "steps": [
+    "There is no new chapter today. Get out your book.",
+    "Pick one theme you want to write about.",
+    "Find two moments that prove it. Fill in the Plan your response boxes.",
+    "Then do the Honesty Watch at the end of this tab."
+   ]
+  },
+  {
+   "find": "Chapter Thinking",
+   "steps": [
+    "Pick Explorer or Scholar.",
+    "Answer all three questions in full sentences.",
+    "Use a detail from the book in every answer. The hint under each question helps.",
+    "Last, write one or two sentences about your reading lens."
+   ]
+  },
+  {
+   "find": "Word Study Connection",
+   "steps": [
+    "Nothing to do here. Your Word Study answer shows up in your work below."
+   ]
+  },
+  {
+   "find": "Writer.s Workshop",
+   "steps": [
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Type the sentence you fixed, and tell why.",
+    "Tap the three check lines."
+   ]
+  }
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "June",
+    "pitch": 1.15
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam checks his sentences",
+   "doc": "bingo was three feet from the curb i yelled his name.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m not changing the story now. I’m only looking for mistakes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at the very first letter.",
+     "find": "bingo"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s his name, and it’s the first word. It needs a capital.",
+     "find": "bingo",
+     "text": "Bingo"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read this part out loud. Where does your voice stop?",
+     "find": "curb i yelled"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "After curb. It’s two sentences! And the word I needs a capital, too.",
+     "find": "curb i yelled",
+     "text": "curb. I yelled"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know right where to stop.",
+     "find": "curb."
+    }
+   ],
+   "end": "Now it’s your turn. Check one sentence at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which mistake do you make the most?",
+    "opts": [
+     {
+      "t": "I forget capitals",
+      "reply": "Check the first word, every name, and the word I."
+     },
+     {
+      "t": "I forget periods",
+      "reply": "Read it out loud. When your voice stops, see if you need a period."
+     },
+     {
+      "t": "I misspell words",
+      "reply": "Circle any word that looks odd. Then look it up."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Start with your last sentence and go backward. Mistakes are easier to see."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-5-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-5-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-5-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-5-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-5-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-5-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-5-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one has no mistakes?",
+    "opts": [
+     {
+      "t": "We went to Lake Erie. The water was freezing!",
+      "ok": true,
+      "why": "Yes! Every capital and every end mark is there."
+     },
+     {
+      "t": "we went to Lake Erie. The water was freezing!",
+      "ok": false,
+      "why": "Look at the very first word."
+     },
+     {
+      "t": "We went to Lake Erie the water was freezing!",
+      "ok": false,
+      "why": "Where does the first sentence stop? It needs a period and a capital."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Fix the small mistakes",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Fix the small mistakes",
+   "items": [
+    "I checked for capitals and periods.",
+    "I fixed one sentence.",
+    "I told why I changed it."
+   ],
+   "next": "Next week, you’ll publish your story.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "5.1",
+    "title": "One clear sentence"
+   },
+   {
+    "lid": "5.2",
+    "title": "A better opening"
+   },
+   {
+    "lid": "5.3",
+    "title": "An ending that sticks"
+   }
+  ],
+  "carryTitle": "Your writing this week",
+  "exampleClip": "assets/audio/guide/ww/g4ela-5-4-ww-goal-example.mp3"
+ }
+}

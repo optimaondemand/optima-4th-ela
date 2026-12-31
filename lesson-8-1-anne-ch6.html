@@ -2363,6 +2363,160 @@ body {
   "journal-q1": 16,
   "journal-q2": 24,
   "journal-q3": 16
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marilla",
+    "pitch": 0.9
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam shows a scared kid",
+   "doc": "Mateo was scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my plain sentence. It has a feeling word in it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve told me, and I’ll take your word for it. But I’d sooner see it for myself.",
+     "find": "scared"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll start with his body. His knees wobble like wet paper.",
+     "find": "Mateo was scared.",
+     "text": "Mateo’s knees wobbled like wet paper."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now something he hears. The whistle.",
+     "find": "wet paper.",
+     "text": " The whistle screamed and he flinched."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And something he says to himself. You can do this.",
+     "find": "he flinched.",
+     "text": " “You can do this,” he whispered. “You can do this.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He says it twice, so I know he doesn’t believe it the first time. Sensible writing.",
+     "find": "“You can do this.”"
+    }
+   ],
+   "end": "Now it’s your turn. Write the plain sentence first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind of detail will you start with?",
+    "opts": [
+     {
+      "t": "What the body does",
+      "reply": "Good. Try hands, knees or stomach."
+     },
+     {
+      "t": "Something heard or felt",
+      "reply": "Nice. Pick a sound that would make your kid jump."
+     },
+     {
+      "t": "Something my kid says",
+      "reply": "Okay. Whispered or yelled? That changes everything."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Make the face your kid would make. What did your face just do? Write that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-8-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-8-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-8-1-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-8-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Jack hears the giant coming. Which sentence shows how he feels?",
+    "opts": [
+     {
+      "t": "Jack squeezed into the oven and held his breath.",
+      "ok": true,
+      "why": "Yes! You can see him hiding, and nobody had to say scared."
+     },
+     {
+      "t": "Jack was frightened.",
+      "ok": false,
+      "why": "Frightened is a feeling word. What does Jack do?"
+     },
+     {
+      "t": "The giant was tall.",
+      "ok": false,
+      "why": "That’s about the giant. What is Jack’s body doing?"
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "A feeling I can see",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "A feeling I can see",
+   "items": [
+    "I wrote one plain sentence with a feeling word.",
+    "My new version has no feeling word.",
+    "I used a body detail, a sense and something my kid says."
+   ],
+   "next": "Next time, you’ll find out what your kid thinks when nobody’s around.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "My character card"
+   },
+   {
+    "lid": "7.4",
+    "title": "How my kid reacts"
+   }
+  ],
+  "carryTitle": "Your story plan so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-8-1-ww-goal-example.mp3"
  }
 }
 </script>
@@ -2608,7 +2762,7 @@ return all.length?all[all.length-1]:null;}
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.4.R.1.1</span> · <span class="fl-code">ELA.4.R.1.3</span> · <span class="fl-code">ELA.4.R.1.4</span> · <span class="fl-code">ELA.4.R.3.1</span> · <span class="fl-code">ELA.4.C.1.2</span> · <span class="fl-code">ELA.4.C.3.1</span> · <span class="fl-code">ELA.4.F.1.3</span> · <span class="fl-code">ELA.4.F.1.4</span> · <span class="fl-code">ELA.4.V.1.2</span></div>
     </div>
     <div class="standards-group">
@@ -3122,58 +3276,41 @@ return all.length?all[all.length-1]:null;}
       </div>
     </div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-          <span style="background:#E8F1E8;color:#4A7C2E;padding:4px 9px;border-radius:6px;font-size:12px;">✓ Voice</span>
-          <span style="background:#C7922C;color:#fff;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;">★ Character</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Conflict</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Draft Open</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Rising Action</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Revise</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Edit</span>
-          <span style="background:#F0F0F0;color:#7A88A8;padding:4px 9px;border-radius:6px;font-size:12px;">○ Publish</span>
-        </div>
-      <div class="callout callout-info" style="margin:0 0 12px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:15px;"><strong>Today&rsquo;s focus:</strong> Real characters have specific feelings, and the writer never names them. Instead you use three kinds of detail: something the body does, something the senses catch, and something the kid says. This is the most useful trick in the whole project.</p></div>
-      <details class="nav-fold"><summary>📖 How Montgomery did it too</summary><div class="callout callout-info" style="background:#FFF3F5;border-color:#F0C8D2;margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">📖</span><p style="font-size:15px;"> In Chapter 6, Marilla decides to keep Anne. She never says so in that scene. You know it from what she does with Mrs. Blewett.</p></div></details>
-
-      <!-- WATCH HOW -->
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Sam, our example writer</div>
-        <p style="font-size:15px;">Sam takes one feeling word and replaces it with three kinds of detail.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;"><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#C7627E;font-weight:700;letter-spacing:0.5px;">BEFORE</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo was scared.</div></div><div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:12px;color:#4A7C2E;font-weight:700;letter-spacing:0.5px;">AFTER</div><div style="font-style:italic;font-size:14px;margin-top:4px;">Mateo’s knees wobbled like wet paper. The whistle screamed and he flinched. “You can do this,” he whispered. “You can do this.”</div></div></div>
-        <p style="margin-top:10px;font-size:14px;color:#3A4A6B;"><strong>Notice:</strong> A body detail (knees like wet paper), a sensory detail (the whistle screamed), and dialogue the kid says to himself. Three kinds of detail doing one job.</p>
-        </div>
-
-      <!-- TODAY'S TOOL -->
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Detail chart</div>
-        <p style="font-size:15px;">Four rows. Use at least two whenever you’re about to write a feeling word.</p>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:8px;background:#FFF;"><tr><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Kind of detail</th><th style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;background:#F0F7FF;color:#3D5285;font-size:13px;">Sam’s, for Mateo</th></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Body (show feelings)</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">knees wobbled like wet paper</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Sensory (see / hear / smell / touch)</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">the whistle screamed</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Dialogue</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">“You can do this,” he whispered</td></tr><tr><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">Appearance</td><td style="text-align:left;padding:6px 8px;border:1px solid #F0E6D2;vertical-align:top;">his jersey hung loose on his thin shoulders</td></tr></table>
-        <p style="margin-top:12px;margin-bottom:4px;font-size:14px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:12px 14px;font-size:14px;color:#3A4A6B;">Body: ____ · Sensory: ____ · Dialogue: ____ · Appearance: ____</div>
-        </div>
-
-      <!-- SENTENCE FRAMES -->
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-        <p style="font-size:14px;margin-bottom:6px;">Stuck on how to start? Try one of these:</p>
+      <div class="g4w-goal">
+        <p class="g4w-ww-today">Today: <strong>show a feeling without naming it</strong></p>
+        <div class="g4w-eg"><button type="button" class="g4w-hear-eg" aria-label="Hear the example">🔊</button><p class="g4w-eg-t">Take the feeling word out, and put in what a person would see. For example, “The hired man was tired” is dull. “The hired man fell asleep with his spoon in the soup” needs no explaining.</p></div>
+        <p class="g4w-arc-k">This week: get to know your character</p><ol class="g4w-arc"><li class="now">Show a feeling</li><li>Secret thoughts</li><li>Before the story</li><li>How my kid changes</li></ol>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Sam shows a scared kid</h3>
+      <p class="g4w-ww-say">Tap <b>Play</b>. Then answer Sam’s question.</p>
+      <div class="g4w-demo-host"></div>
+      <h3 class="chapter-section-title g4w-h">Try it together: find the body detail</h3>
+      <p class="g4w-ww-say">Tap the one that shows Jack is scared.</p>
+      <div class="g4w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g4w-h">Your turn: show a feeling</h3>
+      <p class="g4w-ww-say">Write your plain sentence. Then write it again with no feeling word.</p>
+      <div class="g4w-box">
+      <div class="g4w-carry-host"></div>
+      <div class="textbox-prompt">Write ONE sentence about your kid that uses a feeling word (scared, happy, angry, embarrassed). Then rewrite it with no feeling word: a body detail, a sensory detail, and one line of dialogue.</div>
+      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Feeling word version: ___ / Rewrite: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <details class="g4w-frames"><summary>👆 Sentence frames you can borrow</summary>
         <ul style="margin:0 0 0 18px;font-size:15px;">
           <li style="margin-bottom:4px;">[Kid]’s [body part] felt like ___.</li>
 <li style="margin-bottom:4px;">The ___ [sound verb]-ed and [kid] ___.</li>
 <li style="margin-bottom:4px;">“___,” [kid] whispered / cried / laughed.</li>
 <li style="margin-bottom:4px;">[Kid]’s [thing] hung / sat / leaned ___.</li>
         </ul>
-      </div>
-
-      <!-- MY STORY (persistent across all Anne lessons) -->
+      </details>
       <div class="key-concept" style="background:#FFFDF5;border:2px solid #C7922C;margin-bottom:14px;">
         <div class="key-concept-label" style="color:#C7922C;">📖 My Story</div>
         <p style="font-size:15px;margin-bottom:8px;"><strong>Week 8, Day 1.</strong> Still planning. Nothing to draft yet.</p>
         <textarea class="journal-box my-story" id="my-story" data-label="My Story (draft so far)" rows="12" style="min-height:220px;font-size:15px;line-height:1.6;" placeholder="Your story lives here. It stays in this box from lesson to lesson." oninput="saveMyStory(this)"></textarea>
         <div style="display:flex;justify-content:space-between;font-size:13px;color:#7A88A8;margin-top:4px;"><span id="my-story-count">0 words</span><span>Goal: about one page, 200–300 words, five scenes</span></div>
       </div>
-
-      <!-- NOW YOU TRY -->
-      <div class="textbox-prompt">Write ONE sentence about your kid that uses a feeling word (scared, happy, angry, embarrassed). Then rewrite it with no feeling word: a body detail, a sensory detail, and one line of dialogue.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="Feeling word version: ___ / Rewrite: ___" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g4w-h">Check your work</h3>
+      <p class="g4w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g4w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3181,7 +3318,7 @@ return all.length?all[all.length-1]:null;}
   <div class="gathered-card">
     <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
     <div class="gathered-body">
-      <p class="gathered-intro">Everything you typed is gathered below. Copy to paste into Canvas, or download as a PDF.</p>
+      <p class="gathered-intro">The answers you turn in are gathered below. Copy them and paste them into Canvas. Your other boxes are practice, so they stay on this page. The download is yours to keep.</p>
       <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
       <div class="gathered-actions">
         <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy to Clipboard</button>
@@ -3534,7 +3671,7 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
@@ -4508,6 +4645,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script src="assets/js/oao-turnin.js" data-boxes="journal-q1 journal-q2 journal-q3 journal-morph journal-writing" data-draft="my-story"></script>
 <link rel="stylesheet" href="assets/css/readable.css">
 
 <!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->

@@ -235,9 +235,174 @@
   {
    "find": "Writing Connection",
    "steps": [
-    "Write one sentence: your theme across the books and in real life.",
-    "Tap Copy today’s writing."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write your one sentence in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Opti",
+    "male": true,
+    "pitch": 1.05
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes one big sentence",
+   "doc": "Across all five books I read this year, the theme of helping is good.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I need one sentence for the whole year. No pressure!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good is a sleepy word. What do your books show about helping?",
+     "find": "is good"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They show that one small act can change somebody’s whole life.",
+     "find": "is good.",
+     "text": "shows that one small act can change somebody’s whole life."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Hoo! Now bring it home. Is that true outside of books?",
+     "find": "one small act"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It is, because people remember who helped them.",
+     "find": "whole life.",
+     "text": "whole life, and this is true in real life because people remember who helped them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your theme, what it means and why it’s true, all in one sentence.",
+     "find": "people remember who helped them"
+    }
+   ],
+   "end": "Now it’s your turn. Name your theme first.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part do you need to work on?",
+    "opts": [
+     {
+      "t": "What my theme means",
+      "reply": "Cover up your books. What did they teach you?"
+     },
+     {
+      "t": "Real life",
+      "reply": "Look at what you wrote in Lesson 31.1. You already have an example."
+     },
+     {
+      "t": "Making it one sentence",
+      "reply": "Write two sentences first. Then join them with and."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with: Across all five books I read this year."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-31-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-31-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-31-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-31-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-31-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-31-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-31-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence says the most?",
+    "opts": [
+     {
+      "t": "Honesty shows that one hard truth can save you from ten more lies.",
+      "ok": true,
+      "why": "Yes! It tells what honesty does."
+     },
+     {
+      "t": "Honesty is an important theme.",
+      "ok": false,
+      "why": "It names the theme, but what does it mean?"
+     },
+     {
+      "t": "Books teach us lessons about honesty.",
+      "ok": false,
+      "why": "Which lessons? This one doesn’t say."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "My final sentence",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "My final sentence",
+   "items": [
+    "I named my theme.",
+    "I told what it means across my books.",
+    "I told why it’s true in real life."
+   ],
+   "next": "Next week, you’ll polish your work and share it.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My theme in real life"
+   }
+  ],
+  "carryTitle": "Your writing from this week",
+  "carryNone": "Your earlier writing isn’t saved on this computer. You can open it in Canvas.",
+  "exampleClip": "assets/audio/guide/ww/g4ela-31-4-ww-goal-example.mp3"
+ },
+ "miss": {
+  "match": {
+   "transport": "Look at the end, port. A porter takes your bags. What happens to them?",
+   "benevolent": "Look at the front, bene-. It’s in benefit, so it’s something good.",
+   "territory": "Look at terr. It’s about the earth. Which meaning is a place?",
+   "malicious": "Look at the front, mal-. It’s in malfunction, so it’s something bad.",
+   "proclamation": "Look at the middle, claim. A town crier stands in the square. What is he doing?",
+   "corrupt": "Look at rupt. Something is broken, but you can’t see it from the outside."
+  }
+ }
 }

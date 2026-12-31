@@ -244,11 +244,172 @@
   {
    "find": "Writer.s Workshop",
    "steps": [
-    "Read Today's focus. Then read how Sam did it.",
-    "Draft your body 2.",
-    "Type it in the box.",
-    "Tap Copy today's writing and paste it into your own document."
+    "Listen to today’s goal.",
+    "Play Sam’s demo and answer his question.",
+    "Try the practice question.",
+    "Write body paragraph 2 in the box.",
+    "Tap the three check lines.",
+    "Tap Copy today’s writing and paste it into your own document."
    ]
   }
- ]
+ ],
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Marcus",
+    "male": true,
+    "pitch": 0.85
+   },
+   "writer": {
+    "name": "Sam"
+   }
+  },
+  "demo": {
+   "title": "Sam writes body paragraph 2",
+   "doc": "Tubman also sang signal songs.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is all I have for my second idea, signal songs."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll connect it to paragraph one. Beyond hidden messages, Tubman used songs as signals.",
+     "find": "Tubman also sang signal songs.",
+     "text": "Beyond hidden messages, Tubman used songs as signals."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Signals for what? Tell me about one time she did it.",
+     "find": "songs as signals"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Once she left a group hiding in a swamp while she checked the road. She promised to sing if it was safe. Then they heard her song.",
+     "find": "songs as signals.",
+     "text": " Once she left a group of runaways hiding in a swamp while she checked the road, and she promised to sing if it was safe. Minutes later they heard “Go Down, Moses,” and they knew it was time to move (Sterling, pp. 97–98)."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Anyone else on the road heard a hymn. Her passengers heard the signal to move.",
+     "find": "(Sterling, pp. 97–98).",
+     "text": " Anyone else on the road heard a hymn. Her passengers heard the signal to move."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those words remind me of paragraph one. Then you move on, so I can follow you.",
+     "find": "Beyond hidden messages"
+    }
+   ],
+   "end": "Now it’s your turn. Turn your second idea into a paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "What will be new in your second paragraph?",
+    "opts": [
+     {
+      "t": "The idea",
+      "reply": "Good. Check that it isn’t the same as paragraph one."
+     },
+     {
+      "t": "The facts",
+      "reply": "Use the notes in your second group."
+     },
+     {
+      "t": "The topic sentence",
+      "reply": "Try starting with: Another way."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read paragraph one again. Then ask: what else did I find out?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g4ela-22-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g4ela-22-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g4ela-22-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g4ela-22-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g4ela-22-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g4ela-22-4-ww-demo-6.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g4ela-22-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Paragraph 1 tells how birds guard a place. Which topic sentence starts paragraph 2?",
+    "opts": [
+     {
+      "t": "Another way birds use songs is to find a mate.",
+      "ok": true,
+      "why": "Yes! Another way tells the reader a new idea is coming."
+     },
+     {
+      "t": "Birds use songs to guard a place.",
+      "ok": false,
+      "why": "That’s paragraph 1 again."
+     },
+     {
+      "t": "That’s all about birds.",
+      "ok": false,
+      "why": "That sounds like the end. This paragraph still has an idea to explain."
+     }
+    ]
+   }
+  ],
+  "studio": {
+   "boxes": [
+    "journal-writing"
+   ],
+   "label": "Body paragraph 2",
+   "glasses": [
+    "capital",
+    "endmark",
+    "i",
+    "andthen"
+   ],
+   "stronger": false,
+   "mic": false
+  },
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 2",
+   "items": [
+    "My topic sentence names a new idea.",
+    "I told where I found each fact.",
+    "My last sentence links back to my thesis."
+   ],
+   "next": "Next week, you’ll make your paragraphs stronger with more facts.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "21.4",
+    "title": "My categories"
+   },
+   {
+    "lid": "22.1",
+    "title": "My thesis"
+   },
+   {
+    "lid": "22.3",
+    "title": "Body paragraph 1"
+   }
+  ],
+  "carryTitle": "Your essay so far",
+  "exampleClip": "assets/audio/guide/ww/g4ela-22-4-ww-goal-example.mp3"
+ }
 }
